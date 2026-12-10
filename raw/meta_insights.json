@@ -1,0 +1,7131 @@
+{
+ "data": [
+  {
+   "date_start": "2026-07-02",
+   "date_stop": "2026-07-02",
+   "campaign_id": "120210000000001",
+   "campaign_name": "Prospecting_Broad",
+   "account_currency": "EGP",
+   "spend": "3032.04",
+   "impressions": "82873",
+   "clicks": "953",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "953"
+    },
+    {
+     "action_type": "purchase",
+     "value": "12"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "11687.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-07-02",
+   "date_stop": "2026-07-02",
+   "campaign_id": "120210000000002",
+   "campaign_name": "Retargeting_30d",
+   "account_currency": "EGP",
+   "spend": "1079.85",
+   "impressions": "19074",
+   "clicks": "395",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "395"
+    },
+    {
+     "action_type": "purchase",
+     "value": "8"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "10172.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-07-02",
+   "date_stop": "2026-07-02",
+   "campaign_id": "120210000000003",
+   "campaign_name": "Creator_Video",
+   "account_currency": "EGP",
+   "spend": "1502.85",
+   "impressions": "54518",
+   "clicks": "758",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "758"
+    },
+    {
+     "action_type": "purchase",
+     "value": "8"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "8873.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-07-03",
+   "date_stop": "2026-07-03",
+   "campaign_id": "120210000000001",
+   "campaign_name": "Prospecting_Broad",
+   "account_currency": "EGP",
+   "spend": "3595.72",
+   "impressions": "87900",
+   "clicks": "987",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "987"
+    },
+    {
+     "action_type": "purchase",
+     "value": "12"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "12217.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-07-03",
+   "date_stop": "2026-07-03",
+   "campaign_id": "120210000000002",
+   "campaign_name": "Retargeting_30d",
+   "account_currency": "EGP",
+   "spend": "1236.45",
+   "impressions": "19121",
+   "clicks": "380",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "380"
+    },
+    {
+     "action_type": "purchase",
+     "value": "15"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "15923.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-07-03",
+   "date_stop": "2026-07-03",
+   "campaign_id": "120210000000003",
+   "campaign_name": "Creator_Video",
+   "account_currency": "EGP",
+   "spend": "1602.18",
+   "impressions": "54531",
+   "clicks": "706",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "706"
+    },
+    {
+     "action_type": "purchase",
+     "value": "8"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "7513.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-07-04",
+   "date_stop": "2026-07-04",
+   "campaign_id": "120210000000001",
+   "campaign_name": "Prospecting_Broad",
+   "account_currency": "EGP",
+   "spend": "3641.95",
+   "impressions": "93368",
+   "clicks": "1046",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "1046"
+    },
+    {
+     "action_type": "purchase",
+     "value": "12"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "11188.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-07-04",
+   "date_stop": "2026-07-04",
+   "campaign_id": "120210000000002",
+   "campaign_name": "Retargeting_30d",
+   "account_currency": "EGP",
+   "spend": "1176.13",
+   "impressions": "19197",
+   "clicks": "343",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "343"
+    },
+    {
+     "action_type": "purchase",
+     "value": "11"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "10417.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-07-04",
+   "date_stop": "2026-07-04",
+   "campaign_id": "120210000000003",
+   "campaign_name": "Creator_Video",
+   "account_currency": "EGP",
+   "spend": "1795.84",
+   "impressions": "60494",
+   "clicks": "920",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "920"
+    },
+    {
+     "action_type": "purchase",
+     "value": "13"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "11217.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-07-05",
+   "date_stop": "2026-07-05",
+   "campaign_id": "120210000000001",
+   "campaign_name": "Prospecting_Broad",
+   "account_currency": "EGP",
+   "spend": "3045.22",
+   "impressions": "81133",
+   "clicks": "923",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "923"
+    },
+    {
+     "action_type": "purchase",
+     "value": "11"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "10745.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-07-05",
+   "date_stop": "2026-07-05",
+   "campaign_id": "120210000000002",
+   "campaign_name": "Retargeting_30d",
+   "account_currency": "EGP",
+   "spend": "1149.74",
+   "impressions": "17792",
+   "clicks": "309",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "309"
+    },
+    {
+     "action_type": "purchase",
+     "value": "7"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "6468.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-07-05",
+   "date_stop": "2026-07-05",
+   "campaign_id": "120210000000003",
+   "campaign_name": "Creator_Video",
+   "account_currency": "EGP",
+   "spend": "1589.08",
+   "impressions": "55174",
+   "clicks": "718",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "718"
+    },
+    {
+     "action_type": "purchase",
+     "value": "11"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "9986.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-07-06",
+   "date_stop": "2026-07-06",
+   "campaign_id": "120210000000001",
+   "campaign_name": "Prospecting_Broad",
+   "account_currency": "EGP",
+   "spend": "3390.34",
+   "impressions": "92356",
+   "clicks": "1067",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "1067"
+    },
+    {
+     "action_type": "purchase",
+     "value": "13"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "11907.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-07-06",
+   "date_stop": "2026-07-06",
+   "campaign_id": "120210000000002",
+   "campaign_name": "Retargeting_30d",
+   "account_currency": "EGP",
+   "spend": "1070.18",
+   "impressions": "16358",
+   "clicks": "297",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "297"
+    },
+    {
+     "action_type": "purchase",
+     "value": "8"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "7565.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-07-06",
+   "date_stop": "2026-07-06",
+   "campaign_id": "120210000000003",
+   "campaign_name": "Creator_Video",
+   "account_currency": "EGP",
+   "spend": "1735.90",
+   "impressions": "55389",
+   "clicks": "736",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "736"
+    },
+    {
+     "action_type": "purchase",
+     "value": "7"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "6942.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-07-07",
+   "date_stop": "2026-07-07",
+   "campaign_id": "120210000000001",
+   "campaign_name": "Prospecting_Broad",
+   "account_currency": "EGP",
+   "spend": "3050.92",
+   "impressions": "85822",
+   "clicks": "850",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "850"
+    },
+    {
+     "action_type": "purchase",
+     "value": "7"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "6558.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-07-07",
+   "date_stop": "2026-07-07",
+   "campaign_id": "120210000000002",
+   "campaign_name": "Retargeting_30d",
+   "account_currency": "EGP",
+   "spend": "1245.26",
+   "impressions": "19571",
+   "clicks": "397",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "397"
+    },
+    {
+     "action_type": "purchase",
+     "value": "12"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "13436.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-07-07",
+   "date_stop": "2026-07-07",
+   "campaign_id": "120210000000003",
+   "campaign_name": "Creator_Video",
+   "account_currency": "EGP",
+   "spend": "1636.32",
+   "impressions": "59473",
+   "clicks": "905",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "905"
+    },
+    {
+     "action_type": "purchase",
+     "value": "10"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "9254.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-07-08",
+   "date_stop": "2026-07-08",
+   "campaign_id": "120210000000001",
+   "campaign_name": "Prospecting_Broad",
+   "account_currency": "EGP",
+   "spend": "3755.93",
+   "impressions": "98610",
+   "clicks": "1176",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "1176"
+    },
+    {
+     "action_type": "purchase",
+     "value": "12"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "10401.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-07-08",
+   "date_stop": "2026-07-08",
+   "campaign_id": "120210000000002",
+   "campaign_name": "Retargeting_30d",
+   "account_currency": "EGP",
+   "spend": "1251.68",
+   "impressions": "19610",
+   "clicks": "392",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "392"
+    },
+    {
+     "action_type": "purchase",
+     "value": "11"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "10619.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-07-08",
+   "date_stop": "2026-07-08",
+   "campaign_id": "120210000000003",
+   "campaign_name": "Creator_Video",
+   "account_currency": "EGP",
+   "spend": "1830.24",
+   "impressions": "63691",
+   "clicks": "871",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "871"
+    },
+    {
+     "action_type": "purchase",
+     "value": "8"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "6761.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-07-09",
+   "date_stop": "2026-07-09",
+   "campaign_id": "120210000000001",
+   "campaign_name": "Prospecting_Broad",
+   "account_currency": "EGP",
+   "spend": "3149.17",
+   "impressions": "81315",
+   "clicks": "857",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "857"
+    },
+    {
+     "action_type": "purchase",
+     "value": "9"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "8522.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-07-09",
+   "date_stop": "2026-07-09",
+   "campaign_id": "120210000000002",
+   "campaign_name": "Retargeting_30d",
+   "account_currency": "EGP",
+   "spend": "1220.40",
+   "impressions": "18627",
+   "clicks": "333",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "333"
+    },
+    {
+     "action_type": "purchase",
+     "value": "7"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "6815.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-07-09",
+   "date_stop": "2026-07-09",
+   "campaign_id": "120210000000003",
+   "campaign_name": "Creator_Video",
+   "account_currency": "EGP",
+   "spend": "1903.13",
+   "impressions": "68331",
+   "clicks": "971",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "971"
+    },
+    {
+     "action_type": "purchase",
+     "value": "14"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "11717.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-07-10",
+   "date_stop": "2026-07-10",
+   "campaign_id": "120210000000001",
+   "campaign_name": "Prospecting_Broad",
+   "account_currency": "EGP",
+   "spend": "3517.62",
+   "impressions": "89517",
+   "clicks": "917",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "917"
+    },
+    {
+     "action_type": "purchase",
+     "value": "12"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "12354.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-07-10",
+   "date_stop": "2026-07-10",
+   "campaign_id": "120210000000002",
+   "campaign_name": "Retargeting_30d",
+   "account_currency": "EGP",
+   "spend": "1278.61",
+   "impressions": "20898",
+   "clicks": "419",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "419"
+    },
+    {
+     "action_type": "purchase",
+     "value": "14"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "14035.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-07-10",
+   "date_stop": "2026-07-10",
+   "campaign_id": "120210000000003",
+   "campaign_name": "Creator_Video",
+   "account_currency": "EGP",
+   "spend": "1792.20",
+   "impressions": "62320",
+   "clicks": "926",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "926"
+    },
+    {
+     "action_type": "purchase",
+     "value": "9"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "9149.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-07-11",
+   "date_stop": "2026-07-11",
+   "campaign_id": "120210000000001",
+   "campaign_name": "Prospecting_Broad",
+   "account_currency": "EGP",
+   "spend": "3377.69",
+   "impressions": "88771",
+   "clicks": "1062",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "1062"
+    },
+    {
+     "action_type": "purchase",
+     "value": "13"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "13543.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-07-11",
+   "date_stop": "2026-07-11",
+   "campaign_id": "120210000000002",
+   "campaign_name": "Retargeting_30d",
+   "account_currency": "EGP",
+   "spend": "1315.81",
+   "impressions": "22096",
+   "clicks": "403",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "403"
+    },
+    {
+     "action_type": "purchase",
+     "value": "9"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "9263.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-07-11",
+   "date_stop": "2026-07-11",
+   "campaign_id": "120210000000003",
+   "campaign_name": "Creator_Video",
+   "account_currency": "EGP",
+   "spend": "1538.26",
+   "impressions": "51848",
+   "clicks": "683",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "683"
+    },
+    {
+     "action_type": "purchase",
+     "value": "9"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "8540.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-07-12",
+   "date_stop": "2026-07-12",
+   "campaign_id": "120210000000001",
+   "campaign_name": "Prospecting_Broad",
+   "account_currency": "EGP",
+   "spend": "3086.25",
+   "impressions": "76024",
+   "clicks": "766",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "766"
+    },
+    {
+     "action_type": "purchase",
+     "value": "9"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "9790.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-07-12",
+   "date_stop": "2026-07-12",
+   "campaign_id": "120210000000002",
+   "campaign_name": "Retargeting_30d",
+   "account_currency": "EGP",
+   "spend": "1294.11",
+   "impressions": "22386",
+   "clicks": "412",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "412"
+    },
+    {
+     "action_type": "purchase",
+     "value": "10"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "9961.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-07-12",
+   "date_stop": "2026-07-12",
+   "campaign_id": "120210000000003",
+   "campaign_name": "Creator_Video",
+   "account_currency": "EGP",
+   "spend": "1680.29",
+   "impressions": "59866",
+   "clicks": "882",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "882"
+    },
+    {
+     "action_type": "purchase",
+     "value": "12"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "10354.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-07-13",
+   "date_stop": "2026-07-13",
+   "campaign_id": "120210000000001",
+   "campaign_name": "Prospecting_Broad",
+   "account_currency": "EGP",
+   "spend": "3717.25",
+   "impressions": "90545",
+   "clicks": "965",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "965"
+    },
+    {
+     "action_type": "purchase",
+     "value": "8"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "7849.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-07-13",
+   "date_stop": "2026-07-13",
+   "campaign_id": "120210000000002",
+   "campaign_name": "Retargeting_30d",
+   "account_currency": "EGP",
+   "spend": "1097.58",
+   "impressions": "18196",
+   "clicks": "378",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "378"
+    },
+    {
+     "action_type": "purchase",
+     "value": "11"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "12902.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-07-13",
+   "date_stop": "2026-07-13",
+   "campaign_id": "120210000000003",
+   "campaign_name": "Creator_Video",
+   "account_currency": "EGP",
+   "spend": "1724.08",
+   "impressions": "63603",
+   "clicks": "883",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "883"
+    },
+    {
+     "action_type": "purchase",
+     "value": "10"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "9710.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-07-14",
+   "date_stop": "2026-07-14",
+   "campaign_id": "120210000000001",
+   "campaign_name": "Prospecting_Broad",
+   "account_currency": "EGP",
+   "spend": "3640.67",
+   "impressions": "91025",
+   "clicks": "1093",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "1093"
+    },
+    {
+     "action_type": "purchase",
+     "value": "11"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "10422.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-07-14",
+   "date_stop": "2026-07-14",
+   "campaign_id": "120210000000002",
+   "campaign_name": "Retargeting_30d",
+   "account_currency": "EGP",
+   "spend": "1074.11",
+   "impressions": "17381",
+   "clicks": "317",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "317"
+    },
+    {
+     "action_type": "purchase",
+     "value": "6"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "7235.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-07-14",
+   "date_stop": "2026-07-14",
+   "campaign_id": "120210000000003",
+   "campaign_name": "Creator_Video",
+   "account_currency": "EGP",
+   "spend": "1675.72",
+   "impressions": "61320",
+   "clicks": "888",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "888"
+    },
+    {
+     "action_type": "purchase",
+     "value": "8"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "7377.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-07-15",
+   "date_stop": "2026-07-15",
+   "campaign_id": "120210000000001",
+   "campaign_name": "Prospecting_Broad",
+   "account_currency": "EGP",
+   "spend": "3239.61",
+   "impressions": "84329",
+   "clicks": "944",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "944"
+    },
+    {
+     "action_type": "purchase",
+     "value": "9"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "10617.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-07-15",
+   "date_stop": "2026-07-15",
+   "campaign_id": "120210000000002",
+   "campaign_name": "Retargeting_30d",
+   "account_currency": "EGP",
+   "spend": "1248.41",
+   "impressions": "20999",
+   "clicks": "384",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "384"
+    },
+    {
+     "action_type": "purchase",
+     "value": "9"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "10659.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-07-15",
+   "date_stop": "2026-07-15",
+   "campaign_id": "120210000000003",
+   "campaign_name": "Creator_Video",
+   "account_currency": "EGP",
+   "spend": "1699.91",
+   "impressions": "59086",
+   "clicks": "811",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "811"
+    },
+    {
+     "action_type": "purchase",
+     "value": "10"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "7673.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-07-16",
+   "date_stop": "2026-07-16",
+   "campaign_id": "120210000000001",
+   "campaign_name": "Prospecting_Broad",
+   "account_currency": "EGP",
+   "spend": "3388.07",
+   "impressions": "83025",
+   "clicks": "874",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "874"
+    },
+    {
+     "action_type": "purchase",
+     "value": "11"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "10049.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-07-16",
+   "date_stop": "2026-07-16",
+   "campaign_id": "120210000000002",
+   "campaign_name": "Retargeting_30d",
+   "account_currency": "EGP",
+   "spend": "1253.00",
+   "impressions": "19212",
+   "clicks": "339",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "339"
+    },
+    {
+     "action_type": "purchase",
+     "value": "9"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "10062.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-07-16",
+   "date_stop": "2026-07-16",
+   "campaign_id": "120210000000003",
+   "campaign_name": "Creator_Video",
+   "account_currency": "EGP",
+   "spend": "1716.02",
+   "impressions": "59626",
+   "clicks": "871",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "871"
+    },
+    {
+     "action_type": "purchase",
+     "value": "8"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "8138.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-07-17",
+   "date_stop": "2026-07-17",
+   "campaign_id": "120210000000001",
+   "campaign_name": "Prospecting_Broad",
+   "account_currency": "EGP",
+   "spend": "3396.44",
+   "impressions": "83476",
+   "clicks": "1006",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "1006"
+    },
+    {
+     "action_type": "purchase",
+     "value": "11"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "10506.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-07-17",
+   "date_stop": "2026-07-17",
+   "campaign_id": "120210000000002",
+   "campaign_name": "Retargeting_30d",
+   "account_currency": "EGP",
+   "spend": "1240.14",
+   "impressions": "19753",
+   "clicks": "391",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "391"
+    },
+    {
+     "action_type": "purchase",
+     "value": "15"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "15898.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-07-17",
+   "date_stop": "2026-07-17",
+   "campaign_id": "120210000000003",
+   "campaign_name": "Creator_Video",
+   "account_currency": "EGP",
+   "spend": "1596.87",
+   "impressions": "56142",
+   "clicks": "746",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "746"
+    },
+    {
+     "action_type": "purchase",
+     "value": "7"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "6370.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-07-18",
+   "date_stop": "2026-07-18",
+   "campaign_id": "120210000000001",
+   "campaign_name": "Prospecting_Broad",
+   "account_currency": "EGP",
+   "spend": "3444.54",
+   "impressions": "85513",
+   "clicks": "961",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "961"
+    },
+    {
+     "action_type": "purchase",
+     "value": "10"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "10602.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-07-18",
+   "date_stop": "2026-07-18",
+   "campaign_id": "120210000000002",
+   "campaign_name": "Retargeting_30d",
+   "account_currency": "EGP",
+   "spend": "1312.12",
+   "impressions": "19960",
+   "clicks": "410",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "410"
+    },
+    {
+     "action_type": "purchase",
+     "value": "9"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "11140.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-07-18",
+   "date_stop": "2026-07-18",
+   "campaign_id": "120210000000003",
+   "campaign_name": "Creator_Video",
+   "account_currency": "EGP",
+   "spend": "1755.86",
+   "impressions": "63646",
+   "clicks": "816",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "816"
+    },
+    {
+     "action_type": "purchase",
+     "value": "13"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "10374.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-07-19",
+   "date_stop": "2026-07-19",
+   "campaign_id": "120210000000001",
+   "campaign_name": "Prospecting_Broad",
+   "account_currency": "EGP",
+   "spend": "3831.16",
+   "impressions": "103408",
+   "clicks": "1125",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "1125"
+    },
+    {
+     "action_type": "purchase",
+     "value": "18"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "16608.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-07-19",
+   "date_stop": "2026-07-19",
+   "campaign_id": "120210000000002",
+   "campaign_name": "Retargeting_30d",
+   "account_currency": "EGP",
+   "spend": "1186.27",
+   "impressions": "20041",
+   "clicks": "374",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "374"
+    },
+    {
+     "action_type": "purchase",
+     "value": "10"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "9862.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-07-19",
+   "date_stop": "2026-07-19",
+   "campaign_id": "120210000000003",
+   "campaign_name": "Creator_Video",
+   "account_currency": "EGP",
+   "spend": "1822.36",
+   "impressions": "58229",
+   "clicks": "880",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "880"
+    },
+    {
+     "action_type": "purchase",
+     "value": "13"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "11256.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-07-20",
+   "date_stop": "2026-07-20",
+   "campaign_id": "120210000000001",
+   "campaign_name": "Prospecting_Broad",
+   "account_currency": "EGP",
+   "spend": "3636.28",
+   "impressions": "88042",
+   "clicks": "1053",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "1053"
+    },
+    {
+     "action_type": "purchase",
+     "value": "11"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "11087.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-07-20",
+   "date_stop": "2026-07-20",
+   "campaign_id": "120210000000002",
+   "campaign_name": "Retargeting_30d",
+   "account_currency": "EGP",
+   "spend": "1173.56",
+   "impressions": "18052",
+   "clicks": "369",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "369"
+    },
+    {
+     "action_type": "purchase",
+     "value": "10"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "10137.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-07-20",
+   "date_stop": "2026-07-20",
+   "campaign_id": "120210000000003",
+   "campaign_name": "Creator_Video",
+   "account_currency": "EGP",
+   "spend": "1577.22",
+   "impressions": "55432",
+   "clicks": "750",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "750"
+    },
+    {
+     "action_type": "purchase",
+     "value": "10"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "8385.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-07-21",
+   "date_stop": "2026-07-21",
+   "campaign_id": "120210000000001",
+   "campaign_name": "Prospecting_Broad",
+   "account_currency": "EGP",
+   "spend": "3697.26",
+   "impressions": "96972",
+   "clicks": "1160",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "1160"
+    },
+    {
+     "action_type": "purchase",
+     "value": "13"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "10815.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-07-21",
+   "date_stop": "2026-07-21",
+   "campaign_id": "120210000000002",
+   "campaign_name": "Retargeting_30d",
+   "account_currency": "EGP",
+   "spend": "1257.82",
+   "impressions": "20430",
+   "clicks": "350",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "350"
+    },
+    {
+     "action_type": "purchase",
+     "value": "10"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "10083.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-07-21",
+   "date_stop": "2026-07-21",
+   "campaign_id": "120210000000003",
+   "campaign_name": "Creator_Video",
+   "account_currency": "EGP",
+   "spend": "1787.44",
+   "impressions": "60765",
+   "clicks": "781",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "781"
+    },
+    {
+     "action_type": "purchase",
+     "value": "10"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "10845.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-07-22",
+   "date_stop": "2026-07-22",
+   "campaign_id": "120210000000001",
+   "campaign_name": "Prospecting_Broad",
+   "account_currency": "EGP",
+   "spend": "3613.99",
+   "impressions": "99269",
+   "clicks": "1049",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "1049"
+    },
+    {
+     "action_type": "purchase",
+     "value": "10"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "9977.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-07-22",
+   "date_stop": "2026-07-22",
+   "campaign_id": "120210000000002",
+   "campaign_name": "Retargeting_30d",
+   "account_currency": "EGP",
+   "spend": "1285.81",
+   "impressions": "20190",
+   "clicks": "356",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "356"
+    },
+    {
+     "action_type": "purchase",
+     "value": "9"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "8589.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-07-22",
+   "date_stop": "2026-07-22",
+   "campaign_id": "120210000000003",
+   "campaign_name": "Creator_Video",
+   "account_currency": "EGP",
+   "spend": "1860.72",
+   "impressions": "64269",
+   "clicks": "987",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "987"
+    },
+    {
+     "action_type": "purchase",
+     "value": "10"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "9073.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-07-23",
+   "date_stop": "2026-07-23",
+   "campaign_id": "120210000000001",
+   "campaign_name": "Prospecting_Broad",
+   "account_currency": "EGP",
+   "spend": "3166.33",
+   "impressions": "86169",
+   "clicks": "864",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "864"
+    },
+    {
+     "action_type": "purchase",
+     "value": "10"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "11554.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-07-23",
+   "date_stop": "2026-07-23",
+   "campaign_id": "120210000000002",
+   "campaign_name": "Retargeting_30d",
+   "account_currency": "EGP",
+   "spend": "1292.35",
+   "impressions": "22281",
+   "clicks": "465",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "465"
+    },
+    {
+     "action_type": "purchase",
+     "value": "10"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "11543.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-07-23",
+   "date_stop": "2026-07-23",
+   "campaign_id": "120210000000003",
+   "campaign_name": "Creator_Video",
+   "account_currency": "EGP",
+   "spend": "1622.29",
+   "impressions": "53667",
+   "clicks": "685",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "685"
+    },
+    {
+     "action_type": "purchase",
+     "value": "9"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "9433.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-07-24",
+   "date_stop": "2026-07-24",
+   "campaign_id": "120210000000001",
+   "campaign_name": "Prospecting_Broad",
+   "account_currency": "EGP",
+   "spend": "3151.15",
+   "impressions": "86061",
+   "clicks": "953",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "953"
+    },
+    {
+     "action_type": "purchase",
+     "value": "9"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "10402.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-07-24",
+   "date_stop": "2026-07-24",
+   "campaign_id": "120210000000002",
+   "campaign_name": "Retargeting_30d",
+   "account_currency": "EGP",
+   "spend": "1087.36",
+   "impressions": "16786",
+   "clicks": "333",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "333"
+    },
+    {
+     "action_type": "purchase",
+     "value": "9"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "8879.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-07-24",
+   "date_stop": "2026-07-24",
+   "campaign_id": "120210000000003",
+   "campaign_name": "Creator_Video",
+   "account_currency": "EGP",
+   "spend": "1850.86",
+   "impressions": "62706",
+   "clicks": "931",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "931"
+    },
+    {
+     "action_type": "purchase",
+     "value": "15"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "13372.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-07-25",
+   "date_stop": "2026-07-25",
+   "campaign_id": "120210000000001",
+   "campaign_name": "Prospecting_Broad",
+   "account_currency": "EGP",
+   "spend": "3319.13",
+   "impressions": "88501",
+   "clicks": "1066",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "1066"
+    },
+    {
+     "action_type": "purchase",
+     "value": "14"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "15526.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-07-25",
+   "date_stop": "2026-07-25",
+   "campaign_id": "120210000000002",
+   "campaign_name": "Retargeting_30d",
+   "account_currency": "EGP",
+   "spend": "1130.27",
+   "impressions": "19069",
+   "clicks": "336",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "336"
+    },
+    {
+     "action_type": "purchase",
+     "value": "12"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "15021.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-07-25",
+   "date_stop": "2026-07-25",
+   "campaign_id": "120210000000003",
+   "campaign_name": "Creator_Video",
+   "account_currency": "EGP",
+   "spend": "1901.30",
+   "impressions": "61110",
+   "clicks": "925",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "925"
+    },
+    {
+     "action_type": "purchase",
+     "value": "12"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "12747.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-07-26",
+   "date_stop": "2026-07-26",
+   "campaign_id": "120210000000001",
+   "campaign_name": "Prospecting_Broad",
+   "account_currency": "EGP",
+   "spend": "3984.89",
+   "impressions": "101054",
+   "clicks": "1163",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "1163"
+    },
+    {
+     "action_type": "purchase",
+     "value": "18"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "15893.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-07-26",
+   "date_stop": "2026-07-26",
+   "campaign_id": "120210000000002",
+   "campaign_name": "Retargeting_30d",
+   "account_currency": "EGP",
+   "spend": "1226.25",
+   "impressions": "19648",
+   "clicks": "343",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "343"
+    },
+    {
+     "action_type": "purchase",
+     "value": "10"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "11322.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-07-26",
+   "date_stop": "2026-07-26",
+   "campaign_id": "120210000000003",
+   "campaign_name": "Creator_Video",
+   "account_currency": "EGP",
+   "spend": "1730.56",
+   "impressions": "61650",
+   "clicks": "813",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "813"
+    },
+    {
+     "action_type": "purchase",
+     "value": "12"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "10521.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-07-27",
+   "date_stop": "2026-07-27",
+   "campaign_id": "120210000000001",
+   "campaign_name": "Prospecting_Broad",
+   "account_currency": "EGP",
+   "spend": "3406.55",
+   "impressions": "83061",
+   "clicks": "917",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "917"
+    },
+    {
+     "action_type": "purchase",
+     "value": "10"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "8119.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-07-27",
+   "date_stop": "2026-07-27",
+   "campaign_id": "120210000000002",
+   "campaign_name": "Retargeting_30d",
+   "account_currency": "EGP",
+   "spend": "1114.75",
+   "impressions": "18933",
+   "clicks": "335",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "335"
+    },
+    {
+     "action_type": "purchase",
+     "value": "9"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "10100.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-07-27",
+   "date_stop": "2026-07-27",
+   "campaign_id": "120210000000003",
+   "campaign_name": "Creator_Video",
+   "account_currency": "EGP",
+   "spend": "1828.27",
+   "impressions": "65719",
+   "clicks": "948",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "948"
+    },
+    {
+     "action_type": "purchase",
+     "value": "8"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "7891.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-07-28",
+   "date_stop": "2026-07-28",
+   "campaign_id": "120210000000001",
+   "campaign_name": "Prospecting_Broad",
+   "account_currency": "EGP",
+   "spend": "3257.79",
+   "impressions": "84438",
+   "clicks": "837",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "837"
+    },
+    {
+     "action_type": "purchase",
+     "value": "9"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "10213.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-07-28",
+   "date_stop": "2026-07-28",
+   "campaign_id": "120210000000002",
+   "campaign_name": "Retargeting_30d",
+   "account_currency": "EGP",
+   "spend": "1157.48",
+   "impressions": "19985",
+   "clicks": "356",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "356"
+    },
+    {
+     "action_type": "purchase",
+     "value": "8"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "9608.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-07-28",
+   "date_stop": "2026-07-28",
+   "campaign_id": "120210000000003",
+   "campaign_name": "Creator_Video",
+   "account_currency": "EGP",
+   "spend": "1753.51",
+   "impressions": "64339",
+   "clicks": "951",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "951"
+    },
+    {
+     "action_type": "purchase",
+     "value": "13"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "10986.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-07-29",
+   "date_stop": "2026-07-29",
+   "campaign_id": "120210000000001",
+   "campaign_name": "Prospecting_Broad",
+   "account_currency": "EGP",
+   "spend": "3414.98",
+   "impressions": "90634",
+   "clicks": "959",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "959"
+    },
+    {
+     "action_type": "purchase",
+     "value": "10"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "10455.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-07-29",
+   "date_stop": "2026-07-29",
+   "campaign_id": "120210000000002",
+   "campaign_name": "Retargeting_30d",
+   "account_currency": "EGP",
+   "spend": "1355.89",
+   "impressions": "21995",
+   "clicks": "436",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "436"
+    },
+    {
+     "action_type": "purchase",
+     "value": "9"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "11403.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-07-29",
+   "date_stop": "2026-07-29",
+   "campaign_id": "120210000000003",
+   "campaign_name": "Creator_Video",
+   "account_currency": "EGP",
+   "spend": "1948.90",
+   "impressions": "63775",
+   "clicks": "925",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "925"
+    },
+    {
+     "action_type": "purchase",
+     "value": "10"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "9479.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-07-30",
+   "date_stop": "2026-07-30",
+   "campaign_id": "120210000000001",
+   "campaign_name": "Prospecting_Broad",
+   "account_currency": "EGP",
+   "spend": "3191.90",
+   "impressions": "84002",
+   "clicks": "852",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "852"
+    },
+    {
+     "action_type": "purchase",
+     "value": "9"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "8671.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-07-30",
+   "date_stop": "2026-07-30",
+   "campaign_id": "120210000000002",
+   "campaign_name": "Retargeting_30d",
+   "account_currency": "EGP",
+   "spend": "1300.24",
+   "impressions": "22891",
+   "clicks": "430",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "430"
+    },
+    {
+     "action_type": "purchase",
+     "value": "14"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "14719.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-07-30",
+   "date_stop": "2026-07-30",
+   "campaign_id": "120210000000003",
+   "campaign_name": "Creator_Video",
+   "account_currency": "EGP",
+   "spend": "1963.20",
+   "impressions": "69610",
+   "clicks": "1000",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "1000"
+    },
+    {
+     "action_type": "purchase",
+     "value": "9"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "7557.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-07-31",
+   "date_stop": "2026-07-31",
+   "campaign_id": "120210000000001",
+   "campaign_name": "Prospecting_Broad",
+   "account_currency": "EGP",
+   "spend": "3558.22",
+   "impressions": "96147",
+   "clicks": "1020",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "1020"
+    },
+    {
+     "action_type": "purchase",
+     "value": "12"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "11003.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-07-31",
+   "date_stop": "2026-07-31",
+   "campaign_id": "120210000000002",
+   "campaign_name": "Retargeting_30d",
+   "account_currency": "EGP",
+   "spend": "1407.64",
+   "impressions": "23821",
+   "clicks": "436",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "436"
+    },
+    {
+     "action_type": "purchase",
+     "value": "15"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "14925.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-07-31",
+   "date_stop": "2026-07-31",
+   "campaign_id": "120210000000003",
+   "campaign_name": "Creator_Video",
+   "account_currency": "EGP",
+   "spend": "1960.25",
+   "impressions": "63375",
+   "clicks": "851",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "851"
+    },
+    {
+     "action_type": "purchase",
+     "value": "9"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "8336.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-08-01",
+   "date_stop": "2026-08-01",
+   "campaign_id": "120210000000001",
+   "campaign_name": "Prospecting_Broad",
+   "account_currency": "EGP",
+   "spend": "3372.42",
+   "impressions": "88446",
+   "clicks": "937",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "937"
+    },
+    {
+     "action_type": "purchase",
+     "value": "10"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "11223.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-08-01",
+   "date_stop": "2026-08-01",
+   "campaign_id": "120210000000002",
+   "campaign_name": "Retargeting_30d",
+   "account_currency": "EGP",
+   "spend": "1126.60",
+   "impressions": "17653",
+   "clicks": "346",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "346"
+    },
+    {
+     "action_type": "purchase",
+     "value": "15"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "14598.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-08-01",
+   "date_stop": "2026-08-01",
+   "campaign_id": "120210000000003",
+   "campaign_name": "Creator_Video",
+   "account_currency": "EGP",
+   "spend": "2039.44",
+   "impressions": "72428",
+   "clicks": "985",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "985"
+    },
+    {
+     "action_type": "purchase",
+     "value": "18"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "14451.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-08-02",
+   "date_stop": "2026-08-02",
+   "campaign_id": "120210000000001",
+   "campaign_name": "Prospecting_Broad",
+   "account_currency": "EGP",
+   "spend": "3927.34",
+   "impressions": "101613",
+   "clicks": "1211",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "1211"
+    },
+    {
+     "action_type": "purchase",
+     "value": "17"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "17580.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-08-02",
+   "date_stop": "2026-08-02",
+   "campaign_id": "120210000000002",
+   "campaign_name": "Retargeting_30d",
+   "account_currency": "EGP",
+   "spend": "1280.13",
+   "impressions": "20715",
+   "clicks": "372",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "372"
+    },
+    {
+     "action_type": "purchase",
+     "value": "9"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "9230.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-08-02",
+   "date_stop": "2026-08-02",
+   "campaign_id": "120210000000003",
+   "campaign_name": "Creator_Video",
+   "account_currency": "EGP",
+   "spend": "1761.09",
+   "impressions": "58534",
+   "clicks": "789",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "789"
+    },
+    {
+     "action_type": "purchase",
+     "value": "8"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "8429.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-08-03",
+   "date_stop": "2026-08-03",
+   "campaign_id": "120210000000001",
+   "campaign_name": "Prospecting_Broad",
+   "account_currency": "EGP",
+   "spend": "3824.87",
+   "impressions": "96599",
+   "clicks": "966",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "966"
+    },
+    {
+     "action_type": "purchase",
+     "value": "9"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "8945.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-08-03",
+   "date_stop": "2026-08-03",
+   "campaign_id": "120210000000002",
+   "campaign_name": "Retargeting_30d",
+   "account_currency": "EGP",
+   "spend": "1196.47",
+   "impressions": "19684",
+   "clicks": "388",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "388"
+    },
+    {
+     "action_type": "purchase",
+     "value": "9"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "8073.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-08-03",
+   "date_stop": "2026-08-03",
+   "campaign_id": "120210000000003",
+   "campaign_name": "Creator_Video",
+   "account_currency": "EGP",
+   "spend": "1872.82",
+   "impressions": "60359",
+   "clicks": "776",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "776"
+    },
+    {
+     "action_type": "purchase",
+     "value": "10"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "8611.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-08-04",
+   "date_stop": "2026-08-04",
+   "campaign_id": "120210000000001",
+   "campaign_name": "Prospecting_Broad",
+   "account_currency": "EGP",
+   "spend": "3762.63",
+   "impressions": "91677",
+   "clicks": "1004",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "1004"
+    },
+    {
+     "action_type": "purchase",
+     "value": "13"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "11671.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-08-04",
+   "date_stop": "2026-08-04",
+   "campaign_id": "120210000000002",
+   "campaign_name": "Retargeting_30d",
+   "account_currency": "EGP",
+   "spend": "1348.76",
+   "impressions": "21581",
+   "clicks": "400",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "400"
+    },
+    {
+     "action_type": "purchase",
+     "value": "8"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "9415.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-08-04",
+   "date_stop": "2026-08-04",
+   "campaign_id": "120210000000003",
+   "campaign_name": "Creator_Video",
+   "account_currency": "EGP",
+   "spend": "1731.38",
+   "impressions": "62911",
+   "clicks": "805",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "805"
+    },
+    {
+     "action_type": "purchase",
+     "value": "11"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "11295.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-08-05",
+   "date_stop": "2026-08-05",
+   "campaign_id": "120210000000001",
+   "campaign_name": "Prospecting_Broad",
+   "account_currency": "EGP",
+   "spend": "3938.05",
+   "impressions": "101935",
+   "clicks": "1105",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "1105"
+    },
+    {
+     "action_type": "purchase",
+     "value": "11"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "9821.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-08-05",
+   "date_stop": "2026-08-05",
+   "campaign_id": "120210000000002",
+   "campaign_name": "Retargeting_30d",
+   "account_currency": "EGP",
+   "spend": "1333.42",
+   "impressions": "20596",
+   "clicks": "379",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "379"
+    },
+    {
+     "action_type": "purchase",
+     "value": "8"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "6982.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-08-05",
+   "date_stop": "2026-08-05",
+   "campaign_id": "120210000000003",
+   "campaign_name": "Creator_Video",
+   "account_currency": "EGP",
+   "spend": "2027.11",
+   "impressions": "68277",
+   "clicks": "1029",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "1029"
+    },
+    {
+     "action_type": "purchase",
+     "value": "11"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "10722.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-08-06",
+   "date_stop": "2026-08-06",
+   "campaign_id": "120210000000001",
+   "campaign_name": "Prospecting_Broad",
+   "account_currency": "EGP",
+   "spend": "4096.76",
+   "impressions": "101947",
+   "clicks": "1210",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "1210"
+    },
+    {
+     "action_type": "purchase",
+     "value": "10"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "9479.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-08-06",
+   "date_stop": "2026-08-06",
+   "campaign_id": "120210000000002",
+   "campaign_name": "Retargeting_30d",
+   "account_currency": "EGP",
+   "spend": "1249.70",
+   "impressions": "21283",
+   "clicks": "376",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "376"
+    },
+    {
+     "action_type": "purchase",
+     "value": "9"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "8297.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-08-06",
+   "date_stop": "2026-08-06",
+   "campaign_id": "120210000000003",
+   "campaign_name": "Creator_Video",
+   "account_currency": "EGP",
+   "spend": "1689.05",
+   "impressions": "53780",
+   "clicks": "752",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "752"
+    },
+    {
+     "action_type": "purchase",
+     "value": "8"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "8345.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-08-07",
+   "date_stop": "2026-08-07",
+   "campaign_id": "120210000000001",
+   "campaign_name": "Prospecting_Broad",
+   "account_currency": "EGP",
+   "spend": "3372.16",
+   "impressions": "88646",
+   "clicks": "933",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "933"
+    },
+    {
+     "action_type": "purchase",
+     "value": "11"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "10976.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-08-07",
+   "date_stop": "2026-08-07",
+   "campaign_id": "120210000000002",
+   "campaign_name": "Retargeting_30d",
+   "account_currency": "EGP",
+   "spend": "1363.77",
+   "impressions": "21102",
+   "clicks": "365",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "365"
+    },
+    {
+     "action_type": "purchase",
+     "value": "8"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "8333.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-08-07",
+   "date_stop": "2026-08-07",
+   "campaign_id": "120210000000003",
+   "campaign_name": "Creator_Video",
+   "account_currency": "EGP",
+   "spend": "1788.62",
+   "impressions": "62697",
+   "clicks": "902",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "902"
+    },
+    {
+     "action_type": "purchase",
+     "value": "14"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "12773.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-08-08",
+   "date_stop": "2026-08-08",
+   "campaign_id": "120210000000001",
+   "campaign_name": "Prospecting_Broad",
+   "account_currency": "EGP",
+   "spend": "4143.92",
+   "impressions": "102973",
+   "clicks": "1219",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "1219"
+    },
+    {
+     "action_type": "purchase",
+     "value": "16"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "16398.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-08-08",
+   "date_stop": "2026-08-08",
+   "campaign_id": "120210000000002",
+   "campaign_name": "Retargeting_30d",
+   "account_currency": "EGP",
+   "spend": "1146.06",
+   "impressions": "17830",
+   "clicks": "335",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "335"
+    },
+    {
+     "action_type": "purchase",
+     "value": "9"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "11877.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-08-08",
+   "date_stop": "2026-08-08",
+   "campaign_id": "120210000000003",
+   "campaign_name": "Creator_Video",
+   "account_currency": "EGP",
+   "spend": "2008.22",
+   "impressions": "67154",
+   "clicks": "993",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "993"
+    },
+    {
+     "action_type": "purchase",
+     "value": "10"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "9247.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-08-09",
+   "date_stop": "2026-08-09",
+   "campaign_id": "120210000000001",
+   "campaign_name": "Prospecting_Broad",
+   "account_currency": "EGP",
+   "spend": "3538.01",
+   "impressions": "86698",
+   "clicks": "993",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "993"
+    },
+    {
+     "action_type": "purchase",
+     "value": "8"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "8826.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-08-09",
+   "date_stop": "2026-08-09",
+   "campaign_id": "120210000000002",
+   "campaign_name": "Retargeting_30d",
+   "account_currency": "EGP",
+   "spend": "1208.13",
+   "impressions": "19866",
+   "clicks": "367",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "367"
+    },
+    {
+     "action_type": "purchase",
+     "value": "11"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "12774.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-08-09",
+   "date_stop": "2026-08-09",
+   "campaign_id": "120210000000003",
+   "campaign_name": "Creator_Video",
+   "account_currency": "EGP",
+   "spend": "1734.09",
+   "impressions": "56284",
+   "clicks": "836",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "836"
+    },
+    {
+     "action_type": "purchase",
+     "value": "9"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "7475.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-08-10",
+   "date_stop": "2026-08-10",
+   "campaign_id": "120210000000001",
+   "campaign_name": "Prospecting_Broad",
+   "account_currency": "EGP",
+   "spend": "4101.19",
+   "impressions": "102201",
+   "clicks": "1047",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "1047"
+    },
+    {
+     "action_type": "purchase",
+     "value": "10"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "9107.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-08-10",
+   "date_stop": "2026-08-10",
+   "campaign_id": "120210000000002",
+   "campaign_name": "Retargeting_30d",
+   "account_currency": "EGP",
+   "spend": "1378.38",
+   "impressions": "23335",
+   "clicks": "412",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "412"
+    },
+    {
+     "action_type": "purchase",
+     "value": "8"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "8941.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-08-10",
+   "date_stop": "2026-08-10",
+   "campaign_id": "120210000000003",
+   "campaign_name": "Creator_Video",
+   "account_currency": "EGP",
+   "spend": "1853.05",
+   "impressions": "61939",
+   "clicks": "859",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "859"
+    },
+    {
+     "action_type": "purchase",
+     "value": "8"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "8696.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-08-11",
+   "date_stop": "2026-08-11",
+   "campaign_id": "120210000000001",
+   "campaign_name": "Prospecting_Broad",
+   "account_currency": "EGP",
+   "spend": "3323.24",
+   "impressions": "84067",
+   "clicks": "1000",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "1000"
+    },
+    {
+     "action_type": "purchase",
+     "value": "7"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "7539.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-08-11",
+   "date_stop": "2026-08-11",
+   "campaign_id": "120210000000002",
+   "campaign_name": "Retargeting_30d",
+   "account_currency": "EGP",
+   "spend": "1203.32",
+   "impressions": "20907",
+   "clicks": "420",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "420"
+    },
+    {
+     "action_type": "purchase",
+     "value": "8"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "8845.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-08-11",
+   "date_stop": "2026-08-11",
+   "campaign_id": "120210000000003",
+   "campaign_name": "Creator_Video",
+   "account_currency": "EGP",
+   "spend": "1911.43",
+   "impressions": "70583",
+   "clicks": "938",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "938"
+    },
+    {
+     "action_type": "purchase",
+     "value": "11"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "11317.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-08-12",
+   "date_stop": "2026-08-12",
+   "campaign_id": "120210000000001",
+   "campaign_name": "Prospecting_Broad",
+   "account_currency": "EGP",
+   "spend": "3508.44",
+   "impressions": "99127",
+   "clicks": "1001",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "1001"
+    },
+    {
+     "action_type": "purchase",
+     "value": "10"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "10498.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-08-12",
+   "date_stop": "2026-08-12",
+   "campaign_id": "120210000000002",
+   "campaign_name": "Retargeting_30d",
+   "account_currency": "EGP",
+   "spend": "1427.60",
+   "impressions": "21558",
+   "clicks": "420",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "420"
+    },
+    {
+     "action_type": "purchase",
+     "value": "8"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "8066.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-08-12",
+   "date_stop": "2026-08-12",
+   "campaign_id": "120210000000003",
+   "campaign_name": "Creator_Video",
+   "account_currency": "EGP",
+   "spend": "1758.33",
+   "impressions": "57178",
+   "clicks": "773",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "773"
+    },
+    {
+     "action_type": "purchase",
+     "value": "7"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "7504.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-08-13",
+   "date_stop": "2026-08-13",
+   "campaign_id": "120210000000001",
+   "campaign_name": "Prospecting_Broad",
+   "account_currency": "EGP",
+   "spend": "3346.48",
+   "impressions": "87406",
+   "clicks": "1034",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "1034"
+    },
+    {
+     "action_type": "purchase",
+     "value": "10"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "9759.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-08-13",
+   "date_stop": "2026-08-13",
+   "campaign_id": "120210000000002",
+   "campaign_name": "Retargeting_30d",
+   "account_currency": "EGP",
+   "spend": "1283.09",
+   "impressions": "19353",
+   "clicks": "356",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "356"
+    },
+    {
+     "action_type": "purchase",
+     "value": "9"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "10094.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-08-13",
+   "date_stop": "2026-08-13",
+   "campaign_id": "120210000000003",
+   "campaign_name": "Creator_Video",
+   "account_currency": "EGP",
+   "spend": "1762.56",
+   "impressions": "58963",
+   "clicks": "833",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "833"
+    },
+    {
+     "action_type": "purchase",
+     "value": "13"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "10272.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-08-14",
+   "date_stop": "2026-08-14",
+   "campaign_id": "120210000000001",
+   "campaign_name": "Prospecting_Broad",
+   "account_currency": "EGP",
+   "spend": "3359.77",
+   "impressions": "84410",
+   "clicks": "997",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "997"
+    },
+    {
+     "action_type": "purchase",
+     "value": "15"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "15641.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-08-14",
+   "date_stop": "2026-08-14",
+   "campaign_id": "120210000000002",
+   "campaign_name": "Retargeting_30d",
+   "account_currency": "EGP",
+   "spend": "1427.03",
+   "impressions": "21969",
+   "clicks": "399",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "399"
+    },
+    {
+     "action_type": "purchase",
+     "value": "10"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "9713.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-08-14",
+   "date_stop": "2026-08-14",
+   "campaign_id": "120210000000003",
+   "campaign_name": "Creator_Video",
+   "account_currency": "EGP",
+   "spend": "2017.04",
+   "impressions": "65173",
+   "clicks": "840",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "840"
+    },
+    {
+     "action_type": "purchase",
+     "value": "14"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "11590.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-08-15",
+   "date_stop": "2026-08-15",
+   "campaign_id": "120210000000001",
+   "campaign_name": "Prospecting_Broad",
+   "account_currency": "EGP",
+   "spend": "3666.47",
+   "impressions": "102858",
+   "clicks": "1216",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "1216"
+    },
+    {
+     "action_type": "purchase",
+     "value": "16"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "15782.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-08-15",
+   "date_stop": "2026-08-15",
+   "campaign_id": "120210000000002",
+   "campaign_name": "Retargeting_30d",
+   "account_currency": "EGP",
+   "spend": "1320.88",
+   "impressions": "22516",
+   "clicks": "397",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "397"
+    },
+    {
+     "action_type": "purchase",
+     "value": "15"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "12685.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-08-15",
+   "date_stop": "2026-08-15",
+   "campaign_id": "120210000000003",
+   "campaign_name": "Creator_Video",
+   "account_currency": "EGP",
+   "spend": "1742.28",
+   "impressions": "61332",
+   "clicks": "846",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "846"
+    },
+    {
+     "action_type": "purchase",
+     "value": "13"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "11490.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-08-16",
+   "date_stop": "2026-08-16",
+   "campaign_id": "120210000000001",
+   "campaign_name": "Prospecting_Broad",
+   "account_currency": "EGP",
+   "spend": "3372.75",
+   "impressions": "83910",
+   "clicks": "876",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "876"
+    },
+    {
+     "action_type": "purchase",
+     "value": "11"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "10154.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-08-16",
+   "date_stop": "2026-08-16",
+   "campaign_id": "120210000000002",
+   "campaign_name": "Retargeting_30d",
+   "account_currency": "EGP",
+   "spend": "1220.32",
+   "impressions": "18775",
+   "clicks": "347",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "347"
+    },
+    {
+     "action_type": "purchase",
+     "value": "7"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "6461.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-08-16",
+   "date_stop": "2026-08-16",
+   "campaign_id": "120210000000003",
+   "campaign_name": "Creator_Video",
+   "account_currency": "EGP",
+   "spend": "1978.94",
+   "impressions": "67196",
+   "clicks": "981",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "981"
+    },
+    {
+     "action_type": "purchase",
+     "value": "12"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "10936.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-08-17",
+   "date_stop": "2026-08-17",
+   "campaign_id": "120210000000001",
+   "campaign_name": "Prospecting_Broad",
+   "account_currency": "EGP",
+   "spend": "4238.58",
+   "impressions": "117502",
+   "clicks": "1302",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "1302"
+    },
+    {
+     "action_type": "purchase",
+     "value": "14"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "14231.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-08-17",
+   "date_stop": "2026-08-17",
+   "campaign_id": "120210000000002",
+   "campaign_name": "Retargeting_30d",
+   "account_currency": "EGP",
+   "spend": "1208.68",
+   "impressions": "20713",
+   "clicks": "395",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "395"
+    },
+    {
+     "action_type": "purchase",
+     "value": "10"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "11101.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-08-17",
+   "date_stop": "2026-08-17",
+   "campaign_id": "120210000000003",
+   "campaign_name": "Creator_Video",
+   "account_currency": "EGP",
+   "spend": "1765.20",
+   "impressions": "59411",
+   "clicks": "767",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "767"
+    },
+    {
+     "action_type": "purchase",
+     "value": "8"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "5896.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-08-18",
+   "date_stop": "2026-08-18",
+   "campaign_id": "120210000000001",
+   "campaign_name": "Prospecting_Broad",
+   "account_currency": "EGP",
+   "spend": "4283.85",
+   "impressions": "107244",
+   "clicks": "1159",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "1159"
+    },
+    {
+     "action_type": "purchase",
+     "value": "13"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "13249.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-08-18",
+   "date_stop": "2026-08-18",
+   "campaign_id": "120210000000002",
+   "campaign_name": "Retargeting_30d",
+   "account_currency": "EGP",
+   "spend": "1217.95",
+   "impressions": "20946",
+   "clicks": "377",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "377"
+    },
+    {
+     "action_type": "purchase",
+     "value": "12"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "13082.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-08-18",
+   "date_stop": "2026-08-18",
+   "campaign_id": "120210000000003",
+   "campaign_name": "Creator_Video",
+   "account_currency": "EGP",
+   "spend": "1883.84",
+   "impressions": "62176",
+   "clicks": "861",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "861"
+    },
+    {
+     "action_type": "purchase",
+     "value": "8"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "8313.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-08-19",
+   "date_stop": "2026-08-19",
+   "campaign_id": "120210000000001",
+   "campaign_name": "Prospecting_Broad",
+   "account_currency": "EGP",
+   "spend": "4311.33",
+   "impressions": "119502",
+   "clicks": "1356",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "1356"
+    },
+    {
+     "action_type": "purchase",
+     "value": "15"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "15680.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-08-19",
+   "date_stop": "2026-08-19",
+   "campaign_id": "120210000000002",
+   "campaign_name": "Retargeting_30d",
+   "account_currency": "EGP",
+   "spend": "1350.46",
+   "impressions": "22641",
+   "clicks": "447",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "447"
+    },
+    {
+     "action_type": "purchase",
+     "value": "12"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "11812.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-08-19",
+   "date_stop": "2026-08-19",
+   "campaign_id": "120210000000003",
+   "campaign_name": "Creator_Video",
+   "account_currency": "EGP",
+   "spend": "2123.75",
+   "impressions": "69744",
+   "clicks": "986",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "986"
+    },
+    {
+     "action_type": "purchase",
+     "value": "10"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "9324.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-08-20",
+   "date_stop": "2026-08-20",
+   "campaign_id": "120210000000001",
+   "campaign_name": "Prospecting_Broad",
+   "account_currency": "EGP",
+   "spend": "3772.65",
+   "impressions": "101368",
+   "clicks": "1018",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "1018"
+    },
+    {
+     "action_type": "purchase",
+     "value": "11"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "9330.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-08-20",
+   "date_stop": "2026-08-20",
+   "campaign_id": "120210000000002",
+   "campaign_name": "Retargeting_30d",
+   "account_currency": "EGP",
+   "spend": "1335.18",
+   "impressions": "22247",
+   "clicks": "386",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "386"
+    },
+    {
+     "action_type": "purchase",
+     "value": "12"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "11288.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-08-20",
+   "date_stop": "2026-08-20",
+   "campaign_id": "120210000000003",
+   "campaign_name": "Creator_Video",
+   "account_currency": "EGP",
+   "spend": "2182.30",
+   "impressions": "77161",
+   "clicks": "1029",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "1029"
+    },
+    {
+     "action_type": "purchase",
+     "value": "12"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "9958.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-08-21",
+   "date_stop": "2026-08-21",
+   "campaign_id": "120210000000001",
+   "campaign_name": "Prospecting_Broad",
+   "account_currency": "EGP",
+   "spend": "4238.78",
+   "impressions": "105117",
+   "clicks": "1188",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "1188"
+    },
+    {
+     "action_type": "purchase",
+     "value": "14"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "15800.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-08-21",
+   "date_stop": "2026-08-21",
+   "campaign_id": "120210000000002",
+   "campaign_name": "Retargeting_30d",
+   "account_currency": "EGP",
+   "spend": "1308.26",
+   "impressions": "21756",
+   "clicks": "417",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "417"
+    },
+    {
+     "action_type": "purchase",
+     "value": "12"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "11363.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-08-21",
+   "date_stop": "2026-08-21",
+   "campaign_id": "120210000000003",
+   "campaign_name": "Creator_Video",
+   "account_currency": "EGP",
+   "spend": "1969.34",
+   "impressions": "68665",
+   "clicks": "913",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "913"
+    },
+    {
+     "action_type": "purchase",
+     "value": "10"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "8352.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-08-22",
+   "date_stop": "2026-08-22",
+   "campaign_id": "120210000000001",
+   "campaign_name": "Prospecting_Broad",
+   "account_currency": "EGP",
+   "spend": "4323.94",
+   "impressions": "117546",
+   "clicks": "1214",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "1214"
+    },
+    {
+     "action_type": "purchase",
+     "value": "15"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "13370.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-08-22",
+   "date_stop": "2026-08-22",
+   "campaign_id": "120210000000002",
+   "campaign_name": "Retargeting_30d",
+   "account_currency": "EGP",
+   "spend": "1278.30",
+   "impressions": "22223",
+   "clicks": "415",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "415"
+    },
+    {
+     "action_type": "purchase",
+     "value": "15"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "15930.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-08-22",
+   "date_stop": "2026-08-22",
+   "campaign_id": "120210000000003",
+   "campaign_name": "Creator_Video",
+   "account_currency": "EGP",
+   "spend": "2074.23",
+   "impressions": "74379",
+   "clicks": "1077",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "1077"
+    },
+    {
+     "action_type": "purchase",
+     "value": "14"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "12837.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-08-23",
+   "date_stop": "2026-08-23",
+   "campaign_id": "120210000000001",
+   "campaign_name": "Prospecting_Broad",
+   "account_currency": "EGP",
+   "spend": "3576.86",
+   "impressions": "95499",
+   "clicks": "954",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "954"
+    },
+    {
+     "action_type": "purchase",
+     "value": "11"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "10983.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-08-23",
+   "date_stop": "2026-08-23",
+   "campaign_id": "120210000000002",
+   "campaign_name": "Retargeting_30d",
+   "account_currency": "EGP",
+   "spend": "1372.25",
+   "impressions": "21645",
+   "clicks": "397",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "397"
+    },
+    {
+     "action_type": "purchase",
+     "value": "13"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "12783.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-08-23",
+   "date_stop": "2026-08-23",
+   "campaign_id": "120210000000003",
+   "campaign_name": "Creator_Video",
+   "account_currency": "EGP",
+   "spend": "1844.08",
+   "impressions": "62053",
+   "clicks": "901",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "901"
+    },
+    {
+     "action_type": "purchase",
+     "value": "14"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "15178.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-08-24",
+   "date_stop": "2026-08-24",
+   "campaign_id": "120210000000001",
+   "campaign_name": "Prospecting_Broad",
+   "account_currency": "EGP",
+   "spend": "4334.55",
+   "impressions": "107442",
+   "clicks": "1263",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "1263"
+    },
+    {
+     "action_type": "purchase",
+     "value": "10"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "11413.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-08-24",
+   "date_stop": "2026-08-24",
+   "campaign_id": "120210000000002",
+   "campaign_name": "Retargeting_30d",
+   "account_currency": "EGP",
+   "spend": "1361.71",
+   "impressions": "21879",
+   "clicks": "379",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "379"
+    },
+    {
+     "action_type": "purchase",
+     "value": "8"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "8826.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-08-24",
+   "date_stop": "2026-08-24",
+   "campaign_id": "120210000000003",
+   "campaign_name": "Creator_Video",
+   "account_currency": "EGP",
+   "spend": "2084.28",
+   "impressions": "69107",
+   "clicks": "1045",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "1045"
+    },
+    {
+     "action_type": "purchase",
+     "value": "13"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "11277.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-08-25",
+   "date_stop": "2026-08-25",
+   "campaign_id": "120210000000001",
+   "campaign_name": "Prospecting_Broad",
+   "account_currency": "EGP",
+   "spend": "4281.37",
+   "impressions": "111742",
+   "clicks": "1142",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "1142"
+    },
+    {
+     "action_type": "purchase",
+     "value": "11"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "9370.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-08-25",
+   "date_stop": "2026-08-25",
+   "campaign_id": "120210000000002",
+   "campaign_name": "Retargeting_30d",
+   "account_currency": "EGP",
+   "spend": "1428.58",
+   "impressions": "24094",
+   "clicks": "433",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "433"
+    },
+    {
+     "action_type": "purchase",
+     "value": "11"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "13341.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-08-25",
+   "date_stop": "2026-08-25",
+   "campaign_id": "120210000000003",
+   "campaign_name": "Creator_Video",
+   "account_currency": "EGP",
+   "spend": "1778.35",
+   "impressions": "59926",
+   "clicks": "824",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "824"
+    },
+    {
+     "action_type": "purchase",
+     "value": "9"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "8147.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-08-26",
+   "date_stop": "2026-08-26",
+   "campaign_id": "120210000000001",
+   "campaign_name": "Prospecting_Broad",
+   "account_currency": "EGP",
+   "spend": "3483.70",
+   "impressions": "96808",
+   "clicks": "1074",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "1074"
+    },
+    {
+     "action_type": "purchase",
+     "value": "11"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "11619.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-08-26",
+   "date_stop": "2026-08-26",
+   "campaign_id": "120210000000002",
+   "campaign_name": "Retargeting_30d",
+   "account_currency": "EGP",
+   "spend": "1207.30",
+   "impressions": "20792",
+   "clicks": "384",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "384"
+    },
+    {
+     "action_type": "purchase",
+     "value": "10"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "9746.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-08-26",
+   "date_stop": "2026-08-26",
+   "campaign_id": "120210000000003",
+   "campaign_name": "Creator_Video",
+   "account_currency": "EGP",
+   "spend": "2134.54",
+   "impressions": "73584",
+   "clicks": "1064",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "1064"
+    },
+    {
+     "action_type": "purchase",
+     "value": "11"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "8811.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-08-27",
+   "date_stop": "2026-08-27",
+   "campaign_id": "120210000000001",
+   "campaign_name": "Prospecting_Broad",
+   "account_currency": "EGP",
+   "spend": "4300.70",
+   "impressions": "118114",
+   "clicks": "1418",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "1418"
+    },
+    {
+     "action_type": "purchase",
+     "value": "15"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "15454.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-08-27",
+   "date_stop": "2026-08-27",
+   "campaign_id": "120210000000002",
+   "campaign_name": "Retargeting_30d",
+   "account_currency": "EGP",
+   "spend": "1358.57",
+   "impressions": "21138",
+   "clicks": "429",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "429"
+    },
+    {
+     "action_type": "purchase",
+     "value": "13"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "12202.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-08-27",
+   "date_stop": "2026-08-27",
+   "campaign_id": "120210000000003",
+   "campaign_name": "Creator_Video",
+   "account_currency": "EGP",
+   "spend": "1921.51",
+   "impressions": "69111",
+   "clicks": "872",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "872"
+    },
+    {
+     "action_type": "purchase",
+     "value": "10"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "8409.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-08-28",
+   "date_stop": "2026-08-28",
+   "campaign_id": "120210000000001",
+   "campaign_name": "Prospecting_Broad",
+   "account_currency": "EGP",
+   "spend": "4119.24",
+   "impressions": "111388",
+   "clicks": "1308",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "1308"
+    },
+    {
+     "action_type": "purchase",
+     "value": "13"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "13713.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-08-28",
+   "date_stop": "2026-08-28",
+   "campaign_id": "120210000000002",
+   "campaign_name": "Retargeting_30d",
+   "account_currency": "EGP",
+   "spend": "1275.51",
+   "impressions": "19317",
+   "clicks": "389",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "389"
+    },
+    {
+     "action_type": "purchase",
+     "value": "11"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "10048.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-08-28",
+   "date_stop": "2026-08-28",
+   "campaign_id": "120210000000003",
+   "campaign_name": "Creator_Video",
+   "account_currency": "EGP",
+   "spend": "2154.94",
+   "impressions": "74752",
+   "clicks": "1008",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "1008"
+    },
+    {
+     "action_type": "purchase",
+     "value": "10"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "9784.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-08-29",
+   "date_stop": "2026-08-29",
+   "campaign_id": "120210000000001",
+   "campaign_name": "Prospecting_Broad",
+   "account_currency": "EGP",
+   "spend": "3919.04",
+   "impressions": "101388",
+   "clicks": "1072",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "1072"
+    },
+    {
+     "action_type": "purchase",
+     "value": "16"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "17272.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-08-29",
+   "date_stop": "2026-08-29",
+   "campaign_id": "120210000000002",
+   "campaign_name": "Retargeting_30d",
+   "account_currency": "EGP",
+   "spend": "1290.13",
+   "impressions": "19709",
+   "clicks": "387",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "387"
+    },
+    {
+     "action_type": "purchase",
+     "value": "13"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "13352.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-08-29",
+   "date_stop": "2026-08-29",
+   "campaign_id": "120210000000003",
+   "campaign_name": "Creator_Video",
+   "account_currency": "EGP",
+   "spend": "2069.97",
+   "impressions": "76751",
+   "clicks": "1148",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "1148"
+    },
+    {
+     "action_type": "purchase",
+     "value": "15"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "13446.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-08-30",
+   "date_stop": "2026-08-30",
+   "campaign_id": "120210000000001",
+   "campaign_name": "Prospecting_Broad",
+   "account_currency": "EGP",
+   "spend": "3513.91",
+   "impressions": "98210",
+   "clicks": "1057",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "1057"
+    },
+    {
+     "action_type": "purchase",
+     "value": "14"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "13436.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-08-30",
+   "date_stop": "2026-08-30",
+   "campaign_id": "120210000000002",
+   "campaign_name": "Retargeting_30d",
+   "account_currency": "EGP",
+   "spend": "1425.57",
+   "impressions": "23147",
+   "clicks": "466",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "466"
+    },
+    {
+     "action_type": "purchase",
+     "value": "14"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "13858.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-08-30",
+   "date_stop": "2026-08-30",
+   "campaign_id": "120210000000003",
+   "campaign_name": "Creator_Video",
+   "account_currency": "EGP",
+   "spend": "2124.70",
+   "impressions": "69829",
+   "clicks": "992",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "992"
+    },
+    {
+     "action_type": "purchase",
+     "value": "9"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "9711.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-08-31",
+   "date_stop": "2026-08-31",
+   "campaign_id": "120210000000001",
+   "campaign_name": "Prospecting_Broad",
+   "account_currency": "EGP",
+   "spend": "3827.55",
+   "impressions": "103092",
+   "clicks": "1153",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "1153"
+    },
+    {
+     "action_type": "purchase",
+     "value": "13"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "12959.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-08-31",
+   "date_stop": "2026-08-31",
+   "campaign_id": "120210000000002",
+   "campaign_name": "Retargeting_30d",
+   "account_currency": "EGP",
+   "spend": "1274.98",
+   "impressions": "20419",
+   "clicks": "381",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "381"
+    },
+    {
+     "action_type": "purchase",
+     "value": "8"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "9787.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-08-31",
+   "date_stop": "2026-08-31",
+   "campaign_id": "120210000000003",
+   "campaign_name": "Creator_Video",
+   "account_currency": "EGP",
+   "spend": "2154.16",
+   "impressions": "75746",
+   "clicks": "1045",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "1045"
+    },
+    {
+     "action_type": "purchase",
+     "value": "11"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "10609.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-09-01",
+   "date_stop": "2026-09-01",
+   "campaign_id": "120210000000001",
+   "campaign_name": "Prospecting_Broad",
+   "account_currency": "EGP",
+   "spend": "3687.03",
+   "impressions": "94533",
+   "clicks": "1092",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "1092"
+    },
+    {
+     "action_type": "purchase",
+     "value": "10"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "8651.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-09-01",
+   "date_stop": "2026-09-01",
+   "campaign_id": "120210000000002",
+   "campaign_name": "Retargeting_30d",
+   "account_currency": "EGP",
+   "spend": "1398.03",
+   "impressions": "23169",
+   "clicks": "437",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "437"
+    },
+    {
+     "action_type": "purchase",
+     "value": "10"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "10808.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-09-01",
+   "date_stop": "2026-09-01",
+   "campaign_id": "120210000000003",
+   "campaign_name": "Creator_Video",
+   "account_currency": "EGP",
+   "spend": "1945.63",
+   "impressions": "67478",
+   "clicks": "1001",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "1001"
+    },
+    {
+     "action_type": "purchase",
+     "value": "9"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "8163.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-09-02",
+   "date_stop": "2026-09-02",
+   "campaign_id": "120210000000001",
+   "campaign_name": "Prospecting_Broad",
+   "account_currency": "EGP",
+   "spend": "3925.86",
+   "impressions": "111340",
+   "clicks": "1141",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "1141"
+    },
+    {
+     "action_type": "purchase",
+     "value": "11"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "12246.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-09-02",
+   "date_stop": "2026-09-02",
+   "campaign_id": "120210000000002",
+   "campaign_name": "Retargeting_30d",
+   "account_currency": "EGP",
+   "spend": "1409.71",
+   "impressions": "21313",
+   "clicks": "394",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "394"
+    },
+    {
+     "action_type": "purchase",
+     "value": "11"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "12404.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-09-02",
+   "date_stop": "2026-09-02",
+   "campaign_id": "120210000000003",
+   "campaign_name": "Creator_Video",
+   "account_currency": "EGP",
+   "spend": "1853.03",
+   "impressions": "62416",
+   "clicks": "787",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "787"
+    },
+    {
+     "action_type": "purchase",
+     "value": "11"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "10179.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-09-03",
+   "date_stop": "2026-09-03",
+   "campaign_id": "120210000000001",
+   "campaign_name": "Prospecting_Broad",
+   "account_currency": "EGP",
+   "spend": "3624.80",
+   "impressions": "102855",
+   "clicks": "1129",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "1129"
+    },
+    {
+     "action_type": "purchase",
+     "value": "14"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "15751.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-09-03",
+   "date_stop": "2026-09-03",
+   "campaign_id": "120210000000002",
+   "campaign_name": "Retargeting_30d",
+   "account_currency": "EGP",
+   "spend": "1486.80",
+   "impressions": "23453",
+   "clicks": "401",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "401"
+    },
+    {
+     "action_type": "purchase",
+     "value": "10"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "10417.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-09-03",
+   "date_stop": "2026-09-03",
+   "campaign_id": "120210000000003",
+   "campaign_name": "Creator_Video",
+   "account_currency": "EGP",
+   "spend": "2173.97",
+   "impressions": "69028",
+   "clicks": "994",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "994"
+    },
+    {
+     "action_type": "purchase",
+     "value": "10"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "9019.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-09-04",
+   "date_stop": "2026-09-04",
+   "campaign_id": "120210000000001",
+   "campaign_name": "Prospecting_Broad",
+   "account_currency": "EGP",
+   "spend": "3557.87",
+   "impressions": "86750",
+   "clicks": "912",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "912"
+    },
+    {
+     "action_type": "purchase",
+     "value": "11"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "10460.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-09-04",
+   "date_stop": "2026-09-04",
+   "campaign_id": "120210000000002",
+   "campaign_name": "Retargeting_30d",
+   "account_currency": "EGP",
+   "spend": "1348.76",
+   "impressions": "20808",
+   "clicks": "371",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "371"
+    },
+    {
+     "action_type": "purchase",
+     "value": "10"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "10128.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-09-04",
+   "date_stop": "2026-09-04",
+   "campaign_id": "120210000000003",
+   "campaign_name": "Creator_Video",
+   "account_currency": "EGP",
+   "spend": "1993.56",
+   "impressions": "69412",
+   "clicks": "967",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "967"
+    },
+    {
+     "action_type": "purchase",
+     "value": "14"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "13595.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-09-05",
+   "date_stop": "2026-09-05",
+   "campaign_id": "120210000000001",
+   "campaign_name": "Prospecting_Broad",
+   "account_currency": "EGP",
+   "spend": "4361.44",
+   "impressions": "122921",
+   "clicks": "1387",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "1387"
+    },
+    {
+     "action_type": "purchase",
+     "value": "21"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "17428.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-09-05",
+   "date_stop": "2026-09-05",
+   "campaign_id": "120210000000002",
+   "campaign_name": "Retargeting_30d",
+   "account_currency": "EGP",
+   "spend": "1562.06",
+   "impressions": "23932",
+   "clicks": "410",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "410"
+    },
+    {
+     "action_type": "purchase",
+     "value": "13"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "13639.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-09-05",
+   "date_stop": "2026-09-05",
+   "campaign_id": "120210000000003",
+   "campaign_name": "Creator_Video",
+   "account_currency": "EGP",
+   "spend": "2132.10",
+   "impressions": "75193",
+   "clicks": "1065",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "1065"
+    },
+    {
+     "action_type": "purchase",
+     "value": "12"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "11981.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-09-06",
+   "date_stop": "2026-09-06",
+   "campaign_id": "120210000000001",
+   "campaign_name": "Prospecting_Broad",
+   "account_currency": "EGP",
+   "spend": "4191.16",
+   "impressions": "115751",
+   "clicks": "1368",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "1368"
+    },
+    {
+     "action_type": "purchase",
+     "value": "20"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "19318.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-09-06",
+   "date_stop": "2026-09-06",
+   "campaign_id": "120210000000002",
+   "campaign_name": "Retargeting_30d",
+   "account_currency": "EGP",
+   "spend": "1341.70",
+   "impressions": "21172",
+   "clicks": "427",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "427"
+    },
+    {
+     "action_type": "purchase",
+     "value": "11"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "11450.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-09-06",
+   "date_stop": "2026-09-06",
+   "campaign_id": "120210000000003",
+   "campaign_name": "Creator_Video",
+   "account_currency": "EGP",
+   "spend": "2197.70",
+   "impressions": "72694",
+   "clicks": "990",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "990"
+    },
+    {
+     "action_type": "purchase",
+     "value": "11"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "10556.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-09-07",
+   "date_stop": "2026-09-07",
+   "campaign_id": "120210000000001",
+   "campaign_name": "Prospecting_Broad",
+   "account_currency": "EGP",
+   "spend": "4530.71",
+   "impressions": "126443",
+   "clicks": "1253",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "1253"
+    },
+    {
+     "action_type": "purchase",
+     "value": "13"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "13403.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-09-07",
+   "date_stop": "2026-09-07",
+   "campaign_id": "120210000000002",
+   "campaign_name": "Retargeting_30d",
+   "account_currency": "EGP",
+   "spend": "1406.60",
+   "impressions": "24811",
+   "clicks": "502",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "502"
+    },
+    {
+     "action_type": "purchase",
+     "value": "8"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "9662.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-09-07",
+   "date_stop": "2026-09-07",
+   "campaign_id": "120210000000003",
+   "campaign_name": "Creator_Video",
+   "account_currency": "EGP",
+   "spend": "2248.44",
+   "impressions": "73212",
+   "clicks": "933",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "933"
+    },
+    {
+     "action_type": "purchase",
+     "value": "12"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "11002.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-09-08",
+   "date_stop": "2026-09-08",
+   "campaign_id": "120210000000001",
+   "campaign_name": "Prospecting_Broad",
+   "account_currency": "EGP",
+   "spend": "3744.83",
+   "impressions": "96213",
+   "clicks": "1074",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "1074"
+    },
+    {
+     "action_type": "purchase",
+     "value": "11"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "10169.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-09-08",
+   "date_stop": "2026-09-08",
+   "campaign_id": "120210000000002",
+   "campaign_name": "Retargeting_30d",
+   "account_currency": "EGP",
+   "spend": "1342.20",
+   "impressions": "22311",
+   "clicks": "414",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "414"
+    },
+    {
+     "action_type": "purchase",
+     "value": "9"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "11080.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-09-08",
+   "date_stop": "2026-09-08",
+   "campaign_id": "120210000000003",
+   "campaign_name": "Creator_Video",
+   "account_currency": "EGP",
+   "spend": "1952.90",
+   "impressions": "70340",
+   "clicks": "970",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "970"
+    },
+    {
+     "action_type": "purchase",
+     "value": "8"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "8790.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-09-09",
+   "date_stop": "2026-09-09",
+   "campaign_id": "120210000000001",
+   "campaign_name": "Prospecting_Broad",
+   "account_currency": "EGP",
+   "spend": "4419.40",
+   "impressions": "116033",
+   "clicks": "1336",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "1336"
+    },
+    {
+     "action_type": "purchase",
+     "value": "16"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "16405.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-09-09",
+   "date_stop": "2026-09-09",
+   "campaign_id": "120210000000002",
+   "campaign_name": "Retargeting_30d",
+   "account_currency": "EGP",
+   "spend": "1320.42",
+   "impressions": "20003",
+   "clicks": "400",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "400"
+    },
+    {
+     "action_type": "purchase",
+     "value": "11"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "12112.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-09-09",
+   "date_stop": "2026-09-09",
+   "campaign_id": "120210000000003",
+   "campaign_name": "Creator_Video",
+   "account_currency": "EGP",
+   "spend": "1834.35",
+   "impressions": "65264",
+   "clicks": "948",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "948"
+    },
+    {
+     "action_type": "purchase",
+     "value": "10"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "8684.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-09-10",
+   "date_stop": "2026-09-10",
+   "campaign_id": "120210000000001",
+   "campaign_name": "Prospecting_Broad",
+   "account_currency": "EGP",
+   "spend": "4305.52",
+   "impressions": "113868",
+   "clicks": "1267",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "1267"
+    },
+    {
+     "action_type": "purchase",
+     "value": "11"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "11737.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-09-10",
+   "date_stop": "2026-09-10",
+   "campaign_id": "120210000000002",
+   "campaign_name": "Retargeting_30d",
+   "account_currency": "EGP",
+   "spend": "1490.71",
+   "impressions": "22607",
+   "clicks": "455",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "455"
+    },
+    {
+     "action_type": "purchase",
+     "value": "12"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "10579.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-09-10",
+   "date_stop": "2026-09-10",
+   "campaign_id": "120210000000003",
+   "campaign_name": "Creator_Video",
+   "account_currency": "EGP",
+   "spend": "2058.59",
+   "impressions": "68415",
+   "clicks": "959",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "959"
+    },
+    {
+     "action_type": "purchase",
+     "value": "9"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "9460.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-09-11",
+   "date_stop": "2026-09-11",
+   "campaign_id": "120210000000001",
+   "campaign_name": "Prospecting_Broad",
+   "account_currency": "EGP",
+   "spend": "6304.44",
+   "impressions": "168372",
+   "clicks": "2009",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "2009"
+    },
+    {
+     "action_type": "purchase",
+     "value": "54"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "49115.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-09-11",
+   "date_stop": "2026-09-11",
+   "campaign_id": "120210000000002",
+   "campaign_name": "Retargeting_30d",
+   "account_currency": "EGP",
+   "spend": "1792.83",
+   "impressions": "31367",
+   "clicks": "560",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "560"
+    },
+    {
+     "action_type": "purchase",
+     "value": "32"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "34635.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-09-11",
+   "date_stop": "2026-09-11",
+   "campaign_id": "120210000000003",
+   "campaign_name": "Creator_Video",
+   "account_currency": "EGP",
+   "spend": "3062.68",
+   "impressions": "106662",
+   "clicks": "1503",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "1503"
+    },
+    {
+     "action_type": "purchase",
+     "value": "33"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "29088.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-09-12",
+   "date_stop": "2026-09-12",
+   "campaign_id": "120210000000001",
+   "campaign_name": "Prospecting_Broad",
+   "account_currency": "EGP",
+   "spend": "6445.95",
+   "impressions": "157009",
+   "clicks": "1756",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "1756"
+    },
+    {
+     "action_type": "purchase",
+     "value": "35"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "33146.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-09-12",
+   "date_stop": "2026-09-12",
+   "campaign_id": "120210000000002",
+   "campaign_name": "Retargeting_30d",
+   "account_currency": "EGP",
+   "spend": "1845.51",
+   "impressions": "32520",
+   "clicks": "596",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "596"
+    },
+    {
+     "action_type": "purchase",
+     "value": "33"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "36195.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-09-12",
+   "date_stop": "2026-09-12",
+   "campaign_id": "120210000000003",
+   "campaign_name": "Creator_Video",
+   "account_currency": "EGP",
+   "spend": "2807.33",
+   "impressions": "99790",
+   "clicks": "1490",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "1490"
+    },
+    {
+     "action_type": "purchase",
+     "value": "49"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "51582.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-09-13",
+   "date_stop": "2026-09-13",
+   "campaign_id": "120210000000001",
+   "campaign_name": "Prospecting_Broad",
+   "account_currency": "EGP",
+   "spend": "5398.55",
+   "impressions": "149374",
+   "clicks": "1620",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "1620"
+    },
+    {
+     "action_type": "purchase",
+     "value": "42"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "39436.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-09-13",
+   "date_stop": "2026-09-13",
+   "campaign_id": "120210000000002",
+   "campaign_name": "Retargeting_30d",
+   "account_currency": "EGP",
+   "spend": "2109.06",
+   "impressions": "37304",
+   "clicks": "688",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "688"
+    },
+    {
+     "action_type": "purchase",
+     "value": "31"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "33290.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-09-13",
+   "date_stop": "2026-09-13",
+   "campaign_id": "120210000000003",
+   "campaign_name": "Creator_Video",
+   "account_currency": "EGP",
+   "spend": "2780.89",
+   "impressions": "97110",
+   "clicks": "1239",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "1239"
+    },
+    {
+     "action_type": "purchase",
+     "value": "22"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "20095.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-09-14",
+   "date_stop": "2026-09-14",
+   "campaign_id": "120210000000001",
+   "campaign_name": "Prospecting_Broad",
+   "account_currency": "EGP",
+   "spend": "4181.38",
+   "impressions": "104182",
+   "clicks": "1120",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "1120"
+    },
+    {
+     "action_type": "purchase",
+     "value": "9"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "9671.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-09-14",
+   "date_stop": "2026-09-14",
+   "campaign_id": "120210000000002",
+   "campaign_name": "Retargeting_30d",
+   "account_currency": "EGP",
+   "spend": "1411.91",
+   "impressions": "24438",
+   "clicks": "468",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "468"
+    },
+    {
+     "action_type": "purchase",
+     "value": "11"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "9605.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-09-14",
+   "date_stop": "2026-09-14",
+   "campaign_id": "120210000000003",
+   "campaign_name": "Creator_Video",
+   "account_currency": "EGP",
+   "spend": "2248.82",
+   "impressions": "80554",
+   "clicks": "1224",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "1224"
+    },
+    {
+     "action_type": "purchase",
+     "value": "11"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "10128.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-09-15",
+   "date_stop": "2026-09-15",
+   "campaign_id": "120210000000001",
+   "campaign_name": "Prospecting_Broad",
+   "account_currency": "EGP",
+   "spend": "4051.62",
+   "impressions": "104606",
+   "clicks": "1079",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "1079"
+    },
+    {
+     "action_type": "purchase",
+     "value": "13"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "12862.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-09-15",
+   "date_stop": "2026-09-15",
+   "campaign_id": "120210000000002",
+   "campaign_name": "Retargeting_30d",
+   "account_currency": "EGP",
+   "spend": "1586.52",
+   "impressions": "27429",
+   "clicks": "485",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "485"
+    },
+    {
+     "action_type": "purchase",
+     "value": "13"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "13507.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-09-15",
+   "date_stop": "2026-09-15",
+   "campaign_id": "120210000000003",
+   "campaign_name": "Creator_Video",
+   "account_currency": "EGP",
+   "spend": "2195.29",
+   "impressions": "61126",
+   "clicks": "877",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "877"
+    },
+    {
+     "action_type": "purchase",
+     "value": "6"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "5657.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-09-16",
+   "date_stop": "2026-09-16",
+   "campaign_id": "120210000000001",
+   "campaign_name": "Prospecting_Broad",
+   "account_currency": "EGP",
+   "spend": "3891.85",
+   "impressions": "106414",
+   "clicks": "1271",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "1271"
+    },
+    {
+     "action_type": "purchase",
+     "value": "14"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "16067.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-09-16",
+   "date_stop": "2026-09-16",
+   "campaign_id": "120210000000002",
+   "campaign_name": "Retargeting_30d",
+   "account_currency": "EGP",
+   "spend": "1276.90",
+   "impressions": "22508",
+   "clicks": "412",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "412"
+    },
+    {
+     "action_type": "purchase",
+     "value": "14"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "12871.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-09-16",
+   "date_stop": "2026-09-16",
+   "campaign_id": "120210000000003",
+   "campaign_name": "Creator_Video",
+   "account_currency": "EGP",
+   "spend": "2140.94",
+   "impressions": "59819",
+   "clicks": "798",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "798"
+    },
+    {
+     "action_type": "purchase",
+     "value": "5"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "4608.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-09-17",
+   "date_stop": "2026-09-17",
+   "campaign_id": "120210000000001",
+   "campaign_name": "Prospecting_Broad",
+   "account_currency": "EGP",
+   "spend": "3804.97",
+   "impressions": "94070",
+   "clicks": "1095",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "1095"
+    },
+    {
+     "action_type": "purchase",
+     "value": "13"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "10388.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-09-17",
+   "date_stop": "2026-09-17",
+   "campaign_id": "120210000000002",
+   "campaign_name": "Retargeting_30d",
+   "account_currency": "EGP",
+   "spend": "1374.93",
+   "impressions": "21565",
+   "clicks": "433",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "433"
+    },
+    {
+     "action_type": "purchase",
+     "value": "11"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "10155.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-09-17",
+   "date_stop": "2026-09-17",
+   "campaign_id": "120210000000003",
+   "campaign_name": "Creator_Video",
+   "account_currency": "EGP",
+   "spend": "1908.33",
+   "impressions": "50342",
+   "clicks": "704",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "704"
+    },
+    {
+     "action_type": "purchase",
+     "value": "5"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "4500.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-09-18",
+   "date_stop": "2026-09-18",
+   "campaign_id": "120210000000001",
+   "campaign_name": "Prospecting_Broad",
+   "account_currency": "EGP",
+   "spend": "4487.82",
+   "impressions": "110680",
+   "clicks": "1310",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "1310"
+    },
+    {
+     "action_type": "purchase",
+     "value": "15"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "15979.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-09-18",
+   "date_stop": "2026-09-18",
+   "campaign_id": "120210000000002",
+   "campaign_name": "Retargeting_30d",
+   "account_currency": "EGP",
+   "spend": "1377.05",
+   "impressions": "23070",
+   "clicks": "453",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "453"
+    },
+    {
+     "action_type": "purchase",
+     "value": "13"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "13052.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-09-18",
+   "date_stop": "2026-09-18",
+   "campaign_id": "120210000000003",
+   "campaign_name": "Creator_Video",
+   "account_currency": "EGP",
+   "spend": "1880.01",
+   "impressions": "48808",
+   "clicks": "748",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "748"
+    },
+    {
+     "action_type": "purchase",
+     "value": "7"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "6069.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-09-19",
+   "date_stop": "2026-09-19",
+   "campaign_id": "120210000000001",
+   "campaign_name": "Prospecting_Broad",
+   "account_currency": "EGP",
+   "spend": "4228.45",
+   "impressions": "108757",
+   "clicks": "1236",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "1236"
+    },
+    {
+     "action_type": "purchase",
+     "value": "15"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "14208.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-09-19",
+   "date_stop": "2026-09-19",
+   "campaign_id": "120210000000002",
+   "campaign_name": "Retargeting_30d",
+   "account_currency": "EGP",
+   "spend": "1614.90",
+   "impressions": "24366",
+   "clicks": "471",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "471"
+    },
+    {
+     "action_type": "purchase",
+     "value": "15"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "13902.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-09-19",
+   "date_stop": "2026-09-19",
+   "campaign_id": "120210000000003",
+   "campaign_name": "Creator_Video",
+   "account_currency": "EGP",
+   "spend": "2378.37",
+   "impressions": "65258",
+   "clicks": "850",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "850"
+    },
+    {
+     "action_type": "purchase",
+     "value": "9"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "8736.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-09-20",
+   "date_stop": "2026-09-20",
+   "campaign_id": "120210000000001",
+   "campaign_name": "Prospecting_Broad",
+   "account_currency": "EGP",
+   "spend": "4594.14",
+   "impressions": "113914",
+   "clicks": "1241",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "1241"
+    },
+    {
+     "action_type": "purchase",
+     "value": "18"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "17210.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-09-20",
+   "date_stop": "2026-09-20",
+   "campaign_id": "120210000000002",
+   "campaign_name": "Retargeting_30d",
+   "account_currency": "EGP",
+   "spend": "1489.57",
+   "impressions": "24844",
+   "clicks": "438",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "438"
+    },
+    {
+     "action_type": "purchase",
+     "value": "13"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "14497.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-09-20",
+   "date_stop": "2026-09-20",
+   "campaign_id": "120210000000003",
+   "campaign_name": "Creator_Video",
+   "account_currency": "EGP",
+   "spend": "2346.25",
+   "impressions": "67091",
+   "clicks": "916",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "916"
+    },
+    {
+     "action_type": "purchase",
+     "value": "7"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "6800.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-09-21",
+   "date_stop": "2026-09-21",
+   "campaign_id": "120210000000001",
+   "campaign_name": "Prospecting_Broad",
+   "account_currency": "EGP",
+   "spend": "3935.79",
+   "impressions": "100301",
+   "clicks": "1032",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "1032"
+    },
+    {
+     "action_type": "purchase",
+     "value": "10"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "8470.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-09-21",
+   "date_stop": "2026-09-21",
+   "campaign_id": "120210000000002",
+   "campaign_name": "Retargeting_30d",
+   "account_currency": "EGP",
+   "spend": "1632.01",
+   "impressions": "26262",
+   "clicks": "526",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "526"
+    },
+    {
+     "action_type": "purchase",
+     "value": "12"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "12456.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-09-21",
+   "date_stop": "2026-09-21",
+   "campaign_id": "120210000000003",
+   "campaign_name": "Creator_Video",
+   "account_currency": "EGP",
+   "spend": "1977.36",
+   "impressions": "51171",
+   "clicks": "691",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "691"
+    },
+    {
+     "action_type": "purchase",
+     "value": "6"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "4927.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-09-22",
+   "date_stop": "2026-09-22",
+   "campaign_id": "120210000000001",
+   "campaign_name": "Prospecting_Broad",
+   "account_currency": "EGP",
+   "spend": "4171.44",
+   "impressions": "111236",
+   "clicks": "1142",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "1142"
+    },
+    {
+     "action_type": "purchase",
+     "value": "12"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "12151.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-09-22",
+   "date_stop": "2026-09-22",
+   "campaign_id": "120210000000002",
+   "campaign_name": "Retargeting_30d",
+   "account_currency": "EGP",
+   "spend": "1390.49",
+   "impressions": "23231",
+   "clicks": "398",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "398"
+    },
+    {
+     "action_type": "purchase",
+     "value": "12"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "12568.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-09-22",
+   "date_stop": "2026-09-22",
+   "campaign_id": "120210000000003",
+   "campaign_name": "Creator_Video",
+   "account_currency": "EGP",
+   "spend": "2385.92",
+   "impressions": "68887",
+   "clicks": "1027",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "1027"
+    },
+    {
+     "action_type": "purchase",
+     "value": "9"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "7475.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-09-23",
+   "date_stop": "2026-09-23",
+   "campaign_id": "120210000000001",
+   "campaign_name": "Prospecting_Broad",
+   "account_currency": "EGP",
+   "spend": "3787.25",
+   "impressions": "99917",
+   "clicks": "1102",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "1102"
+    },
+    {
+     "action_type": "purchase",
+     "value": "10"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "9940.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-09-23",
+   "date_stop": "2026-09-23",
+   "campaign_id": "120210000000002",
+   "campaign_name": "Retargeting_30d",
+   "account_currency": "EGP",
+   "spend": "1471.80",
+   "impressions": "25610",
+   "clicks": "446",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "446"
+    },
+    {
+     "action_type": "purchase",
+     "value": "13"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "13284.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-09-23",
+   "date_stop": "2026-09-23",
+   "campaign_id": "120210000000003",
+   "campaign_name": "Creator_Video",
+   "account_currency": "EGP",
+   "spend": "2200.42",
+   "impressions": "65029",
+   "clicks": "988",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "988"
+    },
+    {
+     "action_type": "purchase",
+     "value": "6"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "5029.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-09-24",
+   "date_stop": "2026-09-24",
+   "campaign_id": "120210000000001",
+   "campaign_name": "Prospecting_Broad",
+   "account_currency": "EGP",
+   "spend": "4606.15",
+   "impressions": "115840",
+   "clicks": "1202",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "1202"
+    },
+    {
+     "action_type": "purchase",
+     "value": "11"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "11679.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-09-24",
+   "date_stop": "2026-09-24",
+   "campaign_id": "120210000000002",
+   "campaign_name": "Retargeting_30d",
+   "account_currency": "EGP",
+   "spend": "1423.54",
+   "impressions": "23839",
+   "clicks": "457",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "457"
+    },
+    {
+     "action_type": "purchase",
+     "value": "15"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "18287.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-09-24",
+   "date_stop": "2026-09-24",
+   "campaign_id": "120210000000003",
+   "campaign_name": "Creator_Video",
+   "account_currency": "EGP",
+   "spend": "2284.59",
+   "impressions": "61067",
+   "clicks": "868",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "868"
+    },
+    {
+     "action_type": "purchase",
+     "value": "4"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "4133.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-09-25",
+   "date_stop": "2026-09-25",
+   "campaign_id": "120210000000001",
+   "campaign_name": "Prospecting_Broad",
+   "account_currency": "EGP",
+   "spend": "4708.53",
+   "impressions": "114248",
+   "clicks": "1205",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "1205"
+    },
+    {
+     "action_type": "purchase",
+     "value": "12"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "14642.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-09-25",
+   "date_stop": "2026-09-25",
+   "campaign_id": "120210000000002",
+   "campaign_name": "Retargeting_30d",
+   "account_currency": "EGP",
+   "spend": "1376.36",
+   "impressions": "22192",
+   "clicks": "435",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "435"
+    },
+    {
+     "action_type": "purchase",
+     "value": "18"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "18610.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-09-25",
+   "date_stop": "2026-09-25",
+   "campaign_id": "120210000000003",
+   "campaign_name": "Creator_Video",
+   "account_currency": "EGP",
+   "spend": "2055.59",
+   "impressions": "53614",
+   "clicks": "733",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "733"
+    },
+    {
+     "action_type": "purchase",
+     "value": "7"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "6698.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-09-26",
+   "date_stop": "2026-09-26",
+   "campaign_id": "120210000000001",
+   "campaign_name": "Prospecting_Broad",
+   "account_currency": "EGP",
+   "spend": "4074.41",
+   "impressions": "114224",
+   "clicks": "1287",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "1287"
+    },
+    {
+     "action_type": "purchase",
+     "value": "15"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "14816.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-09-26",
+   "date_stop": "2026-09-26",
+   "campaign_id": "120210000000002",
+   "campaign_name": "Retargeting_30d",
+   "account_currency": "EGP",
+   "spend": "1311.15",
+   "impressions": "19945",
+   "clicks": "356",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "356"
+    },
+    {
+     "action_type": "purchase",
+     "value": "10"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "10224.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-09-26",
+   "date_stop": "2026-09-26",
+   "campaign_id": "120210000000003",
+   "campaign_name": "Creator_Video",
+   "account_currency": "EGP",
+   "spend": "1934.57",
+   "impressions": "50042",
+   "clicks": "711",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "711"
+    },
+    {
+     "action_type": "purchase",
+     "value": "7"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "6450.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-09-27",
+   "date_stop": "2026-09-27",
+   "campaign_id": "120210000000001",
+   "campaign_name": "Prospecting_Broad",
+   "account_currency": "EGP",
+   "spend": "4495.63",
+   "impressions": "125123",
+   "clicks": "1472",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "1472"
+    },
+    {
+     "action_type": "purchase",
+     "value": "16"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "15751.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-09-27",
+   "date_stop": "2026-09-27",
+   "campaign_id": "120210000000002",
+   "campaign_name": "Retargeting_30d",
+   "account_currency": "EGP",
+   "spend": "1406.38",
+   "impressions": "23989",
+   "clicks": "470",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "470"
+    },
+    {
+     "action_type": "purchase",
+     "value": "9"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "10522.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-09-27",
+   "date_stop": "2026-09-27",
+   "campaign_id": "120210000000003",
+   "campaign_name": "Creator_Video",
+   "account_currency": "EGP",
+   "spend": "2115.90",
+   "impressions": "56179",
+   "clicks": "848",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "848"
+    },
+    {
+     "action_type": "purchase",
+     "value": "6"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "6038.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-09-28",
+   "date_stop": "2026-09-28",
+   "campaign_id": "120210000000001",
+   "campaign_name": "Prospecting_Broad",
+   "account_currency": "EGP",
+   "spend": "4111.17",
+   "impressions": "112594",
+   "clicks": "1270",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "1270"
+    },
+    {
+     "action_type": "purchase",
+     "value": "15"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "15126.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-09-28",
+   "date_stop": "2026-09-28",
+   "campaign_id": "120210000000002",
+   "campaign_name": "Retargeting_30d",
+   "account_currency": "EGP",
+   "spend": "1510.72",
+   "impressions": "26166",
+   "clicks": "482",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "482"
+    },
+    {
+     "action_type": "purchase",
+     "value": "8"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "9740.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-09-28",
+   "date_stop": "2026-09-28",
+   "campaign_id": "120210000000003",
+   "campaign_name": "Creator_Video",
+   "account_currency": "EGP",
+   "spend": "2086.33",
+   "impressions": "53827",
+   "clicks": "695",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "695"
+    },
+    {
+     "action_type": "purchase",
+     "value": "4"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "3108.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-09-29",
+   "date_stop": "2026-09-29",
+   "campaign_id": "120210000000001",
+   "campaign_name": "Prospecting_Broad",
+   "account_currency": "EGP",
+   "spend": "4405.96",
+   "impressions": "108685",
+   "clicks": "1104",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "1104"
+    },
+    {
+     "action_type": "purchase",
+     "value": "11"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "9737.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-09-29",
+   "date_stop": "2026-09-29",
+   "campaign_id": "120210000000002",
+   "campaign_name": "Retargeting_30d",
+   "account_currency": "EGP",
+   "spend": "1476.44",
+   "impressions": "22674",
+   "clicks": "394",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "394"
+    },
+    {
+     "action_type": "purchase",
+     "value": "10"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "9264.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-09-29",
+   "date_stop": "2026-09-29",
+   "campaign_id": "120210000000003",
+   "campaign_name": "Creator_Video",
+   "account_currency": "EGP",
+   "spend": "2414.16",
+   "impressions": "67154",
+   "clicks": "992",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "992"
+    },
+    {
+     "action_type": "purchase",
+     "value": "7"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "6610.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-09-30",
+   "date_stop": "2026-09-30",
+   "campaign_id": "120210000000001",
+   "campaign_name": "Prospecting_Broad",
+   "account_currency": "EGP",
+   "spend": "4417.18",
+   "impressions": "118016",
+   "clicks": "1294",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "1294"
+    },
+    {
+     "action_type": "purchase",
+     "value": "14"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "13926.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-09-30",
+   "date_stop": "2026-09-30",
+   "campaign_id": "120210000000002",
+   "campaign_name": "Retargeting_30d",
+   "account_currency": "EGP",
+   "spend": "1629.60",
+   "impressions": "25490",
+   "clicks": "474",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "474"
+    },
+    {
+     "action_type": "purchase",
+     "value": "14"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "14187.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-09-30",
+   "date_stop": "2026-09-30",
+   "campaign_id": "120210000000003",
+   "campaign_name": "Creator_Video",
+   "account_currency": "EGP",
+   "spend": "2165.20",
+   "impressions": "61861",
+   "clicks": "902",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "902"
+    },
+    {
+     "action_type": "purchase",
+     "value": "6"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "5137.00"
+    }
+   ]
+  },
+  {
+   "date_start": "2026-07-16",
+   "date_stop": "2026-07-16",
+   "campaign_id": "120210000000001",
+   "campaign_name": "Prospecting_Broad",
+   "account_currency": "EGP",
+   "spend": "3388.07",
+   "impressions": "83025",
+   "clicks": "874",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "874"
+    },
+    {
+     "action_type": "purchase",
+     "value": "11"
+    }
+   ],
+   "action_values": [
+    {
+     "action_type": "purchase",
+     "value": "10049.00"
+    }
+   ]
+  }
+ ],
+ "paging": {
+  "cursors": {}
+ }
+}

@@ -1,0 +1,183 @@
+{
+  "data_period": {
+    "start": "2026-07-02",
+    "end": "2026-09-30",
+    "days": 91
+  },
+  "finished": "2026-12-06T14:30:31.453Z",
+  "seconds": 0.07,
+  "sources": [
+    {
+      "name": "Meta (Marketing API shape)",
+      "source": "meta",
+      "rows": 274,
+      "kept": 273,
+      "duplicates": 1,
+      "conflicts": 0,
+      "rejected": 0
+    },
+    {
+      "name": "TikTok (Business API shape)",
+      "source": "tiktok",
+      "rows": 182,
+      "kept": 182,
+      "duplicates": 0,
+      "conflicts": 0,
+      "rejected": 0
+    },
+    {
+      "name": "Snap (Marketing API shape)",
+      "source": "snap",
+      "rows": 91,
+      "kept": 91,
+      "duplicates": 0,
+      "conflicts": 0,
+      "rejected": 0
+    },
+    {
+      "name": "Shopify (Admin API shape)",
+      "source": "shopify",
+      "rows": 4255,
+      "kept": 4255,
+      "duplicates": 0,
+      "conflicts": 0,
+      "rejected": 0
+    }
+  ],
+  "order_matching": {
+    "matched": 3228,
+    "unmatched": 0,
+    "ambiguous": 0,
+    "not_paid": 1027
+  },
+  "totals": {
+    "spend": 942419.5,
+    "revenue": 4122156,
+    "delivered_value": 3540065,
+    "platform_revenue": 4158334,
+    "mer": 4.374013907819182,
+    "sim_cash_mer": 3.7563579700971803,
+    "cost_per_new_customer": 421.475626118068
+  },
+  "rules": {
+    "cpaWindowDays": 14,
+    "cpaBaselineDays": 28,
+    "cpaWarnPct": 30,
+    "cpaCriticalPct": 50,
+    "returnWarnPct": 15,
+    "zeroReportMinOrders": 2
+  },
+  "checks": [
+    {
+      "name": "Meta (Marketing API shape): rows loaded",
+      "status": "fixed",
+      "detail": "273 of 274 rows kept · 1 identical duplicate(s) removed"
+    },
+    {
+      "name": "TikTok (Business API shape): rows loaded",
+      "status": "pass",
+      "detail": "182 of 182 rows kept"
+    },
+    {
+      "name": "Snap (Marketing API shape): rows loaded",
+      "status": "pass",
+      "detail": "91 of 91 rows kept"
+    },
+    {
+      "name": "Shopify (Admin API shape): rows loaded",
+      "status": "pass",
+      "detail": "4255 of 4255 rows kept"
+    },
+    {
+      "name": "Meta: daily coverage",
+      "status": "pass",
+      "detail": "91 of 91 days have rows"
+    },
+    {
+      "name": "TikTok: daily coverage",
+      "status": "pass",
+      "detail": "91 of 91 days have rows"
+    },
+    {
+      "name": "Snap: daily coverage",
+      "status": "pass",
+      "detail": "91 of 91 days have rows"
+    },
+    {
+      "name": "Snap: zero reported purchases",
+      "status": "fail",
+      "detail": "3 observed day(s) (2026-08-05 to 2026-08-07) with 0 platform purchases while the store got 5 orders; 2 day(s) had 2+ orders (alert threshold). Investigate tracking or ingestion; this alone does not prove a pixel failure."
+    },
+    {
+      "name": "Orders: source attribution",
+      "status": "pass",
+      "detail": "75.9% paid UTM · 12.4% email · 11.8% no UTM (organic / direct) · 0.0% unrecognised source"
+    },
+    {
+      "name": "Orders: UTM campaign matched to one ad campaign ID",
+      "status": "pass",
+      "detail": "every paid order maps to exactly one campaign ID"
+    },
+    {
+      "name": "Platform-reported vs store order value",
+      "status": "info",
+      "detail": "platforms report 35% more purchase value than Shopify recorded for paid UTMs. Shown side by side, never added together."
+    },
+    {
+      "name": "Data coverage",
+      "status": "pass",
+      "detail": "2026-07-02 to 2026-09-30 (91 days). This is the data period, not the time the pipeline ran."
+    }
+  ],
+  "alerts": [
+    {
+      "level": "critical",
+      "channel": "meta",
+      "campaign": "Creator_Video",
+      "campaign_id": "120210000000003",
+      "metric": "cpa",
+      "now": 511,
+      "before": 230,
+      "change": 121.7,
+      "window": {
+        "last": [
+          "2026-09-17",
+          "2026-09-30"
+        ],
+        "prev": [
+          "2026-08-20",
+          "2026-09-16"
+        ]
+      },
+      "inputs": {
+        "spend_now": 30133,
+        "delivered_now": 59,
+        "spend_before": 60118.62,
+        "delivered_before": 261
+      }
+    },
+    {
+      "level": "warning",
+      "channel": "tiktok",
+      "campaign": null,
+      "metric": "return_rate",
+      "now": 19.9,
+      "inputs": {
+        "returned": 111,
+        "settled": 557
+      }
+    },
+    {
+      "level": "warning",
+      "channel": "snap",
+      "campaign": null,
+      "metric": "return_rate",
+      "now": 15.2,
+      "inputs": {
+        "returned": 26,
+        "settled": 171
+      }
+    }
+  ],
+  "alert_skips": []
+}

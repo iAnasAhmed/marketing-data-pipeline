@@ -1,0 +1,1461 @@
+{
+ "request_status": "SUCCESS",
+ "timeseries_stats": [
+  {
+   "timeseries_stat": {
+    "id": "a1b2c3d4-0001",
+    "name": "Story_Ads_Women_18_34",
+    "type": "CAMPAIGN",
+    "granularity": "DAY",
+    "start_time": "2026-07-02T00:00:00.000+03:00",
+    "stats": {
+     "spend": 817780000,
+     "impressions": 48113,
+     "swipes": 333,
+     "conversion_purchases": 2,
+     "conversion_purchases_value": 1371000000
+    }
+   }
+  },
+  {
+   "timeseries_stat": {
+    "id": "a1b2c3d4-0001",
+    "name": "Story_Ads_Women_18_34",
+    "type": "CAMPAIGN",
+    "granularity": "DAY",
+    "start_time": "2026-07-03T00:00:00.000+03:00",
+    "stats": {
+     "spend": 810400000,
+     "impressions": 44517,
+     "swipes": 293,
+     "conversion_purchases": 2,
+     "conversion_purchases_value": 1240000000
+    }
+   }
+  },
+  {
+   "timeseries_stat": {
+    "id": "a1b2c3d4-0001",
+    "name": "Story_Ads_Women_18_34",
+    "type": "CAMPAIGN",
+    "granularity": "DAY",
+    "start_time": "2026-07-04T00:00:00.000+03:00",
+    "stats": {
+     "spend": 829120000,
+     "impressions": 46711,
+     "swipes": 320,
+     "conversion_purchases": 3,
+     "conversion_purchases_value": 2512000000
+    }
+   }
+  },
+  {
+   "timeseries_stat": {
+    "id": "a1b2c3d4-0001",
+    "name": "Story_Ads_Women_18_34",
+    "type": "CAMPAIGN",
+    "granularity": "DAY",
+    "start_time": "2026-07-05T00:00:00.000+03:00",
+    "stats": {
+     "spend": 774490000,
+     "impressions": 44349,
+     "swipes": 333,
+     "conversion_purchases": 3,
+     "conversion_purchases_value": 2673000000
+    }
+   }
+  },
+  {
+   "timeseries_stat": {
+    "id": "a1b2c3d4-0001",
+    "name": "Story_Ads_Women_18_34",
+    "type": "CAMPAIGN",
+    "granularity": "DAY",
+    "start_time": "2026-07-06T00:00:00.000+03:00",
+    "stats": {
+     "spend": 927200000,
+     "impressions": 52903,
+     "swipes": 337,
+     "conversion_purchases": 2,
+     "conversion_purchases_value": 1318000000
+    }
+   }
+  },
+  {
+   "timeseries_stat": {
+    "id": "a1b2c3d4-0001",
+    "name": "Story_Ads_Women_18_34",
+    "type": "CAMPAIGN",
+    "granularity": "DAY",
+    "start_time": "2026-07-07T00:00:00.000+03:00",
+    "stats": {
+     "spend": 918900000,
+     "impressions": 55416,
+     "swipes": 400,
+     "conversion_purchases": 1,
+     "conversion_purchases_value": 1277000000
+    }
+   }
+  },
+  {
+   "timeseries_stat": {
+    "id": "a1b2c3d4-0001",
+    "name": "Story_Ads_Women_18_34",
+    "type": "CAMPAIGN",
+    "granularity": "DAY",
+    "start_time": "2026-07-08T00:00:00.000+03:00",
+    "stats": {
+     "spend": 884500000,
+     "impressions": 53003,
+     "swipes": 385,
+     "conversion_purchases": 3,
+     "conversion_purchases_value": 2801000000
+    }
+   }
+  },
+  {
+   "timeseries_stat": {
+    "id": "a1b2c3d4-0001",
+    "name": "Story_Ads_Women_18_34",
+    "type": "CAMPAIGN",
+    "granularity": "DAY",
+    "start_time": "2026-07-09T00:00:00.000+03:00",
+    "stats": {
+     "spend": 759200000,
+     "impressions": 44425,
+     "swipes": 315,
+     "conversion_purchases": 2,
+     "conversion_purchases_value": 1391000000
+    }
+   }
+  },
+  {
+   "timeseries_stat": {
+    "id": "a1b2c3d4-0001",
+    "name": "Story_Ads_Women_18_34",
+    "type": "CAMPAIGN",
+    "granularity": "DAY",
+    "start_time": "2026-07-10T00:00:00.000+03:00",
+    "stats": {
+     "spend": 779250000,
+     "impressions": 48797,
+     "swipes": 316,
+     "conversion_purchases": 3,
+     "conversion_purchases_value": 3138000000
+    }
+   }
+  },
+  {
+   "timeseries_stat": {
+    "id": "a1b2c3d4-0001",
+    "name": "Story_Ads_Women_18_34",
+    "type": "CAMPAIGN",
+    "granularity": "DAY",
+    "start_time": "2026-07-11T00:00:00.000+03:00",
+    "stats": {
+     "spend": 910830000,
+     "impressions": 53976,
+     "swipes": 410,
+     "conversion_purchases": 3,
+     "conversion_purchases_value": 2632000000
+    }
+   }
+  },
+  {
+   "timeseries_stat": {
+    "id": "a1b2c3d4-0001",
+    "name": "Story_Ads_Women_18_34",
+    "type": "CAMPAIGN",
+    "granularity": "DAY",
+    "start_time": "2026-07-12T00:00:00.000+03:00",
+    "stats": {
+     "spend": 808890000,
+     "impressions": 49079,
+     "swipes": 322,
+     "conversion_purchases": 4,
+     "conversion_purchases_value": 2847000000
+    }
+   }
+  },
+  {
+   "timeseries_stat": {
+    "id": "a1b2c3d4-0001",
+    "name": "Story_Ads_Women_18_34",
+    "type": "CAMPAIGN",
+    "granularity": "DAY",
+    "start_time": "2026-07-13T00:00:00.000+03:00",
+    "stats": {
+     "spend": 909050000,
+     "impressions": 54458,
+     "swipes": 389,
+     "conversion_purchases": 2,
+     "conversion_purchases_value": 1419000000
+    }
+   }
+  },
+  {
+   "timeseries_stat": {
+    "id": "a1b2c3d4-0001",
+    "name": "Story_Ads_Women_18_34",
+    "type": "CAMPAIGN",
+    "granularity": "DAY",
+    "start_time": "2026-07-14T00:00:00.000+03:00",
+    "stats": {
+     "spend": 864810000,
+     "impressions": 52099,
+     "swipes": 370,
+     "conversion_purchases": 2,
+     "conversion_purchases_value": 1365000000
+    }
+   }
+  },
+  {
+   "timeseries_stat": {
+    "id": "a1b2c3d4-0001",
+    "name": "Story_Ads_Women_18_34",
+    "type": "CAMPAIGN",
+    "granularity": "DAY",
+    "start_time": "2026-07-15T00:00:00.000+03:00",
+    "stats": {
+     "spend": 846530000,
+     "impressions": 52948,
+     "swipes": 386,
+     "conversion_purchases": 3,
+     "conversion_purchases_value": 2821000000
+    }
+   }
+  },
+  {
+   "timeseries_stat": {
+    "id": "a1b2c3d4-0001",
+    "name": "Story_Ads_Women_18_34",
+    "type": "CAMPAIGN",
+    "granularity": "DAY",
+    "start_time": "2026-07-16T00:00:00.000+03:00",
+    "stats": {
+     "spend": 883910000,
+     "impressions": 55137,
+     "swipes": 371,
+     "conversion_purchases": 3,
+     "conversion_purchases_value": 3001000000
+    }
+   }
+  },
+  {
+   "timeseries_stat": {
+    "id": "a1b2c3d4-0001",
+    "name": "Story_Ads_Women_18_34",
+    "type": "CAMPAIGN",
+    "granularity": "DAY",
+    "start_time": "2026-07-17T00:00:00.000+03:00",
+    "stats": {
+     "spend": 978600000,
+     "impressions": 58417,
+     "swipes": 427,
+     "conversion_purchases": 4,
+     "conversion_purchases_value": 2841000000
+    }
+   }
+  },
+  {
+   "timeseries_stat": {
+    "id": "a1b2c3d4-0001",
+    "name": "Story_Ads_Women_18_34",
+    "type": "CAMPAIGN",
+    "granularity": "DAY",
+    "start_time": "2026-07-18T00:00:00.000+03:00",
+    "stats": {
+     "spend": 835710000,
+     "impressions": 51503,
+     "swipes": 367,
+     "conversion_purchases": 3,
+     "conversion_purchases_value": 2434000000
+    }
+   }
+  },
+  {
+   "timeseries_stat": {
+    "id": "a1b2c3d4-0001",
+    "name": "Story_Ads_Women_18_34",
+    "type": "CAMPAIGN",
+    "granularity": "DAY",
+    "start_time": "2026-07-19T00:00:00.000+03:00",
+    "stats": {
+     "spend": 896360000,
+     "impressions": 50216,
+     "swipes": 369,
+     "conversion_purchases": 3,
+     "conversion_purchases_value": 2811000000
+    }
+   }
+  },
+  {
+   "timeseries_stat": {
+    "id": "a1b2c3d4-0001",
+    "name": "Story_Ads_Women_18_34",
+    "type": "CAMPAIGN",
+    "granularity": "DAY",
+    "start_time": "2026-07-20T00:00:00.000+03:00",
+    "stats": {
+     "spend": 961930000,
+     "impressions": 54397,
+     "swipes": 371,
+     "conversion_purchases": 2,
+     "conversion_purchases_value": 1217000000
+    }
+   }
+  },
+  {
+   "timeseries_stat": {
+    "id": "a1b2c3d4-0001",
+    "name": "Story_Ads_Women_18_34",
+    "type": "CAMPAIGN",
+    "granularity": "DAY",
+    "start_time": "2026-07-21T00:00:00.000+03:00",
+    "stats": {
+     "spend": 977680000,
+     "impressions": 60332,
+     "swipes": 436,
+     "conversion_purchases": 3,
+     "conversion_purchases_value": 2714000000
+    }
+   }
+  },
+  {
+   "timeseries_stat": {
+    "id": "a1b2c3d4-0001",
+    "name": "Story_Ads_Women_18_34",
+    "type": "CAMPAIGN",
+    "granularity": "DAY",
+    "start_time": "2026-07-22T00:00:00.000+03:00",
+    "stats": {
+     "spend": 876330000,
+     "impressions": 53503,
+     "swipes": 390,
+     "conversion_purchases": 3,
+     "conversion_purchases_value": 2720000000
+    }
+   }
+  },
+  {
+   "timeseries_stat": {
+    "id": "a1b2c3d4-0001",
+    "name": "Story_Ads_Women_18_34",
+    "type": "CAMPAIGN",
+    "granularity": "DAY",
+    "start_time": "2026-07-23T00:00:00.000+03:00",
+    "stats": {
+     "spend": 967360000,
+     "impressions": 55280,
+     "swipes": 424,
+     "conversion_purchases": 3,
+     "conversion_purchases_value": 2469000000
+    }
+   }
+  },
+  {
+   "timeseries_stat": {
+    "id": "a1b2c3d4-0001",
+    "name": "Story_Ads_Women_18_34",
+    "type": "CAMPAIGN",
+    "granularity": "DAY",
+    "start_time": "2026-07-24T00:00:00.000+03:00",
+    "stats": {
+     "spend": 895660000,
+     "impressions": 54662,
+     "swipes": 379,
+     "conversion_purchases": 3,
+     "conversion_purchases_value": 2676000000
+    }
+   }
+  },
+  {
+   "timeseries_stat": {
+    "id": "a1b2c3d4-0001",
+    "name": "Story_Ads_Women_18_34",
+    "type": "CAMPAIGN",
+    "granularity": "DAY",
+    "start_time": "2026-07-25T00:00:00.000+03:00",
+    "stats": {
+     "spend": 860870000,
+     "impressions": 53217,
+     "swipes": 339,
+     "conversion_purchases": 3,
+     "conversion_purchases_value": 2713000000
+    }
+   }
+  },
+  {
+   "timeseries_stat": {
+    "id": "a1b2c3d4-0001",
+    "name": "Story_Ads_Women_18_34",
+    "type": "CAMPAIGN",
+    "granularity": "DAY",
+    "start_time": "2026-07-26T00:00:00.000+03:00",
+    "stats": {
+     "spend": 960670000,
+     "impressions": 60166,
+     "swipes": 400,
+     "conversion_purchases": 3,
+     "conversion_purchases_value": 2973000000
+    }
+   }
+  },
+  {
+   "timeseries_stat": {
+    "id": "a1b2c3d4-0001",
+    "name": "Story_Ads_Women_18_34",
+    "type": "CAMPAIGN",
+    "granularity": "DAY",
+    "start_time": "2026-07-27T00:00:00.000+03:00",
+    "stats": {
+     "spend": 809720000,
+     "impressions": 48406,
+     "swipes": 341,
+     "conversion_purchases": 2,
+     "conversion_purchases_value": 1534000000
+    }
+   }
+  },
+  {
+   "timeseries_stat": {
+    "id": "a1b2c3d4-0001",
+    "name": "Story_Ads_Women_18_34",
+    "type": "CAMPAIGN",
+    "granularity": "DAY",
+    "start_time": "2026-07-28T00:00:00.000+03:00",
+    "stats": {
+     "spend": 992800000,
+     "impressions": 58161,
+     "swipes": 370,
+     "conversion_purchases": 4,
+     "conversion_purchases_value": 2692000000
+    }
+   }
+  },
+  {
+   "timeseries_stat": {
+    "id": "a1b2c3d4-0001",
+    "name": "Story_Ads_Women_18_34",
+    "type": "CAMPAIGN",
+    "granularity": "DAY",
+    "start_time": "2026-07-29T00:00:00.000+03:00",
+    "stats": {
+     "spend": 987310000,
+     "impressions": 59816,
+     "swipes": 381,
+     "conversion_purchases": 3,
+     "conversion_purchases_value": 2603000000
+    }
+   }
+  },
+  {
+   "timeseries_stat": {
+    "id": "a1b2c3d4-0001",
+    "name": "Story_Ads_Women_18_34",
+    "type": "CAMPAIGN",
+    "granularity": "DAY",
+    "start_time": "2026-07-30T00:00:00.000+03:00",
+    "stats": {
+     "spend": 945890000,
+     "impressions": 57976,
+     "swipes": 433,
+     "conversion_purchases": 3,
+     "conversion_purchases_value": 2678000000
+    }
+   }
+  },
+  {
+   "timeseries_stat": {
+    "id": "a1b2c3d4-0001",
+    "name": "Story_Ads_Women_18_34",
+    "type": "CAMPAIGN",
+    "granularity": "DAY",
+    "start_time": "2026-07-31T00:00:00.000+03:00",
+    "stats": {
+     "spend": 839050000,
+     "impressions": 45421,
+     "swipes": 322,
+     "conversion_purchases": 3,
+     "conversion_purchases_value": 2732000000
+    }
+   }
+  },
+  {
+   "timeseries_stat": {
+    "id": "a1b2c3d4-0001",
+    "name": "Story_Ads_Women_18_34",
+    "type": "CAMPAIGN",
+    "granularity": "DAY",
+    "start_time": "2026-08-01T00:00:00.000+03:00",
+    "stats": {
+     "spend": 875940000,
+     "impressions": 49765,
+     "swipes": 330,
+     "conversion_purchases": 3,
+     "conversion_purchases_value": 2734000000
+    }
+   }
+  },
+  {
+   "timeseries_stat": {
+    "id": "a1b2c3d4-0001",
+    "name": "Story_Ads_Women_18_34",
+    "type": "CAMPAIGN",
+    "granularity": "DAY",
+    "start_time": "2026-08-02T00:00:00.000+03:00",
+    "stats": {
+     "spend": 1024370000,
+     "impressions": 61837,
+     "swipes": 439,
+     "conversion_purchases": 3,
+     "conversion_purchases_value": 2920000000
+    }
+   }
+  },
+  {
+   "timeseries_stat": {
+    "id": "a1b2c3d4-0001",
+    "name": "Story_Ads_Women_18_34",
+    "type": "CAMPAIGN",
+    "granularity": "DAY",
+    "start_time": "2026-08-03T00:00:00.000+03:00",
+    "stats": {
+     "spend": 862430000,
+     "impressions": 46775,
+     "swipes": 312,
+     "conversion_purchases": 2,
+     "conversion_purchases_value": 1501000000
+    }
+   }
+  },
+  {
+   "timeseries_stat": {
+    "id": "a1b2c3d4-0001",
+    "name": "Story_Ads_Women_18_34",
+    "type": "CAMPAIGN",
+    "granularity": "DAY",
+    "start_time": "2026-08-04T00:00:00.000+03:00",
+    "stats": {
+     "spend": 1016430000,
+     "impressions": 60915,
+     "swipes": 418,
+     "conversion_purchases": 2,
+     "conversion_purchases_value": 1315000000
+    }
+   }
+  },
+  {
+   "timeseries_stat": {
+    "id": "a1b2c3d4-0001",
+    "name": "Story_Ads_Women_18_34",
+    "type": "CAMPAIGN",
+    "granularity": "DAY",
+    "start_time": "2026-08-05T00:00:00.000+03:00",
+    "stats": {
+     "spend": 895280000,
+     "impressions": 54195,
+     "swipes": 364,
+     "conversion_purchases": 0,
+     "conversion_purchases_value": 0
+    }
+   }
+  },
+  {
+   "timeseries_stat": {
+    "id": "a1b2c3d4-0001",
+    "name": "Story_Ads_Women_18_34",
+    "type": "CAMPAIGN",
+    "granularity": "DAY",
+    "start_time": "2026-08-06T00:00:00.000+03:00",
+    "stats": {
+     "spend": 986780000,
+     "impressions": 56525,
+     "swipes": 387,
+     "conversion_purchases": 0,
+     "conversion_purchases_value": 0
+    }
+   }
+  },
+  {
+   "timeseries_stat": {
+    "id": "a1b2c3d4-0001",
+    "name": "Story_Ads_Women_18_34",
+    "type": "CAMPAIGN",
+    "granularity": "DAY",
+    "start_time": "2026-08-07T00:00:00.000+03:00",
+    "stats": {
+     "spend": 919720000,
+     "impressions": 53442,
+     "swipes": 363,
+     "conversion_purchases": 0,
+     "conversion_purchases_value": 0
+    }
+   }
+  },
+  {
+   "timeseries_stat": {
+    "id": "a1b2c3d4-0001",
+    "name": "Story_Ads_Women_18_34",
+    "type": "CAMPAIGN",
+    "granularity": "DAY",
+    "start_time": "2026-08-08T00:00:00.000+03:00",
+    "stats": {
+     "spend": 862900000,
+     "impressions": 47078,
+     "swipes": 334,
+     "conversion_purchases": 3,
+     "conversion_purchases_value": 2519000000
+    }
+   }
+  },
+  {
+   "timeseries_stat": {
+    "id": "a1b2c3d4-0001",
+    "name": "Story_Ads_Women_18_34",
+    "type": "CAMPAIGN",
+    "granularity": "DAY",
+    "start_time": "2026-08-09T00:00:00.000+03:00",
+    "stats": {
+     "spend": 1012290000,
+     "impressions": 59905,
+     "swipes": 428,
+     "conversion_purchases": 3,
+     "conversion_purchases_value": 2874000000
+    }
+   }
+  },
+  {
+   "timeseries_stat": {
+    "id": "a1b2c3d4-0001",
+    "name": "Story_Ads_Women_18_34",
+    "type": "CAMPAIGN",
+    "granularity": "DAY",
+    "start_time": "2026-08-10T00:00:00.000+03:00",
+    "stats": {
+     "spend": 839380000,
+     "impressions": 49564,
+     "swipes": 318,
+     "conversion_purchases": 2,
+     "conversion_purchases_value": 1367000000
+    }
+   }
+  },
+  {
+   "timeseries_stat": {
+    "id": "a1b2c3d4-0001",
+    "name": "Story_Ads_Women_18_34",
+    "type": "CAMPAIGN",
+    "granularity": "DAY",
+    "start_time": "2026-08-11T00:00:00.000+03:00",
+    "stats": {
+     "spend": 1028430000,
+     "impressions": 61278,
+     "swipes": 399,
+     "conversion_purchases": 4,
+     "conversion_purchases_value": 2798000000
+    }
+   }
+  },
+  {
+   "timeseries_stat": {
+    "id": "a1b2c3d4-0001",
+    "name": "Story_Ads_Women_18_34",
+    "type": "CAMPAIGN",
+    "granularity": "DAY",
+    "start_time": "2026-08-12T00:00:00.000+03:00",
+    "stats": {
+     "spend": 855170000,
+     "impressions": 47131,
+     "swipes": 361,
+     "conversion_purchases": 3,
+     "conversion_purchases_value": 2730000000
+    }
+   }
+  },
+  {
+   "timeseries_stat": {
+    "id": "a1b2c3d4-0001",
+    "name": "Story_Ads_Women_18_34",
+    "type": "CAMPAIGN",
+    "granularity": "DAY",
+    "start_time": "2026-08-13T00:00:00.000+03:00",
+    "stats": {
+     "spend": 979040000,
+     "impressions": 57738,
+     "swipes": 388,
+     "conversion_purchases": 3,
+     "conversion_purchases_value": 2731000000
+    }
+   }
+  },
+  {
+   "timeseries_stat": {
+    "id": "a1b2c3d4-0001",
+    "name": "Story_Ads_Women_18_34",
+    "type": "CAMPAIGN",
+    "granularity": "DAY",
+    "start_time": "2026-08-14T00:00:00.000+03:00",
+    "stats": {
+     "spend": 911780000,
+     "impressions": 52556,
+     "swipes": 369,
+     "conversion_purchases": 3,
+     "conversion_purchases_value": 3006000000
+    }
+   }
+  },
+  {
+   "timeseries_stat": {
+    "id": "a1b2c3d4-0001",
+    "name": "Story_Ads_Women_18_34",
+    "type": "CAMPAIGN",
+    "granularity": "DAY",
+    "start_time": "2026-08-15T00:00:00.000+03:00",
+    "stats": {
+     "spend": 1009590000,
+     "impressions": 64098,
+     "swipes": 429,
+     "conversion_purchases": 3,
+     "conversion_purchases_value": 2587000000
+    }
+   }
+  },
+  {
+   "timeseries_stat": {
+    "id": "a1b2c3d4-0001",
+    "name": "Story_Ads_Women_18_34",
+    "type": "CAMPAIGN",
+    "granularity": "DAY",
+    "start_time": "2026-08-16T00:00:00.000+03:00",
+    "stats": {
+     "spend": 914570000,
+     "impressions": 50931,
+     "swipes": 326,
+     "conversion_purchases": 3,
+     "conversion_purchases_value": 2654000000
+    }
+   }
+  },
+  {
+   "timeseries_stat": {
+    "id": "a1b2c3d4-0001",
+    "name": "Story_Ads_Women_18_34",
+    "type": "CAMPAIGN",
+    "granularity": "DAY",
+    "start_time": "2026-08-17T00:00:00.000+03:00",
+    "stats": {
+     "spend": 1006750000,
+     "impressions": 62094,
+     "swipes": 437,
+     "conversion_purchases": 3,
+     "conversion_purchases_value": 2666000000
+    }
+   }
+  },
+  {
+   "timeseries_stat": {
+    "id": "a1b2c3d4-0001",
+    "name": "Story_Ads_Women_18_34",
+    "type": "CAMPAIGN",
+    "granularity": "DAY",
+    "start_time": "2026-08-18T00:00:00.000+03:00",
+    "stats": {
+     "spend": 927150000,
+     "impressions": 50665,
+     "swipes": 338,
+     "conversion_purchases": 2,
+     "conversion_purchases_value": 1381000000
+    }
+   }
+  },
+  {
+   "timeseries_stat": {
+    "id": "a1b2c3d4-0001",
+    "name": "Story_Ads_Women_18_34",
+    "type": "CAMPAIGN",
+    "granularity": "DAY",
+    "start_time": "2026-08-19T00:00:00.000+03:00",
+    "stats": {
+     "spend": 1073970000,
+     "impressions": 64538,
+     "swipes": 471,
+     "conversion_purchases": 3,
+     "conversion_purchases_value": 2811000000
+    }
+   }
+  },
+  {
+   "timeseries_stat": {
+    "id": "a1b2c3d4-0001",
+    "name": "Story_Ads_Women_18_34",
+    "type": "CAMPAIGN",
+    "granularity": "DAY",
+    "start_time": "2026-08-20T00:00:00.000+03:00",
+    "stats": {
+     "spend": 1026490000,
+     "impressions": 58038,
+     "swipes": 384,
+     "conversion_purchases": 3,
+     "conversion_purchases_value": 2627000000
+    }
+   }
+  },
+  {
+   "timeseries_stat": {
+    "id": "a1b2c3d4-0001",
+    "name": "Story_Ads_Women_18_34",
+    "type": "CAMPAIGN",
+    "granularity": "DAY",
+    "start_time": "2026-08-21T00:00:00.000+03:00",
+    "stats": {
+     "spend": 1089920000,
+     "impressions": 63069,
+     "swipes": 483,
+     "conversion_purchases": 3,
+     "conversion_purchases_value": 2766000000
+    }
+   }
+  },
+  {
+   "timeseries_stat": {
+    "id": "a1b2c3d4-0001",
+    "name": "Story_Ads_Women_18_34",
+    "type": "CAMPAIGN",
+    "granularity": "DAY",
+    "start_time": "2026-08-22T00:00:00.000+03:00",
+    "stats": {
+     "spend": 956330000,
+     "impressions": 59941,
+     "swipes": 418,
+     "conversion_purchases": 3,
+     "conversion_purchases_value": 2911000000
+    }
+   }
+  },
+  {
+   "timeseries_stat": {
+    "id": "a1b2c3d4-0001",
+    "name": "Story_Ads_Women_18_34",
+    "type": "CAMPAIGN",
+    "granularity": "DAY",
+    "start_time": "2026-08-23T00:00:00.000+03:00",
+    "stats": {
+     "spend": 1078190000,
+     "impressions": 62012,
+     "swipes": 418,
+     "conversion_purchases": 3,
+     "conversion_purchases_value": 2452000000
+    }
+   }
+  },
+  {
+   "timeseries_stat": {
+    "id": "a1b2c3d4-0001",
+    "name": "Story_Ads_Women_18_34",
+    "type": "CAMPAIGN",
+    "granularity": "DAY",
+    "start_time": "2026-08-24T00:00:00.000+03:00",
+    "stats": {
+     "spend": 1009060000,
+     "impressions": 56186,
+     "swipes": 386,
+     "conversion_purchases": 2,
+     "conversion_purchases_value": 1397000000
+    }
+   }
+  },
+  {
+   "timeseries_stat": {
+    "id": "a1b2c3d4-0001",
+    "name": "Story_Ads_Women_18_34",
+    "type": "CAMPAIGN",
+    "granularity": "DAY",
+    "start_time": "2026-08-25T00:00:00.000+03:00",
+    "stats": {
+     "spend": 1007300000,
+     "impressions": 62866,
+     "swipes": 484,
+     "conversion_purchases": 4,
+     "conversion_purchases_value": 2749000000
+    }
+   }
+  },
+  {
+   "timeseries_stat": {
+    "id": "a1b2c3d4-0001",
+    "name": "Story_Ads_Women_18_34",
+    "type": "CAMPAIGN",
+    "granularity": "DAY",
+    "start_time": "2026-08-26T00:00:00.000+03:00",
+    "stats": {
+     "spend": 904810000,
+     "impressions": 55060,
+     "swipes": 403,
+     "conversion_purchases": 3,
+     "conversion_purchases_value": 2819000000
+    }
+   }
+  },
+  {
+   "timeseries_stat": {
+    "id": "a1b2c3d4-0001",
+    "name": "Story_Ads_Women_18_34",
+    "type": "CAMPAIGN",
+    "granularity": "DAY",
+    "start_time": "2026-08-27T00:00:00.000+03:00",
+    "stats": {
+     "spend": 945440000,
+     "impressions": 52357,
+     "swipes": 337,
+     "conversion_purchases": 3,
+     "conversion_purchases_value": 2753000000
+    }
+   }
+  },
+  {
+   "timeseries_stat": {
+    "id": "a1b2c3d4-0001",
+    "name": "Story_Ads_Women_18_34",
+    "type": "CAMPAIGN",
+    "granularity": "DAY",
+    "start_time": "2026-08-28T00:00:00.000+03:00",
+    "stats": {
+     "spend": 1044140000,
+     "impressions": 62694,
+     "swipes": 440,
+     "conversion_purchases": 3,
+     "conversion_purchases_value": 2781000000
+    }
+   }
+  },
+  {
+   "timeseries_stat": {
+    "id": "a1b2c3d4-0001",
+    "name": "Story_Ads_Women_18_34",
+    "type": "CAMPAIGN",
+    "granularity": "DAY",
+    "start_time": "2026-08-29T00:00:00.000+03:00",
+    "stats": {
+     "spend": 938210000,
+     "impressions": 53490,
+     "swipes": 382,
+     "conversion_purchases": 3,
+     "conversion_purchases_value": 2665000000
+    }
+   }
+  },
+  {
+   "timeseries_stat": {
+    "id": "a1b2c3d4-0001",
+    "name": "Story_Ads_Women_18_34",
+    "type": "CAMPAIGN",
+    "granularity": "DAY",
+    "start_time": "2026-08-30T00:00:00.000+03:00",
+    "stats": {
+     "spend": 982250000,
+     "impressions": 54066,
+     "swipes": 379,
+     "conversion_purchases": 2,
+     "conversion_purchases_value": 1451000000
+    }
+   }
+  },
+  {
+   "timeseries_stat": {
+    "id": "a1b2c3d4-0001",
+    "name": "Story_Ads_Women_18_34",
+    "type": "CAMPAIGN",
+    "granularity": "DAY",
+    "start_time": "2026-08-31T00:00:00.000+03:00",
+    "stats": {
+     "spend": 1091240000,
+     "impressions": 62771,
+     "swipes": 417,
+     "conversion_purchases": 2,
+     "conversion_purchases_value": 1275000000
+    }
+   }
+  },
+  {
+   "timeseries_stat": {
+    "id": "a1b2c3d4-0001",
+    "name": "Story_Ads_Women_18_34",
+    "type": "CAMPAIGN",
+    "granularity": "DAY",
+    "start_time": "2026-09-01T00:00:00.000+03:00",
+    "stats": {
+     "spend": 1124990000,
+     "impressions": 64357,
+     "swipes": 411,
+     "conversion_purchases": 1,
+     "conversion_purchases_value": 1360000000
+    }
+   }
+  },
+  {
+   "timeseries_stat": {
+    "id": "a1b2c3d4-0001",
+    "name": "Story_Ads_Women_18_34",
+    "type": "CAMPAIGN",
+    "granularity": "DAY",
+    "start_time": "2026-09-02T00:00:00.000+03:00",
+    "stats": {
+     "spend": 929590000,
+     "impressions": 58545,
+     "swipes": 369,
+     "conversion_purchases": 3,
+     "conversion_purchases_value": 2757000000
+    }
+   }
+  },
+  {
+   "timeseries_stat": {
+    "id": "a1b2c3d4-0001",
+    "name": "Story_Ads_Women_18_34",
+    "type": "CAMPAIGN",
+    "granularity": "DAY",
+    "start_time": "2026-09-03T00:00:00.000+03:00",
+    "stats": {
+     "spend": 931060000,
+     "impressions": 53529,
+     "swipes": 370,
+     "conversion_purchases": 3,
+     "conversion_purchases_value": 2979000000
+    }
+   }
+  },
+  {
+   "timeseries_stat": {
+    "id": "a1b2c3d4-0001",
+    "name": "Story_Ads_Women_18_34",
+    "type": "CAMPAIGN",
+    "granularity": "DAY",
+    "start_time": "2026-09-04T00:00:00.000+03:00",
+    "stats": {
+     "spend": 1034870000,
+     "impressions": 61320,
+     "swipes": 401,
+     "conversion_purchases": 3,
+     "conversion_purchases_value": 2598000000
+    }
+   }
+  },
+  {
+   "timeseries_stat": {
+    "id": "a1b2c3d4-0001",
+    "name": "Story_Ads_Women_18_34",
+    "type": "CAMPAIGN",
+    "granularity": "DAY",
+    "start_time": "2026-09-05T00:00:00.000+03:00",
+    "stats": {
+     "spend": 1037270000,
+     "impressions": 59668,
+     "swipes": 441,
+     "conversion_purchases": 5,
+     "conversion_purchases_value": 4452000000
+    }
+   }
+  },
+  {
+   "timeseries_stat": {
+    "id": "a1b2c3d4-0001",
+    "name": "Story_Ads_Women_18_34",
+    "type": "CAMPAIGN",
+    "granularity": "DAY",
+    "start_time": "2026-09-06T00:00:00.000+03:00",
+    "stats": {
+     "spend": 1067590000,
+     "impressions": 61197,
+     "swipes": 440,
+     "conversion_purchases": 5,
+     "conversion_purchases_value": 3636000000
+    }
+   }
+  },
+  {
+   "timeseries_stat": {
+    "id": "a1b2c3d4-0001",
+    "name": "Story_Ads_Women_18_34",
+    "type": "CAMPAIGN",
+    "granularity": "DAY",
+    "start_time": "2026-09-07T00:00:00.000+03:00",
+    "stats": {
+     "spend": 1125980000,
+     "impressions": 67773,
+     "swipes": 465,
+     "conversion_purchases": 2,
+     "conversion_purchases_value": 1169000000
+    }
+   }
+  },
+  {
+   "timeseries_stat": {
+    "id": "a1b2c3d4-0001",
+    "name": "Story_Ads_Women_18_34",
+    "type": "CAMPAIGN",
+    "granularity": "DAY",
+    "start_time": "2026-09-08T00:00:00.000+03:00",
+    "stats": {
+     "spend": 954170000,
+     "impressions": 56586,
+     "swipes": 420,
+     "conversion_purchases": 2,
+     "conversion_purchases_value": 1371000000
+    }
+   }
+  },
+  {
+   "timeseries_stat": {
+    "id": "a1b2c3d4-0001",
+    "name": "Story_Ads_Women_18_34",
+    "type": "CAMPAIGN",
+    "granularity": "DAY",
+    "start_time": "2026-09-09T00:00:00.000+03:00",
+    "stats": {
+     "spend": 938530000,
+     "impressions": 55213,
+     "swipes": 370,
+     "conversion_purchases": 3,
+     "conversion_purchases_value": 2702000000
+    }
+   }
+  },
+  {
+   "timeseries_stat": {
+    "id": "a1b2c3d4-0001",
+    "name": "Story_Ads_Women_18_34",
+    "type": "CAMPAIGN",
+    "granularity": "DAY",
+    "start_time": "2026-09-10T00:00:00.000+03:00",
+    "stats": {
+     "spend": 1031170000,
+     "impressions": 60131,
+     "swipes": 397,
+     "conversion_purchases": 2,
+     "conversion_purchases_value": 1506000000
+    }
+   }
+  },
+  {
+   "timeseries_stat": {
+    "id": "a1b2c3d4-0001",
+    "name": "Story_Ads_Women_18_34",
+    "type": "CAMPAIGN",
+    "granularity": "DAY",
+    "start_time": "2026-09-11T00:00:00.000+03:00",
+    "stats": {
+     "spend": 1572390000,
+     "impressions": 85859,
+     "swipes": 614,
+     "conversion_purchases": 11,
+     "conversion_purchases_value": 10157000000
+    }
+   }
+  },
+  {
+   "timeseries_stat": {
+    "id": "a1b2c3d4-0001",
+    "name": "Story_Ads_Women_18_34",
+    "type": "CAMPAIGN",
+    "granularity": "DAY",
+    "start_time": "2026-09-12T00:00:00.000+03:00",
+    "stats": {
+     "spend": 1521160000,
+     "impressions": 91984,
+     "swipes": 655,
+     "conversion_purchases": 9,
+     "conversion_purchases_value": 8337000000
+    }
+   }
+  },
+  {
+   "timeseries_stat": {
+    "id": "a1b2c3d4-0001",
+    "name": "Story_Ads_Women_18_34",
+    "type": "CAMPAIGN",
+    "granularity": "DAY",
+    "start_time": "2026-09-13T00:00:00.000+03:00",
+    "stats": {
+     "spend": 1425880000,
+     "impressions": 79066,
+     "swipes": 567,
+     "conversion_purchases": 9,
+     "conversion_purchases_value": 8869000000
+    }
+   }
+  },
+  {
+   "timeseries_stat": {
+    "id": "a1b2c3d4-0001",
+    "name": "Story_Ads_Women_18_34",
+    "type": "CAMPAIGN",
+    "granularity": "DAY",
+    "start_time": "2026-09-14T00:00:00.000+03:00",
+    "stats": {
+     "spend": 965460000,
+     "impressions": 60927,
+     "swipes": 437,
+     "conversion_purchases": 2,
+     "conversion_purchases_value": 1486000000
+    }
+   }
+  },
+  {
+   "timeseries_stat": {
+    "id": "a1b2c3d4-0001",
+    "name": "Story_Ads_Women_18_34",
+    "type": "CAMPAIGN",
+    "granularity": "DAY",
+    "start_time": "2026-09-15T00:00:00.000+03:00",
+    "stats": {
+     "spend": 959740000,
+     "impressions": 55474,
+     "swipes": 415,
+     "conversion_purchases": 3,
+     "conversion_purchases_value": 2753000000
+    }
+   }
+  },
+  {
+   "timeseries_stat": {
+    "id": "a1b2c3d4-0001",
+    "name": "Story_Ads_Women_18_34",
+    "type": "CAMPAIGN",
+    "granularity": "DAY",
+    "start_time": "2026-09-16T00:00:00.000+03:00",
+    "stats": {
+     "spend": 978770000,
+     "impressions": 53452,
+     "swipes": 379,
+     "conversion_purchases": 3,
+     "conversion_purchases_value": 2510000000
+    }
+   }
+  },
+  {
+   "timeseries_stat": {
+    "id": "a1b2c3d4-0001",
+    "name": "Story_Ads_Women_18_34",
+    "type": "CAMPAIGN",
+    "granularity": "DAY",
+    "start_time": "2026-09-17T00:00:00.000+03:00",
+    "stats": {
+     "spend": 1065040000,
+     "impressions": 59767,
+     "swipes": 394,
+     "conversion_purchases": 3,
+     "conversion_purchases_value": 2807000000
+    }
+   }
+  },
+  {
+   "timeseries_stat": {
+    "id": "a1b2c3d4-0001",
+    "name": "Story_Ads_Women_18_34",
+    "type": "CAMPAIGN",
+    "granularity": "DAY",
+    "start_time": "2026-09-18T00:00:00.000+03:00",
+    "stats": {
+     "spend": 936890000,
+     "impressions": 52207,
+     "swipes": 364,
+     "conversion_purchases": 3,
+     "conversion_purchases_value": 2421000000
+    }
+   }
+  },
+  {
+   "timeseries_stat": {
+    "id": "a1b2c3d4-0001",
+    "name": "Story_Ads_Women_18_34",
+    "type": "CAMPAIGN",
+    "granularity": "DAY",
+    "start_time": "2026-09-19T00:00:00.000+03:00",
+    "stats": {
+     "spend": 963970000,
+     "impressions": 52472,
+     "swipes": 394,
+     "conversion_purchases": 5,
+     "conversion_purchases_value": 4003000000
+    }
+   }
+  },
+  {
+   "timeseries_stat": {
+    "id": "a1b2c3d4-0001",
+    "name": "Story_Ads_Women_18_34",
+    "type": "CAMPAIGN",
+    "granularity": "DAY",
+    "start_time": "2026-09-20T00:00:00.000+03:00",
+    "stats": {
+     "spend": 1007420000,
+     "impressions": 56745,
+     "swipes": 383,
+     "conversion_purchases": 3,
+     "conversion_purchases_value": 2673000000
+    }
+   }
+  },
+  {
+   "timeseries_stat": {
+    "id": "a1b2c3d4-0001",
+    "name": "Story_Ads_Women_18_34",
+    "type": "CAMPAIGN",
+    "granularity": "DAY",
+    "start_time": "2026-09-21T00:00:00.000+03:00",
+    "stats": {
+     "spend": 1050390000,
+     "impressions": 64118,
+     "swipes": 436,
+     "conversion_purchases": 2,
+     "conversion_purchases_value": 1353000000
+    }
+   }
+  },
+  {
+   "timeseries_stat": {
+    "id": "a1b2c3d4-0001",
+    "name": "Story_Ads_Women_18_34",
+    "type": "CAMPAIGN",
+    "granularity": "DAY",
+    "start_time": "2026-09-22T00:00:00.000+03:00",
+    "stats": {
+     "spend": 1110180000,
+     "impressions": 66057,
+     "swipes": 505,
+     "conversion_purchases": 3,
+     "conversion_purchases_value": 2426000000
+    }
+   }
+  },
+  {
+   "timeseries_stat": {
+    "id": "a1b2c3d4-0001",
+    "name": "Story_Ads_Women_18_34",
+    "type": "CAMPAIGN",
+    "granularity": "DAY",
+    "start_time": "2026-09-23T00:00:00.000+03:00",
+    "stats": {
+     "spend": 1021970000,
+     "impressions": 62789,
+     "swipes": 443,
+     "conversion_purchases": 3,
+     "conversion_purchases_value": 2797000000
+    }
+   }
+  },
+  {
+   "timeseries_stat": {
+    "id": "a1b2c3d4-0001",
+    "name": "Story_Ads_Women_18_34",
+    "type": "CAMPAIGN",
+    "granularity": "DAY",
+    "start_time": "2026-09-24T00:00:00.000+03:00",
+    "stats": {
+     "spend": 1106790000,
+     "impressions": 60392,
+     "swipes": 439,
+     "conversion_purchases": 3,
+     "conversion_purchases_value": 2427000000
+    }
+   }
+  },
+  {
+   "timeseries_stat": {
+    "id": "a1b2c3d4-0001",
+    "name": "Story_Ads_Women_18_34",
+    "type": "CAMPAIGN",
+    "granularity": "DAY",
+    "start_time": "2026-09-25T00:00:00.000+03:00",
+    "stats": {
+     "spend": 1043880000,
+     "impressions": 65387,
+     "swipes": 490,
+     "conversion_purchases": 5,
+     "conversion_purchases_value": 4291000000
+    }
+   }
+  },
+  {
+   "timeseries_stat": {
+    "id": "a1b2c3d4-0001",
+    "name": "Story_Ads_Women_18_34",
+    "type": "CAMPAIGN",
+    "granularity": "DAY",
+    "start_time": "2026-09-26T00:00:00.000+03:00",
+    "stats": {
+     "spend": 995250000,
+     "impressions": 60418,
+     "swipes": 401,
+     "conversion_purchases": 5,
+     "conversion_purchases_value": 4044000000
+    }
+   }
+  },
+  {
+   "timeseries_stat": {
+    "id": "a1b2c3d4-0001",
+    "name": "Story_Ads_Women_18_34",
+    "type": "CAMPAIGN",
+    "granularity": "DAY",
+    "start_time": "2026-09-27T00:00:00.000+03:00",
+    "stats": {
+     "spend": 959800000,
+     "impressions": 55099,
+     "swipes": 416,
+     "conversion_purchases": 3,
+     "conversion_purchases_value": 2947000000
+    }
+   }
+  },
+  {
+   "timeseries_stat": {
+    "id": "a1b2c3d4-0001",
+    "name": "Story_Ads_Women_18_34",
+    "type": "CAMPAIGN",
+    "granularity": "DAY",
+    "start_time": "2026-09-28T00:00:00.000+03:00",
+    "stats": {
+     "spend": 1206190000,
+     "impressions": 74960,
+     "swipes": 519,
+     "conversion_purchases": 3,
+     "conversion_purchases_value": 2463000000
+    }
+   }
+  },
+  {
+   "timeseries_stat": {
+    "id": "a1b2c3d4-0001",
+    "name": "Story_Ads_Women_18_34",
+    "type": "CAMPAIGN",
+    "granularity": "DAY",
+    "start_time": "2026-09-29T00:00:00.000+03:00",
+    "stats": {
+     "spend": 1094610000,
+     "impressions": 66486,
+     "swipes": 485,
+     "conversion_purchases": 5,
+     "conversion_purchases_value": 4348000000
+    }
+   }
+  },
+  {
+   "timeseries_stat": {
+    "id": "a1b2c3d4-0001",
+    "name": "Story_Ads_Women_18_34",
+    "type": "CAMPAIGN",
+    "granularity": "DAY",
+    "start_time": "2026-09-30T00:00:00.000+03:00",
+    "stats": {
+     "spend": 1021170000,
+     "impressions": 63716,
+     "swipes": 420,
+     "conversion_purchases": 2,
+     "conversion_purchases_value": 1208000000
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,2741 @@
+{
+ "code": 0,
+ "message": "OK",
+ "data": {
+  "list": [
+   {
+    "dimensions": {
+     "stat_time_day": "2026-07-02 00:00:00",
+     "campaign_id": "1790000000000001"
+    },
+    "metrics": {
+     "campaign_name": "Spark_Ads_UGC",
+     "spend": "1363.43",
+     "impressions": "64399",
+     "clicks": "586",
+     "complete_payment": "7",
+     "total_complete_payment_rate": "5662.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-07-02 00:00:00",
+     "campaign_id": "1790000000000002"
+    },
+    "metrics": {
+     "campaign_name": "Search_Ads_Test",
+     "spend": "477.61",
+     "impressions": "13705",
+     "clicks": "199",
+     "complete_payment": "3",
+     "total_complete_payment_rate": "2378.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-07-03 00:00:00",
+     "campaign_id": "1790000000000001"
+    },
+    "metrics": {
+     "campaign_name": "Spark_Ads_UGC",
+     "spend": "1327.82",
+     "impressions": "65060",
+     "clicks": "575",
+     "complete_payment": "7",
+     "total_complete_payment_rate": "5251.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-07-03 00:00:00",
+     "campaign_id": "1790000000000002"
+    },
+    "metrics": {
+     "campaign_name": "Search_Ads_Test",
+     "spend": "508.95",
+     "impressions": "16100",
+     "clicks": "259",
+     "complete_payment": "3",
+     "total_complete_payment_rate": "2817.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-07-04 00:00:00",
+     "campaign_id": "1790000000000001"
+    },
+    "metrics": {
+     "campaign_name": "Spark_Ads_UGC",
+     "spend": "1367.54",
+     "impressions": "60760",
+     "clicks": "515",
+     "complete_payment": "5",
+     "total_complete_payment_rate": "4040.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-07-04 00:00:00",
+     "campaign_id": "1790000000000002"
+    },
+    "metrics": {
+     "campaign_name": "Search_Ads_Test",
+     "spend": "498.54",
+     "impressions": "15191",
+     "clicks": "219",
+     "complete_payment": "3",
+     "total_complete_payment_rate": "2531.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-07-05 00:00:00",
+     "campaign_id": "1790000000000001"
+    },
+    "metrics": {
+     "campaign_name": "Spark_Ads_UGC",
+     "spend": "1546.48",
+     "impressions": "70662",
+     "clicks": "628",
+     "complete_payment": "5",
+     "total_complete_payment_rate": "4415.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-07-05 00:00:00",
+     "campaign_id": "1790000000000002"
+    },
+    "metrics": {
+     "campaign_name": "Search_Ads_Test",
+     "spend": "506.08",
+     "impressions": "14271",
+     "clicks": "239",
+     "complete_payment": "2",
+     "total_complete_payment_rate": "2532.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-07-06 00:00:00",
+     "campaign_id": "1790000000000001"
+    },
+    "metrics": {
+     "campaign_name": "Spark_Ads_UGC",
+     "spend": "1418.82",
+     "impressions": "59686",
+     "clicks": "576",
+     "complete_payment": "6",
+     "total_complete_payment_rate": "4886.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-07-06 00:00:00",
+     "campaign_id": "1790000000000002"
+    },
+    "metrics": {
+     "campaign_name": "Search_Ads_Test",
+     "spend": "506.53",
+     "impressions": "13992",
+     "clicks": "234",
+     "complete_payment": "2",
+     "total_complete_payment_rate": "2347.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-07-07 00:00:00",
+     "campaign_id": "1790000000000001"
+    },
+    "metrics": {
+     "campaign_name": "Spark_Ads_UGC",
+     "spend": "1310.35",
+     "impressions": "60311",
+     "clicks": "531",
+     "complete_payment": "5",
+     "total_complete_payment_rate": "4335.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-07-07 00:00:00",
+     "campaign_id": "1790000000000002"
+    },
+    "metrics": {
+     "campaign_name": "Search_Ads_Test",
+     "spend": "523.66",
+     "impressions": "16448",
+     "clicks": "271",
+     "complete_payment": "3",
+     "total_complete_payment_rate": "2677.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-07-08 00:00:00",
+     "campaign_id": "1790000000000001"
+    },
+    "metrics": {
+     "campaign_name": "Spark_Ads_UGC",
+     "spend": "1579.35",
+     "impressions": "76052",
+     "clicks": "671",
+     "complete_payment": "5",
+     "total_complete_payment_rate": "4311.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-07-08 00:00:00",
+     "campaign_id": "1790000000000002"
+    },
+    "metrics": {
+     "campaign_name": "Search_Ads_Test",
+     "spend": "477.17",
+     "impressions": "13628",
+     "clicks": "203",
+     "complete_payment": "3",
+     "total_complete_payment_rate": "2274.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-07-09 00:00:00",
+     "campaign_id": "1790000000000001"
+    },
+    "metrics": {
+     "campaign_name": "Spark_Ads_UGC",
+     "spend": "1338.37",
+     "impressions": "64583",
+     "clicks": "569",
+     "complete_payment": "5",
+     "total_complete_payment_rate": "3890.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-07-09 00:00:00",
+     "campaign_id": "1790000000000002"
+    },
+    "metrics": {
+     "campaign_name": "Search_Ads_Test",
+     "spend": "445.70",
+     "impressions": "13558",
+     "clicks": "208",
+     "complete_payment": "1",
+     "total_complete_payment_rate": "1182.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-07-10 00:00:00",
+     "campaign_id": "1790000000000001"
+    },
+    "metrics": {
+     "campaign_name": "Spark_Ads_UGC",
+     "spend": "1325.16",
+     "impressions": "61150",
+     "clicks": "497",
+     "complete_payment": "6",
+     "total_complete_payment_rate": "4842.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-07-10 00:00:00",
+     "campaign_id": "1790000000000002"
+    },
+    "metrics": {
+     "campaign_name": "Search_Ads_Test",
+     "spend": "476.99",
+     "impressions": "14815",
+     "clicks": "222",
+     "complete_payment": "3",
+     "total_complete_payment_rate": "2447.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-07-11 00:00:00",
+     "campaign_id": "1790000000000001"
+    },
+    "metrics": {
+     "campaign_name": "Spark_Ads_UGC",
+     "spend": "1403.77",
+     "impressions": "59385",
+     "clicks": "564",
+     "complete_payment": "5",
+     "total_complete_payment_rate": "4046.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-07-11 00:00:00",
+     "campaign_id": "1790000000000002"
+    },
+    "metrics": {
+     "campaign_name": "Search_Ads_Test",
+     "spend": "483.11",
+     "impressions": "13338",
+     "clicks": "216",
+     "complete_payment": "3",
+     "total_complete_payment_rate": "2487.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-07-12 00:00:00",
+     "campaign_id": "1790000000000001"
+    },
+    "metrics": {
+     "campaign_name": "Spark_Ads_UGC",
+     "spend": "1588.49",
+     "impressions": "75386",
+     "clicks": "696",
+     "complete_payment": "6",
+     "total_complete_payment_rate": "5046.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-07-12 00:00:00",
+     "campaign_id": "1790000000000002"
+    },
+    "metrics": {
+     "campaign_name": "Search_Ads_Test",
+     "spend": "462.01",
+     "impressions": "13603",
+     "clicks": "209",
+     "complete_payment": "1",
+     "total_complete_payment_rate": "1092.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-07-13 00:00:00",
+     "campaign_id": "1790000000000001"
+    },
+    "metrics": {
+     "campaign_name": "Spark_Ads_UGC",
+     "spend": "1338.10",
+     "impressions": "56969",
+     "clicks": "468",
+     "complete_payment": "5",
+     "total_complete_payment_rate": "3966.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-07-13 00:00:00",
+     "campaign_id": "1790000000000002"
+    },
+    "metrics": {
+     "campaign_name": "Search_Ads_Test",
+     "spend": "486.58",
+     "impressions": "14329",
+     "clicks": "224",
+     "complete_payment": "1",
+     "total_complete_payment_rate": "1312.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-07-14 00:00:00",
+     "campaign_id": "1790000000000001"
+    },
+    "metrics": {
+     "campaign_name": "Spark_Ads_UGC",
+     "spend": "1635.92",
+     "impressions": "76351",
+     "clicks": "649",
+     "complete_payment": "6",
+     "total_complete_payment_rate": "4820.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-07-14 00:00:00",
+     "campaign_id": "1790000000000002"
+    },
+    "metrics": {
+     "campaign_name": "Search_Ads_Test",
+     "spend": "525.91",
+     "impressions": "15708",
+     "clicks": "235",
+     "complete_payment": "3",
+     "total_complete_payment_rate": "2706.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-07-15 00:00:00",
+     "campaign_id": "1790000000000001"
+    },
+    "metrics": {
+     "campaign_name": "Spark_Ads_UGC",
+     "spend": "1429.87",
+     "impressions": "68117",
+     "clicks": "584",
+     "complete_payment": "6",
+     "total_complete_payment_rate": "5728.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-07-15 00:00:00",
+     "campaign_id": "1790000000000002"
+    },
+    "metrics": {
+     "campaign_name": "Search_Ads_Test",
+     "spend": "425.06",
+     "impressions": "12418",
+     "clicks": "185",
+     "complete_payment": "1",
+     "total_complete_payment_rate": "1236.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-07-16 00:00:00",
+     "campaign_id": "1790000000000001"
+    },
+    "metrics": {
+     "campaign_name": "Spark_Ads_UGC",
+     "spend": "1663.27",
+     "impressions": "79171",
+     "clicks": "656",
+     "complete_payment": "4",
+     "total_complete_payment_rate": "3971.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-07-16 00:00:00",
+     "campaign_id": "1790000000000002"
+    },
+    "metrics": {
+     "campaign_name": "Search_Ads_Test",
+     "spend": "431.06",
+     "impressions": "12729",
+     "clicks": "200",
+     "complete_payment": "1",
+     "total_complete_payment_rate": "1145.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-07-17 00:00:00",
+     "campaign_id": "1790000000000001"
+    },
+    "metrics": {
+     "campaign_name": "Spark_Ads_UGC",
+     "spend": "1576.60",
+     "impressions": "77185",
+     "clicks": "626",
+     "complete_payment": "7",
+     "total_complete_payment_rate": "5616.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-07-17 00:00:00",
+     "campaign_id": "1790000000000002"
+    },
+    "metrics": {
+     "campaign_name": "Search_Ads_Test",
+     "spend": "525.52",
+     "impressions": "15843",
+     "clicks": "240",
+     "complete_payment": "3",
+     "total_complete_payment_rate": "2146.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-07-18 00:00:00",
+     "campaign_id": "1790000000000001"
+    },
+    "metrics": {
+     "campaign_name": "Spark_Ads_UGC",
+     "spend": "1542.58",
+     "impressions": "75127",
+     "clicks": "609",
+     "complete_payment": "7",
+     "total_complete_payment_rate": "7226.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-07-18 00:00:00",
+     "campaign_id": "1790000000000002"
+    },
+    "metrics": {
+     "campaign_name": "Search_Ads_Test",
+     "spend": "487.32",
+     "impressions": "15407",
+     "clicks": "222",
+     "complete_payment": "3",
+     "total_complete_payment_rate": "2869.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-07-19 00:00:00",
+     "campaign_id": "1790000000000001"
+    },
+    "metrics": {
+     "campaign_name": "Spark_Ads_UGC",
+     "spend": "1479.62",
+     "impressions": "69468",
+     "clicks": "669",
+     "complete_payment": "5",
+     "total_complete_payment_rate": "3854.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-07-19 00:00:00",
+     "campaign_id": "1790000000000002"
+    },
+    "metrics": {
+     "campaign_name": "Search_Ads_Test",
+     "spend": "473.88",
+     "impressions": "14966",
+     "clicks": "222",
+     "complete_payment": "2",
+     "total_complete_payment_rate": "2594.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-07-20 00:00:00",
+     "campaign_id": "1790000000000001"
+    },
+    "metrics": {
+     "campaign_name": "Spark_Ads_UGC",
+     "spend": "1418.64",
+     "impressions": "67928",
+     "clicks": "607",
+     "complete_payment": "5",
+     "total_complete_payment_rate": "4335.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-07-20 00:00:00",
+     "campaign_id": "1790000000000002"
+    },
+    "metrics": {
+     "campaign_name": "Search_Ads_Test",
+     "spend": "456.59",
+     "impressions": "12636",
+     "clicks": "199",
+     "complete_payment": "1",
+     "total_complete_payment_rate": "1259.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-07-21 00:00:00",
+     "campaign_id": "1790000000000001"
+    },
+    "metrics": {
+     "campaign_name": "Spark_Ads_UGC",
+     "spend": "1632.90",
+     "impressions": "72584",
+     "clicks": "651",
+     "complete_payment": "5",
+     "total_complete_payment_rate": "4143.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-07-21 00:00:00",
+     "campaign_id": "1790000000000002"
+    },
+    "metrics": {
+     "campaign_name": "Search_Ads_Test",
+     "spend": "436.30",
+     "impressions": "11941",
+     "clicks": "183",
+     "complete_payment": "1",
+     "total_complete_payment_rate": "1386.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-07-22 00:00:00",
+     "campaign_id": "1790000000000001"
+    },
+    "metrics": {
+     "campaign_name": "Spark_Ads_UGC",
+     "spend": "1700.03",
+     "impressions": "81728",
+     "clicks": "699",
+     "complete_payment": "6",
+     "total_complete_payment_rate": "4750.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-07-22 00:00:00",
+     "campaign_id": "1790000000000002"
+    },
+    "metrics": {
+     "campaign_name": "Search_Ads_Test",
+     "spend": "539.44",
+     "impressions": "15205",
+     "clicks": "220",
+     "complete_payment": "3",
+     "total_complete_payment_rate": "2109.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-07-23 00:00:00",
+     "campaign_id": "1790000000000001"
+    },
+    "metrics": {
+     "campaign_name": "Spark_Ads_UGC",
+     "spend": "1703.91",
+     "impressions": "76936",
+     "clicks": "681",
+     "complete_payment": "6",
+     "total_complete_payment_rate": "4945.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-07-23 00:00:00",
+     "campaign_id": "1790000000000002"
+    },
+    "metrics": {
+     "campaign_name": "Search_Ads_Test",
+     "spend": "519.10",
+     "impressions": "14771",
+     "clicks": "258",
+     "complete_payment": "3",
+     "total_complete_payment_rate": "2318.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-07-24 00:00:00",
+     "campaign_id": "1790000000000001"
+    },
+    "metrics": {
+     "campaign_name": "Spark_Ads_UGC",
+     "spend": "1701.07",
+     "impressions": "73859",
+     "clicks": "721",
+     "complete_payment": "6",
+     "total_complete_payment_rate": "5732.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-07-24 00:00:00",
+     "campaign_id": "1790000000000002"
+    },
+    "metrics": {
+     "campaign_name": "Search_Ads_Test",
+     "spend": "514.51",
+     "impressions": "14529",
+     "clicks": "220",
+     "complete_payment": "3",
+     "total_complete_payment_rate": "2504.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-07-25 00:00:00",
+     "campaign_id": "1790000000000001"
+    },
+    "metrics": {
+     "campaign_name": "Spark_Ads_UGC",
+     "spend": "1663.17",
+     "impressions": "73694",
+     "clicks": "719",
+     "complete_payment": "6",
+     "total_complete_payment_rate": "5708.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-07-25 00:00:00",
+     "campaign_id": "1790000000000002"
+    },
+    "metrics": {
+     "campaign_name": "Search_Ads_Test",
+     "spend": "497.68",
+     "impressions": "15078",
+     "clicks": "232",
+     "complete_payment": "3",
+     "total_complete_payment_rate": "2806.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-07-26 00:00:00",
+     "campaign_id": "1790000000000001"
+    },
+    "metrics": {
+     "campaign_name": "Spark_Ads_UGC",
+     "spend": "1375.99",
+     "impressions": "66090",
+     "clicks": "546",
+     "complete_payment": "6",
+     "total_complete_payment_rate": "5240.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-07-26 00:00:00",
+     "campaign_id": "1790000000000002"
+    },
+    "metrics": {
+     "campaign_name": "Search_Ads_Test",
+     "spend": "446.70",
+     "impressions": "13307",
+     "clicks": "192",
+     "complete_payment": "3",
+     "total_complete_payment_rate": "2505.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-07-27 00:00:00",
+     "campaign_id": "1790000000000001"
+    },
+    "metrics": {
+     "campaign_name": "Spark_Ads_UGC",
+     "spend": "1386.66",
+     "impressions": "67364",
+     "clicks": "666",
+     "complete_payment": "4",
+     "total_complete_payment_rate": "3727.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-07-27 00:00:00",
+     "campaign_id": "1790000000000002"
+    },
+    "metrics": {
+     "campaign_name": "Search_Ads_Test",
+     "spend": "485.38",
+     "impressions": "14854",
+     "clicks": "245",
+     "complete_payment": "3",
+     "total_complete_payment_rate": "2300.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-07-28 00:00:00",
+     "campaign_id": "1790000000000001"
+    },
+    "metrics": {
+     "campaign_name": "Spark_Ads_UGC",
+     "spend": "1379.20",
+     "impressions": "60957",
+     "clicks": "564",
+     "complete_payment": "5",
+     "total_complete_payment_rate": "4191.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-07-28 00:00:00",
+     "campaign_id": "1790000000000002"
+    },
+    "metrics": {
+     "campaign_name": "Search_Ads_Test",
+     "spend": "461.13",
+     "impressions": "12568",
+     "clicks": "217",
+     "complete_payment": "2",
+     "total_complete_payment_rate": "2712.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-07-29 00:00:00",
+     "campaign_id": "1790000000000001"
+    },
+    "metrics": {
+     "campaign_name": "Spark_Ads_UGC",
+     "spend": "1622.21",
+     "impressions": "73169",
+     "clicks": "709",
+     "complete_payment": "6",
+     "total_complete_payment_rate": "5172.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-07-29 00:00:00",
+     "campaign_id": "1790000000000002"
+    },
+    "metrics": {
+     "campaign_name": "Search_Ads_Test",
+     "spend": "557.63",
+     "impressions": "16268",
+     "clicks": "271",
+     "complete_payment": "3",
+     "total_complete_payment_rate": "2709.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-07-30 00:00:00",
+     "campaign_id": "1790000000000001"
+    },
+    "metrics": {
+     "campaign_name": "Spark_Ads_UGC",
+     "spend": "1653.12",
+     "impressions": "70718",
+     "clicks": "632",
+     "complete_payment": "7",
+     "total_complete_payment_rate": "5147.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-07-30 00:00:00",
+     "campaign_id": "1790000000000002"
+    },
+    "metrics": {
+     "campaign_name": "Search_Ads_Test",
+     "spend": "550.89",
+     "impressions": "15531",
+     "clicks": "243",
+     "complete_payment": "2",
+     "total_complete_payment_rate": "2269.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-07-31 00:00:00",
+     "campaign_id": "1790000000000001"
+    },
+    "metrics": {
+     "campaign_name": "Spark_Ads_UGC",
+     "spend": "1548.26",
+     "impressions": "75013",
+     "clicks": "724",
+     "complete_payment": "6",
+     "total_complete_payment_rate": "4723.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-07-31 00:00:00",
+     "campaign_id": "1790000000000002"
+    },
+    "metrics": {
+     "campaign_name": "Search_Ads_Test",
+     "spend": "460.71",
+     "impressions": "13094",
+     "clicks": "207",
+     "complete_payment": "3",
+     "total_complete_payment_rate": "2369.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-08-01 00:00:00",
+     "campaign_id": "1790000000000001"
+    },
+    "metrics": {
+     "campaign_name": "Spark_Ads_UGC",
+     "spend": "1605.10",
+     "impressions": "76553",
+     "clicks": "674",
+     "complete_payment": "6",
+     "total_complete_payment_rate": "5590.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-08-01 00:00:00",
+     "campaign_id": "1790000000000002"
+    },
+    "metrics": {
+     "campaign_name": "Search_Ads_Test",
+     "spend": "456.51",
+     "impressions": "13308",
+     "clicks": "205",
+     "complete_payment": "3",
+     "total_complete_payment_rate": "2204.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-08-02 00:00:00",
+     "campaign_id": "1790000000000001"
+    },
+    "metrics": {
+     "campaign_name": "Spark_Ads_UGC",
+     "spend": "1608.07",
+     "impressions": "72699",
+     "clicks": "659",
+     "complete_payment": "7",
+     "total_complete_payment_rate": "5675.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-08-02 00:00:00",
+     "campaign_id": "1790000000000002"
+    },
+    "metrics": {
+     "campaign_name": "Search_Ads_Test",
+     "spend": "451.87",
+     "impressions": "12490",
+     "clicks": "202",
+     "complete_payment": "1",
+     "total_complete_payment_rate": "1339.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-08-03 00:00:00",
+     "campaign_id": "1790000000000001"
+    },
+    "metrics": {
+     "campaign_name": "Spark_Ads_UGC",
+     "spend": "1528.94",
+     "impressions": "66205",
+     "clicks": "577",
+     "complete_payment": "5",
+     "total_complete_payment_rate": "4200.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-08-03 00:00:00",
+     "campaign_id": "1790000000000002"
+    },
+    "metrics": {
+     "campaign_name": "Search_Ads_Test",
+     "spend": "489.26",
+     "impressions": "15419",
+     "clicks": "224",
+     "complete_payment": "3",
+     "total_complete_payment_rate": "2717.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-08-04 00:00:00",
+     "campaign_id": "1790000000000001"
+    },
+    "metrics": {
+     "campaign_name": "Spark_Ads_UGC",
+     "spend": "1664.34",
+     "impressions": "80521",
+     "clicks": "705",
+     "complete_payment": "6",
+     "total_complete_payment_rate": "5547.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-08-04 00:00:00",
+     "campaign_id": "1790000000000002"
+    },
+    "metrics": {
+     "campaign_name": "Search_Ads_Test",
+     "spend": "457.31",
+     "impressions": "12963",
+     "clicks": "195",
+     "complete_payment": "3",
+     "total_complete_payment_rate": "2554.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-08-05 00:00:00",
+     "campaign_id": "1790000000000001"
+    },
+    "metrics": {
+     "campaign_name": "Spark_Ads_UGC",
+     "spend": "1786.45",
+     "impressions": "76054",
+     "clicks": "708",
+     "complete_payment": "6",
+     "total_complete_payment_rate": "5551.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-08-05 00:00:00",
+     "campaign_id": "1790000000000002"
+    },
+    "metrics": {
+     "campaign_name": "Search_Ads_Test",
+     "spend": "561.08",
+     "impressions": "16931",
+     "clicks": "279",
+     "complete_payment": "3",
+     "total_complete_payment_rate": "2276.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-08-06 00:00:00",
+     "campaign_id": "1790000000000001"
+    },
+    "metrics": {
+     "campaign_name": "Spark_Ads_UGC",
+     "spend": "1477.90",
+     "impressions": "67399",
+     "clicks": "590",
+     "complete_payment": "5",
+     "total_complete_payment_rate": "3796.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-08-06 00:00:00",
+     "campaign_id": "1790000000000002"
+    },
+    "metrics": {
+     "campaign_name": "Search_Ads_Test",
+     "spend": "456.94",
+     "impressions": "14218",
+     "clicks": "208",
+     "complete_payment": "3",
+     "total_complete_payment_rate": "2511.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-08-07 00:00:00",
+     "campaign_id": "1790000000000001"
+    },
+    "metrics": {
+     "campaign_name": "Spark_Ads_UGC",
+     "spend": "1420.67",
+     "impressions": "67458",
+     "clicks": "625",
+     "complete_payment": "6",
+     "total_complete_payment_rate": "5793.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-08-07 00:00:00",
+     "campaign_id": "1790000000000002"
+    },
+    "metrics": {
+     "campaign_name": "Search_Ads_Test",
+     "spend": "540.30",
+     "impressions": "15676",
+     "clicks": "242",
+     "complete_payment": "3",
+     "total_complete_payment_rate": "2218.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-08-08 00:00:00",
+     "campaign_id": "1790000000000001"
+    },
+    "metrics": {
+     "campaign_name": "Spark_Ads_UGC",
+     "spend": "1650.42",
+     "impressions": "71548",
+     "clicks": "602",
+     "complete_payment": "5",
+     "total_complete_payment_rate": "3855.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-08-08 00:00:00",
+     "campaign_id": "1790000000000002"
+    },
+    "metrics": {
+     "campaign_name": "Search_Ads_Test",
+     "spend": "580.61",
+     "impressions": "17381",
+     "clicks": "281",
+     "complete_payment": "4",
+     "total_complete_payment_rate": "3848.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-08-09 00:00:00",
+     "campaign_id": "1790000000000001"
+    },
+    "metrics": {
+     "campaign_name": "Spark_Ads_UGC",
+     "spend": "1555.91",
+     "impressions": "65320",
+     "clicks": "605",
+     "complete_payment": "5",
+     "total_complete_payment_rate": "3818.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-08-09 00:00:00",
+     "campaign_id": "1790000000000002"
+    },
+    "metrics": {
+     "campaign_name": "Search_Ads_Test",
+     "spend": "552.28",
+     "impressions": "15329",
+     "clicks": "261",
+     "complete_payment": "3",
+     "total_complete_payment_rate": "2647.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-08-10 00:00:00",
+     "campaign_id": "1790000000000001"
+    },
+    "metrics": {
+     "campaign_name": "Spark_Ads_UGC",
+     "spend": "1775.38",
+     "impressions": "75250",
+     "clicks": "740",
+     "complete_payment": "6",
+     "total_complete_payment_rate": "4889.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-08-10 00:00:00",
+     "campaign_id": "1790000000000002"
+    },
+    "metrics": {
+     "campaign_name": "Search_Ads_Test",
+     "spend": "558.96",
+     "impressions": "15510",
+     "clicks": "261",
+     "complete_payment": "3",
+     "total_complete_payment_rate": "2301.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-08-11 00:00:00",
+     "campaign_id": "1790000000000001"
+    },
+    "metrics": {
+     "campaign_name": "Spark_Ads_UGC",
+     "spend": "1747.97",
+     "impressions": "76786",
+     "clicks": "657",
+     "complete_payment": "6",
+     "total_complete_payment_rate": "5565.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-08-11 00:00:00",
+     "campaign_id": "1790000000000002"
+    },
+    "metrics": {
+     "campaign_name": "Search_Ads_Test",
+     "spend": "570.19",
+     "impressions": "15919",
+     "clicks": "242",
+     "complete_payment": "1",
+     "total_complete_payment_rate": "1118.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-08-12 00:00:00",
+     "campaign_id": "1790000000000001"
+    },
+    "metrics": {
+     "campaign_name": "Spark_Ads_UGC",
+     "spend": "1772.06",
+     "impressions": "74800",
+     "clicks": "707",
+     "complete_payment": "5",
+     "total_complete_payment_rate": "3566.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-08-12 00:00:00",
+     "campaign_id": "1790000000000002"
+    },
+    "metrics": {
+     "campaign_name": "Search_Ads_Test",
+     "spend": "501.43",
+     "impressions": "13596",
+     "clicks": "210",
+     "complete_payment": "3",
+     "total_complete_payment_rate": "2564.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-08-13 00:00:00",
+     "campaign_id": "1790000000000001"
+    },
+    "metrics": {
+     "campaign_name": "Spark_Ads_UGC",
+     "spend": "1612.31",
+     "impressions": "76145",
+     "clicks": "638",
+     "complete_payment": "5",
+     "total_complete_payment_rate": "4244.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-08-13 00:00:00",
+     "campaign_id": "1790000000000002"
+    },
+    "metrics": {
+     "campaign_name": "Search_Ads_Test",
+     "spend": "470.76",
+     "impressions": "14274",
+     "clicks": "234",
+     "complete_payment": "1",
+     "total_complete_payment_rate": "1151.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-08-14 00:00:00",
+     "campaign_id": "1790000000000001"
+    },
+    "metrics": {
+     "campaign_name": "Spark_Ads_UGC",
+     "spend": "1492.38",
+     "impressions": "70557",
+     "clicks": "679",
+     "complete_payment": "7",
+     "total_complete_payment_rate": "6692.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-08-14 00:00:00",
+     "campaign_id": "1790000000000002"
+    },
+    "metrics": {
+     "campaign_name": "Search_Ads_Test",
+     "spend": "538.07",
+     "impressions": "15625",
+     "clicks": "250",
+     "complete_payment": "3",
+     "total_complete_payment_rate": "2304.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-08-15 00:00:00",
+     "campaign_id": "1790000000000001"
+    },
+    "metrics": {
+     "campaign_name": "Spark_Ads_UGC",
+     "spend": "1505.17",
+     "impressions": "72158",
+     "clicks": "689",
+     "complete_payment": "6",
+     "total_complete_payment_rate": "6006.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-08-15 00:00:00",
+     "campaign_id": "1790000000000002"
+    },
+    "metrics": {
+     "campaign_name": "Search_Ads_Test",
+     "spend": "556.96",
+     "impressions": "17244",
+     "clicks": "257",
+     "complete_payment": "3",
+     "total_complete_payment_rate": "2277.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-08-16 00:00:00",
+     "campaign_id": "1790000000000001"
+    },
+    "metrics": {
+     "campaign_name": "Spark_Ads_UGC",
+     "spend": "1591.55",
+     "impressions": "75253",
+     "clicks": "667",
+     "complete_payment": "4",
+     "total_complete_payment_rate": "3438.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-08-16 00:00:00",
+     "campaign_id": "1790000000000002"
+    },
+    "metrics": {
+     "campaign_name": "Search_Ads_Test",
+     "spend": "572.18",
+     "impressions": "16135",
+     "clicks": "262",
+     "complete_payment": "3",
+     "total_complete_payment_rate": "2597.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-08-17 00:00:00",
+     "campaign_id": "1790000000000001"
+    },
+    "metrics": {
+     "campaign_name": "Spark_Ads_UGC",
+     "spend": "1766.20",
+     "impressions": "76886",
+     "clicks": "649",
+     "complete_payment": "5",
+     "total_complete_payment_rate": "3952.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-08-17 00:00:00",
+     "campaign_id": "1790000000000002"
+    },
+    "metrics": {
+     "campaign_name": "Search_Ads_Test",
+     "spend": "561.98",
+     "impressions": "17588",
+     "clicks": "299",
+     "complete_payment": "3",
+     "total_complete_payment_rate": "2308.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-08-18 00:00:00",
+     "campaign_id": "1790000000000001"
+    },
+    "metrics": {
+     "campaign_name": "Spark_Ads_UGC",
+     "spend": "1596.17",
+     "impressions": "70012",
+     "clicks": "677",
+     "complete_payment": "6",
+     "total_complete_payment_rate": "4826.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-08-18 00:00:00",
+     "campaign_id": "1790000000000002"
+    },
+    "metrics": {
+     "campaign_name": "Search_Ads_Test",
+     "spend": "557.01",
+     "impressions": "16294",
+     "clicks": "274",
+     "complete_payment": "3",
+     "total_complete_payment_rate": "2279.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-08-19 00:00:00",
+     "campaign_id": "1790000000000001"
+    },
+    "metrics": {
+     "campaign_name": "Spark_Ads_UGC",
+     "spend": "1761.61",
+     "impressions": "81468",
+     "clicks": "775",
+     "complete_payment": "7",
+     "total_complete_payment_rate": "7194.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-08-19 00:00:00",
+     "campaign_id": "1790000000000002"
+    },
+    "metrics": {
+     "campaign_name": "Search_Ads_Test",
+     "spend": "522.00",
+     "impressions": "15499",
+     "clicks": "249",
+     "complete_payment": "3",
+     "total_complete_payment_rate": "2394.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-08-20 00:00:00",
+     "campaign_id": "1790000000000001"
+    },
+    "metrics": {
+     "campaign_name": "Spark_Ads_UGC",
+     "spend": "1534.06",
+     "impressions": "66198",
+     "clicks": "650",
+     "complete_payment": "7",
+     "total_complete_payment_rate": "6032.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-08-20 00:00:00",
+     "campaign_id": "1790000000000002"
+    },
+    "metrics": {
+     "campaign_name": "Search_Ads_Test",
+     "spend": "560.08",
+     "impressions": "16516",
+     "clicks": "253",
+     "complete_payment": "1",
+     "total_complete_payment_rate": "1282.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-08-21 00:00:00",
+     "campaign_id": "1790000000000001"
+    },
+    "metrics": {
+     "campaign_name": "Spark_Ads_UGC",
+     "spend": "1534.19",
+     "impressions": "66379",
+     "clicks": "628",
+     "complete_payment": "7",
+     "total_complete_payment_rate": "4516.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-08-21 00:00:00",
+     "campaign_id": "1790000000000002"
+    },
+    "metrics": {
+     "campaign_name": "Search_Ads_Test",
+     "spend": "550.24",
+     "impressions": "15478",
+     "clicks": "238",
+     "complete_payment": "3",
+     "total_complete_payment_rate": "2607.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-08-22 00:00:00",
+     "campaign_id": "1790000000000001"
+    },
+    "metrics": {
+     "campaign_name": "Spark_Ads_UGC",
+     "spend": "1599.65",
+     "impressions": "78260",
+     "clicks": "738",
+     "complete_payment": "7",
+     "total_complete_payment_rate": "5205.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-08-22 00:00:00",
+     "campaign_id": "1790000000000002"
+    },
+    "metrics": {
+     "campaign_name": "Search_Ads_Test",
+     "spend": "570.88",
+     "impressions": "17162",
+     "clicks": "292",
+     "complete_payment": "3",
+     "total_complete_payment_rate": "2559.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-08-23 00:00:00",
+     "campaign_id": "1790000000000001"
+    },
+    "metrics": {
+     "campaign_name": "Spark_Ads_UGC",
+     "spend": "1572.05",
+     "impressions": "74768",
+     "clicks": "621",
+     "complete_payment": "6",
+     "total_complete_payment_rate": "4920.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-08-23 00:00:00",
+     "campaign_id": "1790000000000002"
+    },
+    "metrics": {
+     "campaign_name": "Search_Ads_Test",
+     "spend": "586.00",
+     "impressions": "16648",
+     "clicks": "252",
+     "complete_payment": "4",
+     "total_complete_payment_rate": "4089.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-08-24 00:00:00",
+     "campaign_id": "1790000000000001"
+    },
+    "metrics": {
+     "campaign_name": "Spark_Ads_UGC",
+     "spend": "1870.46",
+     "impressions": "85400",
+     "clicks": "721",
+     "complete_payment": "6",
+     "total_complete_payment_rate": "6060.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-08-24 00:00:00",
+     "campaign_id": "1790000000000002"
+    },
+    "metrics": {
+     "campaign_name": "Search_Ads_Test",
+     "spend": "488.44",
+     "impressions": "15172",
+     "clicks": "245",
+     "complete_payment": "3",
+     "total_complete_payment_rate": "2834.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-08-25 00:00:00",
+     "campaign_id": "1790000000000001"
+    },
+    "metrics": {
+     "campaign_name": "Spark_Ads_UGC",
+     "spend": "1762.84",
+     "impressions": "81163",
+     "clicks": "744",
+     "complete_payment": "6",
+     "total_complete_payment_rate": "5457.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-08-25 00:00:00",
+     "campaign_id": "1790000000000002"
+    },
+    "metrics": {
+     "campaign_name": "Search_Ads_Test",
+     "spend": "589.77",
+     "impressions": "18033",
+     "clicks": "298",
+     "complete_payment": "4",
+     "total_complete_payment_rate": "3220.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-08-26 00:00:00",
+     "campaign_id": "1790000000000001"
+    },
+    "metrics": {
+     "campaign_name": "Spark_Ads_UGC",
+     "spend": "1715.50",
+     "impressions": "80824",
+     "clicks": "700",
+     "complete_payment": "5",
+     "total_complete_payment_rate": "4041.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-08-26 00:00:00",
+     "campaign_id": "1790000000000002"
+    },
+    "metrics": {
+     "campaign_name": "Search_Ads_Test",
+     "spend": "515.05",
+     "impressions": "15575",
+     "clicks": "229",
+     "complete_payment": "3",
+     "total_complete_payment_rate": "2466.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-08-27 00:00:00",
+     "campaign_id": "1790000000000001"
+    },
+    "metrics": {
+     "campaign_name": "Spark_Ads_UGC",
+     "spend": "1840.47",
+     "impressions": "84087",
+     "clicks": "778",
+     "complete_payment": "8",
+     "total_complete_payment_rate": "6223.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-08-27 00:00:00",
+     "campaign_id": "1790000000000002"
+    },
+    "metrics": {
+     "campaign_name": "Search_Ads_Test",
+     "spend": "541.19",
+     "impressions": "14772",
+     "clicks": "238",
+     "complete_payment": "3",
+     "total_complete_payment_rate": "2882.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-08-28 00:00:00",
+     "campaign_id": "1790000000000001"
+    },
+    "metrics": {
+     "campaign_name": "Spark_Ads_UGC",
+     "spend": "1544.76",
+     "impressions": "68693",
+     "clicks": "657",
+     "complete_payment": "6",
+     "total_complete_payment_rate": "6123.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-08-28 00:00:00",
+     "campaign_id": "1790000000000002"
+    },
+    "metrics": {
+     "campaign_name": "Search_Ads_Test",
+     "spend": "527.90",
+     "impressions": "14616",
+     "clicks": "211",
+     "complete_payment": "2",
+     "total_complete_payment_rate": "2437.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-08-29 00:00:00",
+     "campaign_id": "1790000000000001"
+    },
+    "metrics": {
+     "campaign_name": "Spark_Ads_UGC",
+     "spend": "1720.54",
+     "impressions": "77647",
+     "clicks": "671",
+     "complete_payment": "6",
+     "total_complete_payment_rate": "5295.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-08-29 00:00:00",
+     "campaign_id": "1790000000000002"
+    },
+    "metrics": {
+     "campaign_name": "Search_Ads_Test",
+     "spend": "513.97",
+     "impressions": "15729",
+     "clicks": "258",
+     "complete_payment": "4",
+     "total_complete_payment_rate": "3856.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-08-30 00:00:00",
+     "campaign_id": "1790000000000001"
+    },
+    "metrics": {
+     "campaign_name": "Spark_Ads_UGC",
+     "spend": "1577.16",
+     "impressions": "75608",
+     "clicks": "650",
+     "complete_payment": "7",
+     "total_complete_payment_rate": "5705.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-08-30 00:00:00",
+     "campaign_id": "1790000000000002"
+    },
+    "metrics": {
+     "campaign_name": "Search_Ads_Test",
+     "spend": "537.41",
+     "impressions": "15853",
+     "clicks": "270",
+     "complete_payment": "4",
+     "total_complete_payment_rate": "3338.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-08-31 00:00:00",
+     "campaign_id": "1790000000000001"
+    },
+    "metrics": {
+     "campaign_name": "Spark_Ads_UGC",
+     "spend": "1529.37",
+     "impressions": "73158",
+     "clicks": "648",
+     "complete_payment": "6",
+     "total_complete_payment_rate": "5657.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-08-31 00:00:00",
+     "campaign_id": "1790000000000002"
+    },
+    "metrics": {
+     "campaign_name": "Search_Ads_Test",
+     "spend": "511.66",
+     "impressions": "13897",
+     "clicks": "222",
+     "complete_payment": "3",
+     "total_complete_payment_rate": "2200.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-09-01 00:00:00",
+     "campaign_id": "1790000000000001"
+    },
+    "metrics": {
+     "campaign_name": "Spark_Ads_UGC",
+     "spend": "1873.23",
+     "impressions": "80361",
+     "clicks": "706",
+     "complete_payment": "5",
+     "total_complete_payment_rate": "4431.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-09-01 00:00:00",
+     "campaign_id": "1790000000000002"
+    },
+    "metrics": {
+     "campaign_name": "Search_Ads_Test",
+     "spend": "582.48",
+     "impressions": "16414",
+     "clicks": "276",
+     "complete_payment": "3",
+     "total_complete_payment_rate": "2167.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-09-02 00:00:00",
+     "campaign_id": "1790000000000001"
+    },
+    "metrics": {
+     "campaign_name": "Spark_Ads_UGC",
+     "spend": "1557.70",
+     "impressions": "66588",
+     "clicks": "617",
+     "complete_payment": "5",
+     "total_complete_payment_rate": "4153.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-09-02 00:00:00",
+     "campaign_id": "1790000000000002"
+    },
+    "metrics": {
+     "campaign_name": "Search_Ads_Test",
+     "spend": "570.46",
+     "impressions": "16503",
+     "clicks": "246",
+     "complete_payment": "3",
+     "total_complete_payment_rate": "2507.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-09-03 00:00:00",
+     "campaign_id": "1790000000000001"
+    },
+    "metrics": {
+     "campaign_name": "Spark_Ads_UGC",
+     "spend": "1653.55",
+     "impressions": "71941",
+     "clicks": "595",
+     "complete_payment": "5",
+     "total_complete_payment_rate": "3768.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-09-03 00:00:00",
+     "campaign_id": "1790000000000002"
+    },
+    "metrics": {
+     "campaign_name": "Search_Ads_Test",
+     "spend": "578.76",
+     "impressions": "17034",
+     "clicks": "267",
+     "complete_payment": "3",
+     "total_complete_payment_rate": "2458.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-09-04 00:00:00",
+     "campaign_id": "1790000000000001"
+    },
+    "metrics": {
+     "campaign_name": "Spark_Ads_UGC",
+     "spend": "1550.50",
+     "impressions": "75025",
+     "clicks": "657",
+     "complete_payment": "6",
+     "total_complete_payment_rate": "5400.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-09-04 00:00:00",
+     "campaign_id": "1790000000000002"
+    },
+    "metrics": {
+     "campaign_name": "Search_Ads_Test",
+     "spend": "621.32",
+     "impressions": "17849",
+     "clicks": "282",
+     "complete_payment": "4",
+     "total_complete_payment_rate": "3745.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-09-05 00:00:00",
+     "campaign_id": "1790000000000001"
+    },
+    "metrics": {
+     "campaign_name": "Spark_Ads_UGC",
+     "spend": "1834.92",
+     "impressions": "86805",
+     "clicks": "844",
+     "complete_payment": "9",
+     "total_complete_payment_rate": "8312.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-09-05 00:00:00",
+     "campaign_id": "1790000000000002"
+    },
+    "metrics": {
+     "campaign_name": "Search_Ads_Test",
+     "spend": "555.82",
+     "impressions": "16094",
+     "clicks": "278",
+     "complete_payment": "4",
+     "total_complete_payment_rate": "3479.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-09-06 00:00:00",
+     "campaign_id": "1790000000000001"
+    },
+    "metrics": {
+     "campaign_name": "Spark_Ads_UGC",
+     "spend": "1919.98",
+     "impressions": "91584",
+     "clicks": "868",
+     "complete_payment": "10",
+     "total_complete_payment_rate": "7333.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-09-06 00:00:00",
+     "campaign_id": "1790000000000002"
+    },
+    "metrics": {
+     "campaign_name": "Search_Ads_Test",
+     "spend": "588.99",
+     "impressions": "16321",
+     "clicks": "278",
+     "complete_payment": "3",
+     "total_complete_payment_rate": "2146.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-09-07 00:00:00",
+     "campaign_id": "1790000000000001"
+    },
+    "metrics": {
+     "campaign_name": "Spark_Ads_UGC",
+     "spend": "1895.69",
+     "impressions": "79705",
+     "clicks": "753",
+     "complete_payment": "6",
+     "total_complete_payment_rate": "5729.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-09-07 00:00:00",
+     "campaign_id": "1790000000000002"
+    },
+    "metrics": {
+     "campaign_name": "Search_Ads_Test",
+     "spend": "577.00",
+     "impressions": "16755",
+     "clicks": "275",
+     "complete_payment": "3",
+     "total_complete_payment_rate": "2194.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-09-08 00:00:00",
+     "campaign_id": "1790000000000001"
+    },
+    "metrics": {
+     "campaign_name": "Spark_Ads_UGC",
+     "spend": "1850.52",
+     "impressions": "88989",
+     "clicks": "797",
+     "complete_payment": "7",
+     "total_complete_payment_rate": "5033.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-09-08 00:00:00",
+     "campaign_id": "1790000000000002"
+    },
+    "metrics": {
+     "campaign_name": "Search_Ads_Test",
+     "spend": "606.42",
+     "impressions": "16712",
+     "clicks": "246",
+     "complete_payment": "3",
+     "total_complete_payment_rate": "2718.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-09-09 00:00:00",
+     "campaign_id": "1790000000000001"
+    },
+    "metrics": {
+     "campaign_name": "Spark_Ads_UGC",
+     "spend": "1634.57",
+     "impressions": "79597",
+     "clicks": "705",
+     "complete_payment": "7",
+     "total_complete_payment_rate": "5099.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-09-09 00:00:00",
+     "campaign_id": "1790000000000002"
+    },
+    "metrics": {
+     "campaign_name": "Search_Ads_Test",
+     "spend": "599.32",
+     "impressions": "16736",
+     "clicks": "249",
+     "complete_payment": "3",
+     "total_complete_payment_rate": "2696.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-09-10 00:00:00",
+     "campaign_id": "1790000000000001"
+    },
+    "metrics": {
+     "campaign_name": "Spark_Ads_UGC",
+     "spend": "1742.66",
+     "impressions": "82182",
+     "clicks": "782",
+     "complete_payment": "8",
+     "total_complete_payment_rate": "6586.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-09-10 00:00:00",
+     "campaign_id": "1790000000000002"
+    },
+    "metrics": {
+     "campaign_name": "Search_Ads_Test",
+     "spend": "627.21",
+     "impressions": "18320",
+     "clicks": "280",
+     "complete_payment": "3",
+     "total_complete_payment_rate": "2504.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-09-11 00:00:00",
+     "campaign_id": "1790000000000001"
+    },
+    "metrics": {
+     "campaign_name": "Spark_Ads_UGC",
+     "spend": "2389.78",
+     "impressions": "105354",
+     "clicks": "941",
+     "complete_payment": "13",
+     "total_complete_payment_rate": "12922.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-09-11 00:00:00",
+     "campaign_id": "1790000000000002"
+    },
+    "metrics": {
+     "campaign_name": "Search_Ads_Test",
+     "spend": "882.11",
+     "impressions": "26142",
+     "clicks": "431",
+     "complete_payment": "8",
+     "total_complete_payment_rate": "7778.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-09-12 00:00:00",
+     "campaign_id": "1790000000000001"
+    },
+    "metrics": {
+     "campaign_name": "Spark_Ads_UGC",
+     "spend": "2627.21",
+     "impressions": "112690",
+     "clicks": "988",
+     "complete_payment": "21",
+     "total_complete_payment_rate": "16692.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-09-12 00:00:00",
+     "campaign_id": "1790000000000002"
+    },
+    "metrics": {
+     "campaign_name": "Search_Ads_Test",
+     "spend": "895.79",
+     "impressions": "27750",
+     "clicks": "475",
+     "complete_payment": "11",
+     "total_complete_payment_rate": "9565.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-09-13 00:00:00",
+     "campaign_id": "1790000000000001"
+    },
+    "metrics": {
+     "campaign_name": "Spark_Ads_UGC",
+     "spend": "2603.74",
+     "impressions": "112717",
+     "clicks": "1115",
+     "complete_payment": "17",
+     "total_complete_payment_rate": "11844.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-09-13 00:00:00",
+     "campaign_id": "1790000000000002"
+    },
+    "metrics": {
+     "campaign_name": "Search_Ads_Test",
+     "spend": "857.49",
+     "impressions": "24205",
+     "clicks": "406",
+     "complete_payment": "12",
+     "total_complete_payment_rate": "11249.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-09-14 00:00:00",
+     "campaign_id": "1790000000000001"
+    },
+    "metrics": {
+     "campaign_name": "Spark_Ads_UGC",
+     "spend": "1772.92",
+     "impressions": "82908",
+     "clicks": "716",
+     "complete_payment": "6",
+     "total_complete_payment_rate": "5553.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-09-14 00:00:00",
+     "campaign_id": "1790000000000002"
+    },
+    "metrics": {
+     "campaign_name": "Search_Ads_Test",
+     "spend": "569.06",
+     "impressions": "15680",
+     "clicks": "269",
+     "complete_payment": "2",
+     "total_complete_payment_rate": "2645.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-09-15 00:00:00",
+     "campaign_id": "1790000000000001"
+    },
+    "metrics": {
+     "campaign_name": "Spark_Ads_UGC",
+     "spend": "1970.57",
+     "impressions": "94301",
+     "clicks": "859",
+     "complete_payment": "7",
+     "total_complete_payment_rate": "6160.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-09-15 00:00:00",
+     "campaign_id": "1790000000000002"
+    },
+    "metrics": {
+     "campaign_name": "Search_Ads_Test",
+     "spend": "549.15",
+     "impressions": "15900",
+     "clicks": "268",
+     "complete_payment": "3",
+     "total_complete_payment_rate": "2646.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-09-16 00:00:00",
+     "campaign_id": "1790000000000001"
+    },
+    "metrics": {
+     "campaign_name": "Spark_Ads_UGC",
+     "spend": "1716.41",
+     "impressions": "72213",
+     "clicks": "679",
+     "complete_payment": "4",
+     "total_complete_payment_rate": "3847.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-09-16 00:00:00",
+     "campaign_id": "1790000000000002"
+    },
+    "metrics": {
+     "campaign_name": "Search_Ads_Test",
+     "spend": "554.48",
+     "impressions": "17566",
+     "clicks": "309",
+     "complete_payment": "2",
+     "total_complete_payment_rate": "2463.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-09-17 00:00:00",
+     "campaign_id": "1790000000000001"
+    },
+    "metrics": {
+     "campaign_name": "Spark_Ads_UGC",
+     "spend": "1990.24",
+     "impressions": "86696",
+     "clicks": "841",
+     "complete_payment": "6",
+     "total_complete_payment_rate": "4711.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-09-17 00:00:00",
+     "campaign_id": "1790000000000002"
+    },
+    "metrics": {
+     "campaign_name": "Search_Ads_Test",
+     "spend": "622.77",
+     "impressions": "18989",
+     "clicks": "306",
+     "complete_payment": "2",
+     "total_complete_payment_rate": "2483.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-09-18 00:00:00",
+     "campaign_id": "1790000000000001"
+    },
+    "metrics": {
+     "campaign_name": "Spark_Ads_UGC",
+     "spend": "1745.50",
+     "impressions": "73738",
+     "clicks": "634",
+     "complete_payment": "5",
+     "total_complete_payment_rate": "3719.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-09-18 00:00:00",
+     "campaign_id": "1790000000000002"
+    },
+    "metrics": {
+     "campaign_name": "Search_Ads_Test",
+     "spend": "616.23",
+     "impressions": "18753",
+     "clicks": "275",
+     "complete_payment": "4",
+     "total_complete_payment_rate": "3439.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-09-19 00:00:00",
+     "campaign_id": "1790000000000001"
+    },
+    "metrics": {
+     "campaign_name": "Spark_Ads_UGC",
+     "spend": "2016.30",
+     "impressions": "92021",
+     "clicks": "779",
+     "complete_payment": "7",
+     "total_complete_payment_rate": "6848.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-09-19 00:00:00",
+     "campaign_id": "1790000000000002"
+    },
+    "metrics": {
+     "campaign_name": "Search_Ads_Test",
+     "spend": "613.87",
+     "impressions": "18518",
+     "clicks": "280",
+     "complete_payment": "4",
+     "total_complete_payment_rate": "3697.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-09-20 00:00:00",
+     "campaign_id": "1790000000000001"
+    },
+    "metrics": {
+     "campaign_name": "Spark_Ads_UGC",
+     "spend": "1840.43",
+     "impressions": "84380",
+     "clicks": "761",
+     "complete_payment": "6",
+     "total_complete_payment_rate": "5650.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-09-20 00:00:00",
+     "campaign_id": "1790000000000002"
+    },
+    "metrics": {
+     "campaign_name": "Search_Ads_Test",
+     "spend": "525.88",
+     "impressions": "16591",
+     "clicks": "268",
+     "complete_payment": "3",
+     "total_complete_payment_rate": "2640.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-09-21 00:00:00",
+     "campaign_id": "1790000000000001"
+    },
+    "metrics": {
+     "campaign_name": "Spark_Ads_UGC",
+     "spend": "1982.79",
+     "impressions": "96781",
+     "clicks": "874",
+     "complete_payment": "6",
+     "total_complete_payment_rate": "4857.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-09-21 00:00:00",
+     "campaign_id": "1790000000000002"
+    },
+    "metrics": {
+     "campaign_name": "Search_Ads_Test",
+     "spend": "643.32",
+     "impressions": "19805",
+     "clicks": "306",
+     "complete_payment": "3",
+     "total_complete_payment_rate": "2361.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-09-22 00:00:00",
+     "campaign_id": "1790000000000001"
+    },
+    "metrics": {
+     "campaign_name": "Spark_Ads_UGC",
+     "spend": "1638.83",
+     "impressions": "80443",
+     "clicks": "658",
+     "complete_payment": "5",
+     "total_complete_payment_rate": "4277.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-09-22 00:00:00",
+     "campaign_id": "1790000000000002"
+    },
+    "metrics": {
+     "campaign_name": "Search_Ads_Test",
+     "spend": "600.78",
+     "impressions": "18581",
+     "clicks": "289",
+     "complete_payment": "4",
+     "total_complete_payment_rate": "3591.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-09-23 00:00:00",
+     "campaign_id": "1790000000000001"
+    },
+    "metrics": {
+     "campaign_name": "Spark_Ads_UGC",
+     "spend": "2050.67",
+     "impressions": "92699",
+     "clicks": "832",
+     "complete_payment": "7",
+     "total_complete_payment_rate": "5899.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-09-23 00:00:00",
+     "campaign_id": "1790000000000002"
+    },
+    "metrics": {
+     "campaign_name": "Search_Ads_Test",
+     "spend": "634.17",
+     "impressions": "19438",
+     "clicks": "293",
+     "complete_payment": "4",
+     "total_complete_payment_rate": "3187.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-09-24 00:00:00",
+     "campaign_id": "1790000000000001"
+    },
+    "metrics": {
+     "campaign_name": "Spark_Ads_UGC",
+     "spend": "1707.96",
+     "impressions": "81950",
+     "clicks": "743",
+     "complete_payment": "6",
+     "total_complete_payment_rate": "5315.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-09-24 00:00:00",
+     "campaign_id": "1790000000000002"
+    },
+    "metrics": {
+     "campaign_name": "Search_Ads_Test",
+     "spend": "623.67",
+     "impressions": "18195",
+     "clicks": "278",
+     "complete_payment": "3",
+     "total_complete_payment_rate": "2592.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-09-25 00:00:00",
+     "campaign_id": "1790000000000001"
+    },
+    "metrics": {
+     "campaign_name": "Spark_Ads_UGC",
+     "spend": "1698.33",
+     "impressions": "72898",
+     "clicks": "720",
+     "complete_payment": "7",
+     "total_complete_payment_rate": "6313.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-09-25 00:00:00",
+     "campaign_id": "1790000000000002"
+    },
+    "metrics": {
+     "campaign_name": "Search_Ads_Test",
+     "spend": "550.38",
+     "impressions": "16887",
+     "clicks": "296",
+     "complete_payment": "3",
+     "total_complete_payment_rate": "2457.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-09-26 00:00:00",
+     "campaign_id": "1790000000000001"
+    },
+    "metrics": {
+     "campaign_name": "Spark_Ads_UGC",
+     "spend": "2035.54",
+     "impressions": "99177",
+     "clicks": "857",
+     "complete_payment": "7",
+     "total_complete_payment_rate": "7486.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-09-26 00:00:00",
+     "campaign_id": "1790000000000002"
+    },
+    "metrics": {
+     "campaign_name": "Search_Ads_Test",
+     "spend": "670.86",
+     "impressions": "21053",
+     "clicks": "329",
+     "complete_payment": "4",
+     "total_complete_payment_rate": "3843.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-09-27 00:00:00",
+     "campaign_id": "1790000000000001"
+    },
+    "metrics": {
+     "campaign_name": "Spark_Ads_UGC",
+     "spend": "1667.97",
+     "impressions": "74008",
+     "clicks": "722",
+     "complete_payment": "6",
+     "total_complete_payment_rate": "5006.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-09-27 00:00:00",
+     "campaign_id": "1790000000000002"
+    },
+    "metrics": {
+     "campaign_name": "Search_Ads_Test",
+     "spend": "561.44",
+     "impressions": "17124",
+     "clicks": "277",
+     "complete_payment": "4",
+     "total_complete_payment_rate": "3689.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-09-28 00:00:00",
+     "campaign_id": "1790000000000001"
+    },
+    "metrics": {
+     "campaign_name": "Spark_Ads_UGC",
+     "spend": "1706.24",
+     "impressions": "77599",
+     "clicks": "644",
+     "complete_payment": "6",
+     "total_complete_payment_rate": "4728.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-09-28 00:00:00",
+     "campaign_id": "1790000000000002"
+    },
+    "metrics": {
+     "campaign_name": "Search_Ads_Test",
+     "spend": "600.30",
+     "impressions": "17872",
+     "clicks": "303",
+     "complete_payment": "4",
+     "total_complete_payment_rate": "3460.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-09-29 00:00:00",
+     "campaign_id": "1790000000000001"
+    },
+    "metrics": {
+     "campaign_name": "Spark_Ads_UGC",
+     "spend": "1751.35",
+     "impressions": "76741",
+     "clicks": "679",
+     "complete_payment": "6",
+     "total_complete_payment_rate": "5199.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-09-29 00:00:00",
+     "campaign_id": "1790000000000002"
+    },
+    "metrics": {
+     "campaign_name": "Search_Ads_Test",
+     "spend": "602.01",
+     "impressions": "18160",
+     "clicks": "306",
+     "complete_payment": "3",
+     "total_complete_payment_rate": "2632.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-09-30 00:00:00",
+     "campaign_id": "1790000000000001"
+    },
+    "metrics": {
+     "campaign_name": "Spark_Ads_UGC",
+     "spend": "1999.52",
+     "impressions": "92988",
+     "clicks": "837",
+     "complete_payment": "6",
+     "total_complete_payment_rate": "5055.00",
+     "currency": "EGP"
+    }
+   },
+   {
+    "dimensions": {
+     "stat_time_day": "2026-09-30 00:00:00",
+     "campaign_id": "1790000000000002"
+    },
+    "metrics": {
+     "campaign_name": "Search_Ads_Test",
+     "spend": "554.22",
+     "impressions": "16974",
+     "clicks": "266",
+     "complete_payment": "3",
+     "total_complete_payment_rate": "2560.00",
+     "currency": "EGP"
+    }
+   }
+  ],
+  "page_info": {
+   "total_number": 182
+  }
+ }
+}
