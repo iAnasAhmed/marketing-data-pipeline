@@ -168,9 +168,11 @@ test('SQL reference keeps the same key rules as lib.js', () => {
   for (const rule of ['/ 1e6', "'no_utm'", "'other_source'", 'campaign_id', 'cancelled', 'delivered_value', 'SAFE_DIVIDE', "'ambiguous'", "'unmatched'"]) assert.ok(sql.includes(rule), `SQL is missing ${rule}`);
 });
 
-test('case study figures match the generated run', () => {
+// Cross-checks the write-up in the portfolio workspace (../CASE-STUDIES.md). Skipped when the repo runs alone.
+const CASE_STUDIES = path.join(__dirname, '..', '..', 'CASE-STUDIES.md');
+test('case study figures match the generated run', { skip: !fs.existsSync(CASE_STUDIES) && 'CASE-STUDIES.md is not in this repo' }, () => {
   const run = require('../warehouse/run.json');
-  const cs = fs.readFileSync(path.join(__dirname, '..', '..', 'CASE-STUDIES.md'), 'utf8');
+  const cs = fs.readFileSync(CASE_STUDIES, 'utf8');
   const sec = cs.slice(cs.indexOf('## 3.'), cs.indexOf('## 4.'));
   const cpa = run.alerts.find((a) => a.metric === 'cpa');
   for (const v of [String(cpa.before), String(cpa.now), cpa.change + '%', '5 orders', String(run.data_period.days)]) assert.ok(sec.includes(v), `case study missing ${v}`);

@@ -9,7 +9,6 @@ Turns inconsistent ad-platform and store exports into one daily campaign table a
 |---|---|---|
 | Extract (seeded demo) | `extract-demo.js` | `raw/meta_insights.json`, `tiktok_report.json`, `snap_stats.json`, `shopify_orders.json` |
 | Stage, mart, checks, alerts | `pipeline.js` (rules in `lib.js`) | `warehouse/stg_ads.csv`, `stg_orders.csv`, `mart_campaign_daily.csv`, `run.json`, `dashboard-data.js` |
-| Site data | `node scripts/export-web-data.js pipeline.json` (from the portfolio root) | `web/public/data/pipeline.json` |
 | SQL reference | `sql/01_staging.sql`, `sql/02_marts.sql` | The same rules for BigQuery. **Not executed or deployed.** |
 
 ## Definitions
@@ -43,9 +42,9 @@ Turns inconsistent ad-platform and store exports into one daily campaign table a
 ```
 node extract-demo.js
 node pipeline.js
-node --test test/pipeline.test.js
+node --test
 ```
-Then, from the portfolio root, run `node scripts/export-web-data.js pipeline.json` and rebuild with `cd web && npm run build`.
+Needs Node 20 or newer. No install step: it uses only Node's built-in modules.
 
 ## What the demo data contains
 - A planted Snap tracking gap on 5–7 Aug. Snap rows arrive with 0 purchases while the store gets 5 Snap orders. Only 6 and 7 Aug reach the 2-order alert threshold.
