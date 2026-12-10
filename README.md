@@ -1,5 +1,7 @@
 # Marketing data pipeline + dashboard
 
+[![CI](https://github.com/iAnasAhmed/marketing-data-pipeline/actions/workflows/ci.yml/badge.svg)](https://github.com/iAnasAhmed/marketing-data-pipeline/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 Case study: https://anasahmed-portfolio.pages.dev/projects/marketing-data-pipeline/
 
 Turns inconsistent ad-platform and store exports into one daily campaign table a media buyer can trust. It also separates reporting problems (missing feeds, zero-reported days) from performance changes. **Synthetic demo data only.** The files have each platform's API *shape*, but compatibility with the live APIs was not tested.
